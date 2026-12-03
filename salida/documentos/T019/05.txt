@@ -1,0 +1,284 @@
+--- P1 ---
+ 
+ANEXO I 
+CARACTERÍSTICAS DEL CONTRATO 
+ 
+01.- EXPEDIENTE número 26/ANT/59252 
+02.- PROCEDIMIENTO 
+- ABIERTO SIMPLIFICADO CON VALOR ESTIMADO INFERIOR A 60.000 €. SE PERMITE LA 
+PARTICIPACIÓN DE EMPRESAS NO INSCRITAS EN ROLECE 
+03.- TRAMITACIÓN 
+- Ordinaria 
+04.- OBJETO DEL CONTRATO /DIVISIÓN EN LOTES. CPV 
+- Objeto: Suministro final de la licencia Signals ChemDraw University Edition Medium 151 a 300 usuarios con 
+cobertura de servicios de mantenimiento y soporte, siendo necesaria para la docencia en la Universidad de 
+Sevilla. 
+- CPV: 48000000-8 - Paquetes de software y sistemas de información   
+05.- VALOR ESTIMADO DEL CONTRATO (sin incluir IVA) 
+- 21.098,00 € 
+06.- PRESUPUESTO DE LICITACIÓN 
+a) Importe neto: 21.098,00 € 
+b) Importe IVA:    4.430,58 €                   
+c)  Importe total:  25.528,58 € 
+07.- SISTEMA DE DETERMINACIÓN DEL PRECIO 
+- Tanto alzado 
+08.- APLICACIÓN PRESUPUESTARIA E IMPORTES POR ANUALIDADES 
+a) Aplicación presupuestaria: 18605110 422 220.02 
+b) Anualidades (años / importes):  
+• 2027: 21.098,00 € + 4.031,83 € (IVA no deducible 9%) = 25.129,83 € (RC 25.130,00 €) 
+ 09.- VARIANTES  
+Admisión de Variantes: NO 
+10.- MEJORAS 
+NO se admiten mejoras como criterio de adjudicación 
+11.- LUGAR DE ENTREGA 
+- Universidad de Sevilla 
+12.- PLAZO DE ENTREGA 
+- Entrega/puesta a disposición: 11/11/2026 o fecha de formalización si fuese posterior 
+- Duración: Hasta el 10/11/2027 
+13.- POSIBILIDAD DE PRÓRROGA 
+- No procede 
+14.- EXIGENCIA DE GARANTÍA  
+a) Plazo de garantía: La vigencia de misma 
+b) Garantía definitiva: NO PROCEDE 
+15.- POSIBILIDAD DE MODIFICACIONES 
+- No se contemplan 
+16.- PAGO DEL PRECIO 
+- Facturación anual anticipada a partir del 1 de enero de 2027 
+17.- FINANCIACIÓN DEL CONTRATO  
+- Propia 
+18.- PERFIL de contratante de la Universidad de Sevilla 
+https://contrataciondelestado.es/wps/poc?uri=deeplink%3AperfilContratante&idBp=mQefeTDe%2Ft4QK2TEfXGy
+%2BA%3D%3D 
+19.- RESPONSABLE DEL CONTRATO Y DESTINATARIO DE LAS FACTURAS 
+• Responsable del contrato: Francisco Jesús Rosado Recio, jefe de Servicio Apoyo a la Docencia e Investigación, 
+frosado@us.es , administración-sic@us.es 
+• Destinatario de las facturas: administracion-sic@us.es  
+20.- REGISTRO ADMINISTRATIVO DE PRESENTACIÓN DE FACTURAS 
+Las facturas se presentarán en FACE con indicación del Número de expediente de reserva y códigos DIR que se indican:  
+
+--- P2 ---
+ 
+- Nº Expediente de reserva:  
+Código Órgano Gestor U01700001 Código Unidad Tramitadora U01700208 
+Código Oficina Contable U01700167 Código Órgano Proponente 18605110 
+21.- CONDICIONES ESPECIALES DE EJECUCIÓN 
+Transparencia fiscal: Criterios Éticos: “El contratista se compromete a ejecutar el contrato con criterios de equidad y 
+transparencia fiscal, por lo que los ingresos o beneficios procedentes del presente contrato público serán íntegramente 
+declarados y tributados conforme a la legislación fiscal vigente, prohibiéndose expresamente la utilización de domicilios y su 
+consiguiente tributación en algún país de la lista de paraísos fiscales establecida por la OCDE, bien sea de forma directa o a 
+través de empresas filiales. El incumplimiento de lo establecido en esta cláusula es causa de resolución del contrato” 
+ 
+22.- CUMPLIMIENTO CON EL ESQUEMA NACIONAL DE SEGURIDAD 
+CLÁUSULAS DE SEGURIDAD GENERALES 
+1. Obligaciones del prestador del servicio y su personal 
+1.1. El prestador del servicio se compromete a cumplir con la Política de Seguridad de la Información de la Universidad de 
+Sevilla y la Normativa General de Utilización de los Recursos y Sistemas de Información, y aceptará todas las 
+normativas y procedimientos de seguridad aplicables en el contexto del servicio prestado.  
+1.2. El personal de terceros prestando servicios para la Universidad de Sevilla será informado sobre buenas prácticas, uso 
+responsable de los sistemas de intercambio de información y mecanismos existentes en la Universidad de Sevilla para 
+la apertura de incidentes de seguridad relacionadas con dichos servicios.  
+1.3. El prestador del servicio hará extensibles todas las condiciones y obligaciones aquí contempladas a todo el personal 
+que intervenga en la prestación del servicio.  
+2. Confidencialidad 
+2.1. La información facilitada para la prestación del servicio no se utilizará con una finalidad diferente a la que es objeto del 
+servicio.  
+2.2. El prestador del servicio no la comunicará, ni siquiera a efectos de su conservación, a terceros.  
+2.3. El prestador del servicio y el personal a su cargo están obligados a guardar secreto y absoluta confidencialidad 
+respecto de la información que les ha sido confiada en virtud del servicio. Las obligaciones de confidencialidad y deber 
+de secreto subsisten con carácter indefinido, incluso tras la finalización del contrato con la Universidad de Sevilla.  
+2.4. El prestador del servicio deberá adoptar las medidas de índole técnica y organizativa necesarias que garanticen la 
+seguridad de la información y eviten su alteración, pérdida, sustracción, tratamiento o acceso no autorizado, habida 
+cuenta del estado de la tecnología, la naturaleza de los datos almacenados y los riesgos a que estén expuestos, ya 
+provengan de la acción humana o del medio físico o natural.  
+2.5. Se prohíbe el empleo de soportes de información extraíbles (CD’s, DVD’s, memorias USB, etc.), por parte del 
+personal de terceros prestando servicios en la Universidad de Sevilla para el almacenamiento de información del 
+organismo sin autorización previa. 
+2.6. Tras la finalización del servicio la información será destruida en su totalidad o devuelta a la Universidad de Sevilla, 
+teniendo en cuenta los distintos soportes o documentos donde estos puedan constar: bases de datos en discos, 
+ficheros temporales, copias de seguridad, soportes en papel, etc. 
+2.7. Una vez se haya realizado la operación mencionada en el punto anterior, el prestador del servicio se compromete a 
+entregar una declaración por escrito a la Universidad de Sevilla donde conste que así se ha hecho.  
+3. Gestión de incidentes de seguridad 
+3.1. El prestador del servicio deberá reportar, de manera completa y con la máxima celeridad posible, cualquier incidente 
+de seguridad que tenga relación con el servicio prestado y que afecte o pueda afectar a la Universidad de Sevilla.  
+3.2. El prestador del servicio deberá colaborar activamente en el análisis, tratamiento y resolución de cualquier incidente 
+de seguridad que pueda afectar al servicio prestado.  
+El prestador del servicio deberá proporcionar un plan de contingencias para el servicio, que garantice que, aún en caso de 
+que ocurra un incidente grave que afecte al servicio, éste se podrá seguir prestando dentro de unos niveles aceptables.  
+23.- CONTRATO MIXTO 
+NO  
+2.- OTRAS 
+Consultas relativas a la licitación en el apartado “preguntas y respuestas” de la publicación de la licitación en PLACE 
+Expedición de facturas: El adjudicatario deberá tener en cuenta los siguientes aspectos:  
+• Cuando el objeto del contrato incluya más de un elemento independiente, deberá indicarse en la factura de manera 
+separada, mediante el empleo de una línea por cada uno de ellos. 
+
+--- P3 ---
+ 
+• Es imprescindible indicar la fecha en la que se ha realizado la prestación o periodo al que corresponde la facturació n.  
+• Las condiciones del contrato establecen que el suministro incluye los gastos de transporte, embalaje y puesta en marcha, 
+por lo que estos gastos se entienden incluidos en el precio, y no podrán facturarse de manera separada.  
+• En el supuesto de que el objeto del contrato incluya formación a los usuarios, ésta no podrá facturarse de manera separada 
+ya que se encuentra incluida en el precio del suministro 
+• En caso de que se hayan ofertado mejoras, por definición, son sin coste para la Universidad por lo que no podrá reflejarse 
+coste alguno en la correspondiente factura, aunque sí deberán figurar en la misma.  
+• En la factura deberá reflejarse adecuadamente la descripción del suministro, de manera que no serán admisibles, conforme 
+al Reglamento general de facturación (RD 1619/2012) facturas cuya descripción consiste en menciones tales como “su 
+pedido NºXX” o “Albarán YY), códigos de fabricante sin ninguna otra mención, y en general, aquéllas que no permitan 
+conocer lo que se está facturando. 
+En todo caso la empresa adjudicataria en el proceso de facturación seguirá las directrices marcadas por la Universidad en su 
+normativa de gestión del gasto. 
+ 
+ 
+  
+
+--- P4 ---
+ 
+ 
+DOCUMENTACIÓN LICITADORES 
+ 
+SE RECOMIENDA LA LECTURA DE LA NOTA PARA LICITADORES 
+ 
+ 
+Las proposiciones, junto con la documentación preceptiva se presentarán, dentro del plazo señalado en el anuncio, 
+en la forma establecida en este Anexo, exclusivamente de forma electrónica  a través de la Herramienta de 
+Preparación y Presentación de ofertas que la Plataforma de Contratación del Sector Público pone a disposición de 
+candidatos y licitadores para tal fin. 
+ 
+A continuación se indica el enlace en el que los licitadores podrán consultar la guía de servicios de licitación 
+electrónica que facilita la Plataforma de Contratación del Sector Público, relativa a la preparación y presentación 
+de ofertas. 
+https://contrataciondelestado.es/wps/wcm/connect/c6451e55-7ffc-48fa-97f4-
+72d7b6735a38/GuiaLicitacion_v2.5+UOE+empresas.pdf?MOD=AJPERES&CACHEID=c6451e55-7ffc-48fa-97f4-
+72d7b6735a38 
+Conforme a lo establecido en el artículo 139 de la LCSP, las proposiciones de los interesados deberán 
+ajustarse a los pliegos y documentación que rigen la licitación, y su presentación supone la aceptación 
+incondicionada por el empresario del contenido de la totalidad de sus cláusulas o condiciones, sin 
+salvedad o reserva alguna. 
+ 
+El licitador deberá firmar las proposiciones y archivos que las incluyen en su presentación, utilizando la firma 
+electrónica que le proporcionará la propia Plataforma. Igualmente, la documentación anterior deberá ser firmada 
+manualmente y adjuntada en form ato Portable Document Format (PDF, ISO 32000 -1) o en formato Open 
+Document Format (ISO/IEC 26300:2006). Para garantizar la confidencialidad del contenido de los archivos hasta 
+el momento de su apertura, la Herramienta cifrará dichos archivos en el envío. Una vez realizada la presentación, 
+la Herramienta proporcionará al licitador un justificante de envío, susceptible de almacenamiento e impresión, con 
+el sello de tiempo de la Plataforma de Contratación del Sector Público. 
+ 
+ 
+ 
+ 
+ARCHIVO ÚNICO 
+RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN VALORADOS MEDIANTE LA 
+APLICACIÓN DE FÓRMULAS 
+ 
+ 
+Documentación a incluir: 
+ 
+1. Certificado Registro licitadores en los que consten los requisitos de capacidad y solvencia exigidos, o, en caso 
+de no estar inscritos si se permite su participación, declaraciones responsables Modelos A y B- 
+2. Proposición económica conforme al Modelo C (que se acompaña junto con los pliegos). 
+3. Documentación técnica acreditativa del cumplimiento de las especificaciones del PPT (no valorable) 
+ 
+Conforme al artículo 133 LCSP, las empresas licitadoras tendrán que indicar, si es el caso, qué documentos 
+presentados deben ser considerados confidenciales. Esta circunstancia deberá reflejarse claramente en el propio 
+documento señalado como tal o en decl aración aparte. De no aportarse esta declaración se considerará que ningún 
+documento o dato posee dicho carácter.  
+
+--- P5 ---
+ 
+ANEXO III 
+ 
+CRITERIOS DE ADJUDICACIÓN 
+ 
+ 
+A. NO PROCEDEN CRITERIOS VALORADOS MEDIANTE UN JUICIO DE VALOR  
+ 
+B. CRITERIOS VALORADOS MEDIANTE LA APLICACIÓN DE FÓRMULAS (Total 100 puntos) 
+ 
+ 
+• Valoración económica del precio: máximo 100 puntos 
+Fórmula de la valoración económica:  Puntos = Puntuación máxima x Oferta más baja / Oferta licitador 
+ 
+Criterios para apreciar las ofertas desproporcionadas o temerarias: 
+ 
+Se considerarán, en principio, desproporcionadas o anormales las ofertas que se encuentren en los supuestos 
+establecidos en el artículo 85 del Real Decreto 1098/2001 por el que se aprueba el Reglamento General de la Ley 
+de Contratos de las Administraciones Públicas. 
+ 
+  
+
+--- P6 ---
+ 
+ANEXO IV 
+REQUISITOS DE SOLVENCIA ECONÓMICA Y FINANCIERA Y TÉCNICA  
+Y MEDIOS PARA SU ACREDITACIÓN 
+ 
+ 
+NO SE EXIGE ACREDITAR LA SOLVENCIA EXIGIDA SI EL EMPRESARIO ESTÁ INSCRITO EN 
+ROLECE/REGISTRO LICITADORES DE ANDALUCÍA Y CONSTAN LOS DATOS NECESARIOS PARA 
+SU COMPROBACIÓN. 
+ 
+En el supuesto que licitador que haya presentado la oferta más ventajosa sea un empresario no inscrito, se le requerirá para 
+que dentro del plazo de siete días hábiles, a contar desde el siguiente a aquél en que hubiera recibido el requerimiento 
+presente la documentación relativa a su capacidad, y a la siguiente solvencia, acompañada del justificante de solicitud de 
+inscripción  
+ 
+A)  SOLVENCIA ECONÓMICA Y FINANCIERA Y MEDIOS PARA SU ACREDITACIÓN. 
+ 
+Volumen anual de negocios al menos una vez el valor estimado del contrato , en su caso, referidos a los Lotes 
+adjudicados. 
+ 
+ 
+Medios para su acreditación:  
+ 
+ 
+1.- Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Estado o en el Registro de 
+Licitadores de la Comunidad Autónoma de Andalucía, a tenor de lo en él reflejado y salvo prueba en contrario. 
+ 
+Se acreditará mediante la aportación de los certificados del órgano encargado del mismo, acompañada de una 
+declaración responsable del licitador en la que manifieste que las circunstancias reflejadas en el correspondiente 
+certificado no han experimentado variación 
+ 
+2.- En caso de no estar inscrito en ninguno de los Registros anteriores, por uno de los medios siguientes 
+ 
+- Si el empresario estuviera inscrito en el Registro Mercantil se acreditará por medio de sus cuentas anuales 
+aprobadas y depositadas en dicho registro, y en caso contrario por las depositadas en el registro oficial en que 
+deba estar inscrito. 
+ 
+- Los empresarios individuales no inscritos en el Registro Mercantil acreditarán su volumen anual de negocios 
+mediante sus libros de inventarios y cuentas anuales legalizados por el Registro Mercantil. 
+ 
+ 
+B)  SOLVENCIA TÉCNICA Y MEDIOS PARA SU ACREDITACIÓN. 
+ 
+Experiencia en la realización de servicios del mismo tipo o naturaleza al que corresponde el objeto del contrato. El 
+importe anual acumulado en el año de mayor ejecución debe ser igual o superior al 50% del valor  estimado del 
+contrato (referido al Lote/s, o de su anualidad media si esta es inferior al valor estimado del contrato.  
+  
+Medios para su acreditación: Relación de los principales servicios del mismo tipo o naturaleza al que corresponde 
+el objeto del contrato efectuados durante los tres últimos años, indicando su importe, fechas y destinatario público 
+o privado de los mismos. Los servicios efectuados se  acreditarán mediante certificados de buena ejecución 
+expedidos o visados por el órgano competente, cuando el destinatario sea una entidad del sector público o cuando 
+el destinatario sea un comprador privado, mediante un certificado expedido por éste o, a falta de este certificado, 
+mediante una declaración del empresario. A efectos de determinar la correspondencia entre los servicios 
+acreditados y los que constituyen el objeto del contrato se atenderá a la coincidencia entre los dos primeros dígitos 
+de sus respectivos códigos CPV. 
+ 
+ 
+
+--- P7 ---
+ 
+El empresario podrá basarse en la solvencia y medios de otras entidades, independientemente de la naturaleza 
+jurídica de los vínculos que tenga con ellas, siempre que demuestre que, para la ejecución del contrato, dispone 
+efectivamente de esos medios 
+ 
+Empresas de nueva creación 
+En los contratos no sujetos a regulación armonizada, cuando el contratista sea una empresa de nueva creación, 
+entendiendo por tal aquella que tenga una antigüedad inferior a cinco años, su solvencia técnica se acreditará por 
+uno o varios de los medios a qu e se refieren las letras b) a i) del artículo 90 LCSP, sin que en ningún caso sea 
+aplicable lo establecido en la letra a), relativo a la ejecución de un número determinado de servicios. 
+ 
+ 
+ 
+ 
+ 

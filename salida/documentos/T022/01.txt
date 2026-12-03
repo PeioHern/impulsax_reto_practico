@@ -1,0 +1,1428 @@
+--- P1 ---
+ 
+ 
+1 
+ 
+CONTRACTACIÓ  
+ 
+Exp.: 914787/26 
+ 
+ 
+PLEC DE CLÀUSULES ADMINISTRATIVES PARTICULARS DEL CONTRACTE DE 
+SUBMINISTRAMENT PER LA SUBSCRIPCIÓ DE LLICÈNCIES DE PROGRAMARI 
+BIMCOLLAB 
+ 
+Licitació per procediment simplificat abreujat 
+ 
+Capítol I 
+ 
+DISPOSICIONS GENERALS 
+ 
+ 
+1. Objecte del plec  
+ 
+1.1. L’objecte d’aquest plec consisteix a establir els pactes i les condicions definidors dels 
+drets i les obligacions que han de regir la preparació, l’adjudicació, el desenvolupament, els 
+efectes i l’extinció del contracte administratiu  de subministrament  consistent en  la 
+subscripció de llicencies del programari BIMcollab. 
+ 
+1.2. Necessitat i idoneïtat del contracte : les necessitats administratives que cal satisfer, la 
+idoneïtat de l’objecte del contracte i la justificació del procediment d’adjudicació estan 
+acreditats a la memòria justificativa i informe de necessitats de l’expedient.  
+ 
+Codis CPV:    48000000-8 Paquets de programari i sistemes d'informació 
+ 
+2. Normativa del contracte 
+ 
+2.1. El contracte té naturalesa jurídica administrativa, com a contracte de subministrament, 
+d’acord amb el que estableix l’article 16 de la Llei 9/2017, de 8 de novembre, de contractes 
+del sector públic, per la qual es transposen a l’ordenament jurídic espanyol les Directives del 
+Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE.  
+ 
+2.2. El contracte es regeix: 
+a) Per aquest Plec de clàusules administratives particulars i pel Plec de 
+prescripcions tècniques.  
+b) Per la normativa en matèria de contractació pública continguda, principalment, 
+en les disposicions següents:  
+- Llei 9/2017, de 8 de novembre, de contractes del sector públic, per la qual es 
+transposen a l’ordenament jurídic espanyol les Directives del Parlament Europeu 
+i del Consell 2014/23/UE i 2014/24/UE, de 26 de febrer de 2014 (en endavant 
+LCSP).   
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 1/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P2 ---
+ 
+ 
+2 
+ 
+- Reial decret 817/2009, de 8 de maig, pel qual es desenvolupa parcialment la 
+Llei 30/2007, de 30 d’octubre, de contractes del sector públic.  
+- Reglament general de la Llei de contractes de les administracions públiques 
+aprovat pel Reial decret 1098/2001, de 12 d’octubre, en tot allò no modificat ni 
+derogat per les disposicions esmentades anteriorment. 
+Supletòriament al contracte li resulten d’aplicació les normes de dret 
+administratiu i, en el seu defecte, les normes de dret privat. 
+ 
+c) Per la resta de la normativa legal aplicable.  
+2.3. Són aplicables al contracte la legislació i la normativa espanyoles i, específicament, la 
+normativa de la Unió Europea en matèria de protecció de dades, és a dir , la Llei orgànica 
+3/2018, del 5 de desembre, de protecció de dades personals i garantia dels drets digitals, i 
+el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, del 27 d’abril del 2016, 
+relatiu a la protecció de les persones físiques pel que fa al tractament de dades personals i 
+a la lliure circulació d’aquestes dades i pel qual es deroga la Directiva 95/46/CE (Reglament 
+general de protecció de dades). 
+ 
+2.4. El contractista està obligat a complir tota la normativa legal i, especialment, les normes 
+de la legislació laboral, fiscal, de protecció de dades i mediambientals que siguin aplicables; 
+l’Àrea Metropolitana de Barcelona (AMB) queda totalment alliberada de les responsabilitats 
+que puguin derivar-se de l’incompliment d’aquestes obligacions. 
+ 
+2.5. El desconeixement de les clàusules del contracte en qualsevol dels seus termes, dels 
+altres documents contractuals que en formen part i també de les instruccions o altres normes 
+que resultin d’aplicació en l’execució de la cosa pactada no eximeix l'empresa adjudicatària 
+de l'obligació de complir-les. 
+2.6. Mitjans de comunicació electrònics: notificacions i comunicacions 
+Les empreses licitadores accepten de forma incondicionada i sense reserves, conforme 
+l’article 139.1 de la LCSP, que les notificacions i comunicacions que es derivin en el marc 
+del present procediment de contractació es practiquin per mitjans exclusivament electrònics, 
+conforme la Disposició addicional quinzena de la LCSP.  
+De manera orientativa i sense que representi un llistat taxat, al llarg del procediment de 
+contractació, conforme el que determinin els serveis dependents de l’òrgan de contractació, 
+la Mesa de contractació o l’òrgan de contractació, en cada cas, es podrà comunicar a les 
+empreses licitadores, mitjançant l’eina de Sobre digital, els següents requeriments o 
+peticions:  
+- que presentin la totalitat o una part de la documentació justificativa del compliment dels 
+requisits previs si es considera que hi ha dubtes raonables sobre la vigència o fiabilitat del 
+DEUC o declaració responsable, o si cal per al bon desenvolupament del procediment.  
+- que aclareixin o esmenin errors en les ofertes quan siguin de tipus material o formal, no 
+substancials i no impedeixin conèixer el sentit de l’oferta, sempre que no comporti una 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 2/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P3 ---
+ 
+ 
+3 
+ 
+modificació o concreció de la mateixa i, per tant, conculqui el principi d’igualtat de tracte entre 
+les empreses licitadores. 
+- que justifiquin i desglossin raonadament i detalladament el baix nivell de preus o de costos 
+o de qualsevol altre paràmetre sobre la base del qual s’hagi definit l’anormalitat de l’oferta, 
+tot presentant la documentació amb les precisions i justificacion s que consideri oportunes 
+en relació a la viabilitat de l’oferta.  
+- que presentin la documentació justificativa del compliment dels requisits que li siguin 
+requerits, conforme l’exigit a la clàusula 4 d’aquest Plec i constitueixi la garantia definitiva.  
+- que esmenin, justifiquin, acreditin o presentin qualsevol altra documentació o aspecte que 
+considerin escaients els serveis depenent de l’òrgan de contractació, la Mesa de 
+contractació o l’òrgan de contractació al llarg del procediment, conforme l’hi sigui comunicat 
+o requerit a l’eina del Sobre Digital.   
+Aquesta acceptació integra de les comunicacions i notificacions per mitjans electrònics i, en 
+particular, de l’ús de l’eina de Sobre digital, comporta consentir la seva validesa per 
+determinar el contingut dels requeriments que es dirigeixin als licitadors; com també pel que 
+fa a l’establiment dels terminis que es confereixin en cada cas. Finalment, també accepten 
+que aquest canal esdevé l’adient per vehicular l’aportació de la documentació que s’escaigui, 
+a fi de donar compliment als requeriments que se’ls hi comuniquin o notifiquin en el marc del 
+present procediment 
+ 
+ 
+3. Interpretació del contracte  
+ 
+3.1. De conformitat amb el que estableixen els articles 189 i 190 de la Llei 9/2017, del 8 de 
+novembre, de contractes del sector públic (LCSP), per la qual es transposen a l’ordenament 
+jurídic espanyol les directives del Parlament Europeu i del Consell 2014/23/UE i 2014/24/UE, 
+del 26 de febrer del 2014, l’òrgan de contractació té la prerrogativa d’interpretar el contracte, 
+resoldre els dubtes que apareguin en relació amb el seu compliment, modificar -lo per raó 
+d’interès públic, acordar-ne la resolució i determinar-ne els efectes.  
+ 
+3.2. Els acords que s’adoptin en aquesta qüestió s’han d’establir dins dels límits i amb 
+subjecció a les previsions de la llei, especialment les que estableix l’article 191 de la LCSP. 
+ 
+3.3. Totes les qüestions litigioses que puguin sorgir en relació amb la interpretació, la 
+modificació i la resolució d’aquest contracte les ha de resoldre l’òrgan de contractació, els 
+acords del qual són immediatament executius i, un cop exhaurida la via a dministrativa, 
+poden ser impugnats mitjançant un recurs contenciós administratiu davant els jutjats i 
+tribunals de Barcelona, conforme amb el que disposa la llei reguladora d’aquesta jurisdicció, 
+amb renúncia expressa del contractista a la jurisdicció dels tribunals del seu domicili. 
+ 
+ 
+4. Condicions que han de reunir els licitadors. Capacitat i solvència  
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 3/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P4 ---
+ 
+ 
+4 
+ 
+4.1. Només poden ser licitadors les persones naturals o jurídiques, espanyoles o 
+estrangeres, que tinguin plena capacitat d’obrar, que no incorrin en cap de les 
+circumstàncies que l’article 71 de la LCSP declara com a motius de prohibició de contractar, 
+i que disposin de la requerida solvència econòmica, financera i tècnica o professional o la 
+classificació.  
+ 
+4.2. Els licitadors han de tenir les habilitacions empresarials o professionals que, si escau, 
+siguin exigibles per a l’acompliment de l’activitat o la prestació que constitueix l’objecte del 
+contracte. 
+Els licitadors han d’aportar el certificat d’inscripció en el Registre Electrònic de Licitadors de 
+la Generalitat de Catalunya (RELIC) o en el Registre Oficial de Licitadors i Empreses 
+Classificades de l’Estat (ROLECE), en els termes que fixa la disposició addicional setzena.  
+Aquesta previsió relativa a la inscripció de tots els licitadors a algun dels registres esmentats 
+abans de la data de presentació de les ofertes s’aplica llevat que aquesta circumstància en 
+limiti la concurrència.  
+En aquest cas, la solvència exigida, que s’eximia d’acreditar als licitadors amb el benentès 
+que aquesta informació està inscrita en els registres esmentats, s’ha d’acreditar 
+documentalment. 
+4.3. En cas de persones jurídiques, les prestacions objecte del contracte han d’estar 
+compreses dins dels seus fins, objecte o àmbit d’activitat, d’acord amb els seus estatuts o 
+regles fundacionals. 
+ 
+4.4. D’acord amb el que disposa l’article 70 de la LCSP, no poden concórrer a la licitació les 
+empreses que hagin participat en l’elaboració de les especificacions tècniques o dels 
+documents preparatoris del contracte, sempre que aquesta participació pugui  provocar 
+restriccions a la lliure concurrència o significar un tracte privilegiat respecte de les altres 
+empreses licitadores. 
+ 
+Les condicions que s’estableixen legalment per contractar s’han de complir abans de la 
+finalització del termini de presentació de propostes i han de subsistir en el moment de la 
+perfecció del contracte, d’acord amb l’article 140.4 de la LCSP. 
+ 
+De conformitat amb l’article 140.3 de la LCSP, els licitadors s’obliguen a aportar, en 
+qualsevol moment abans de la proposta d’adjudicació, tota la documentació exigida quan 
+els sigui requerida, sens perjudici del que estableix la clàusula 13 del present plec.  
+ 
+4.5. Unions d’empreses 
+ 
+• Si dues empreses o més concorren a la licitació constituint una agrupació 
+temporal, cadascuna ha d’acreditar la seva personalitat i capacitat d’obrar, tot 
+indicant els noms i les circumstàncies dels empresaris que la subscriguin i la 
+participació de cadasc un, així com assumir el compromís de constituir -se 
+formalment en unió temporal en cas de ser adjudicatària del contracte. 
+L’esmentat document ha d’anar signat pels representants de cadascuna de les 
+empreses components de la unió.  
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 4/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P5 ---
+ 
+ 
+5 
+ 
+• Els empresaris que hi concorrin agrupats en unions temporals resten obligats 
+solidàriament i han de nomenar un representant o apoderat únic de la unió amb 
+poder suficient per exercir els drets i complir les obligacions que es derivin del 
+contracte fins a l a seva extinció, sens perjudici de l’existència de poders 
+mancomunats que puguin atorgar per cobraments i pagaments de quantia 
+significativa.  
+ 
+• És aplicable el que disposa l’article 59 de la LCSP. 
+ 
+4.6 Solvència dels licitadors 
+ 
+Solvència econòmica i financera  
+ 
+Volum anual de negocis referit al millor exercici dins els tres últims anys ha de tenir un valor 
+mínim de 22.802,00 IVA no inclòs. 
+ 
+Solvència tècnica o professional  
+ 
+El licitador haurà de ser distribuïdor autoritzat del programari BimCollab. El certificat l’ha 
+d’emetre l’empresa KUBUS B.V., en qualitat de propietària del producte indicat. 
+ 
+ 
+4.7. Acreditació de la capacitat del licitador 
+A l’efecte d’acreditar la personalitat i la capacitat d’obrar, la representació, l’habilitació 
+professional o empresarial, la solvència econòmica i financera i, si escau, la classificació, els 
+licitadors han d’estar inscrits en el RELIC o en el ROLECE, d’acord amb la clàusula 4.2. 
+ 
+ 
+5. Pressupost de licitació  
+ 
+5.1. El pressupost màxim de licitació és de 32.793,00 euros, sense incloure-hi l’impost sobre 
+el valor afegit (IVA).  
+5.2. El preu comprèn la totalitat de les prestacions del contracte, és a dir: 
+a) Tots els conceptes que es fan constar al Plec de prescripcions tècniques. 
+b) Les despeses, si escau, de la formalització del contracte. 
+c) La imposició fiscal que es pugui derivar del contracte i de l’activitat del contractista 
+en la seva execució. 
+d) El cost de totes càrregues laborals. 
+e) Les despeses de transport i lliurament dels béns objecte del subministrament fins al 
+lloc convingut i, si escau, les despeses de muntatge i d’instal·lació, que no poden 
+superar el 49 % del preu màxim del contracte. 
+f) Els impostos, les taxes o les despeses de qualsevol mena que corresponguin a la 
+sol·licitud i l’obtenció de visats, permisos i llicències necessaris per a l’execució del 
+contracte, si escauen. 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 5/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P6 ---
+ 
+ 
+6 
+ 
+5.3. El valor estimat del contracte, a l’efecte del que disposen l’article 101 i concordants de 
+la LCSP, és de 32.793,00 euros, IVA exclòs.  
+ 
+Per calcular el valor estimat del contracte es pren en consideració tota la seva possible 
+durada i s’inclou l’import dels costos directes (incloses les despeses de personal), costos 
+indirectes, despeses generals d’estructura i benefici industrial, així com  les eventuals 
+modificacions i pròrrogues, sense incloure l’IVA: 
+ 
+ 
+ 
+5.4. El pressupost base de licitació, a l’efecte del que disposa l’article 100 de la LCSP, és de 
+32.793,00 euros + 6.886,53 euros (21 % de l’IVA) = 39.679,53  euros. 
+ 
+El càlcul del PBL s’ha fet d’acord a preus de mercat que s’exposen a continuació (l’IVA 
+exclòs): 
+ 
+ 
+ 
+ 
+6. Revisió de preus  
+ 
+Aquest contracte no està subjecte a revisió de preus.  
+ 
+ 
+7. Consignació pressupostària  
+ 
+La despesa a què fa referència la clàusula 5.1 anterior, amb la inclusió de l’IVA que 
+correspongui, s’ha de satisfer de la manera següent amb càrrec a l’aplicació pressupostària 
+G1020 92000 20600 amb el desglossament següent:  
+− 2027: 13.226,51 euros. 
+− 2028: 13.226,51 euros. 
+− 2029: 13.226,51 euros 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 6/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P7 ---
+ 
+ 
+7 
+ 
+Tot això d’acord amb l’autorització que, per a despeses plurianuals, estableix l’article 174 de 
+la Llei reguladora de les hisendes locals i la base 2 0 d’execució del pressupost de l’AMB, i 
+subordinat al crèdit que es consigni als pressupostos respectius. 
+L’adjudicació del contracte resta sotmesa a la condició suspensiva d’aprovació definitiva del 
+pressupost de 202 7 i l’existència de crèdit adequat i suficient al mateix per finançar les 
+obligacions que es deriven del contracte. Tot això conforme a l’article 117.2 i la disposició 
+addicional tercera, apartat segon, de la LCSP. 
+ 
+ 
+8. Termini d’execució  
+ 
+La durada del contracte serà de tres anys, de conformitat amb el que estableix l’art 29 de la 
+LCSP.  
+El contracte no preveu cap pròrroga. 
+ 
+ 
+ 
+Capítol II 
+ 
+ADJUDICACIÓ DEL CONTRACTE 
+ 
+ 
+ 
+ 
+9. Procediment d’adjudicació 
+ 
+Atès el que disposen els articles 131 i 159.6 de la LCSP, i tenint en compte les 
+característiques de la prestació que cal satisfer i que el pressupost màxim de la licitació, IVA 
+exclòs, és el que resulta de la clàusula 5.1 anterior, l’adjudicació del contr acte la fa l’òrgan 
+de contractació mitjançant un procediment obert simplificat abreujat aplicant els criteris 
+d’adjudicació que es detallen a la clàusula següent. 
+ 
+ 
+10. Criteris d’adjudicació 
+ 
+D’acord amb el que estableix la LCSP i en el marc d’aquesta licitació, on l’abast i les 
+prestacions estan perfectament definides, s’opta per un únic criteri basat en el preu, tal i com 
+s’especifica al llarg d’aquest epígraf. 
+Criteris valorables mitjançant xifres o percentatges 
+Es considera un únic criteri valorable mitjançant xifres o percentatges, el qual es detalla a 
+continuació:  
+• Import total (IVA exclòs) del subministrament de les subscripcions de programari 
+BimCollab especificats al 2n punt d’aquest document. Fins a 100 punts.  
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 7/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P8 ---
+ 
+ 
+8 
+ 
+• Per determinar les valoracions econòmiques (Pot) de la proposta d’aquest concepte, 
+s’aplicarà un criteri de proporcionalitat que ve determinat per la següent fórmula i 
+condicionats:  
+ 
+ 
+• Oferta amb l’import total mínim: 100 punts.  
+• Oferta amb l’import total coincident amb l’import de referència de l’expedient: 0 punts.  
+• Oferta que excedeixi l’import de referència de l’expedient: exclosa.  
+ 
+L’import total no podrà superar en cap cas el pressupost base de licitació 
+ 
+OFERTES ANORMALMENT BAIXES  
+D’acord amb el que estableix l’article 149 de la LCSP, es considerarà i es calcularà les 
+possibles ofertes anormalment baixes d’acord amb els paràmetres establerts a l’art. 85 del 
+RGLCAP. 
+ 
+11. Propostes dels interessats  
+ 
+11.1. Les propostes dels interessats han d’estar subjectes a tot el que preveuen les clàusules 
+del present plec i del Plec de prescripcions tècniques. El fet de presentar -se comporta 
+l’acceptació íntegra i incondicionada del seu contingut per part del proposant.  
+ 
+11.2. L’import de la proposta econòmica no pot superar en cap cas el preu unitari màxim de 
+licitació que estableix la clàusula 5.1 del present plec. 
+ 
+11.3. Les propostes s’han de presentar en la forma, el termini i el lloc indicats a l’anunci de 
+la licitació.  
+L’anunci d’aquesta licitació es publica al Perfil de contractant. La documentació està 
+disponible a:  
+https://contractaciopublica.cat/perfil/AMB. 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 8/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P9 ---
+ 
+ 
+9 
+ 
+11.4. D’acord amb la disposició addicional primera del DL 3/2016, serà suficient l'ús de la 
+signatura electrònica avançada basada en un certificat qualificat de signatura electrònica en 
+els termes previstos en el Reglament (UE) 910/2014/UE, del Parlament E uropeu i del 
+Consell, de 23 de juliol de 2014, relatiu a la identificació electrònica i els serveis de confiança 
+per a les transaccions electròniques en el mercat interior i pel qual es deroga la Directiva 
+1999/93/CE. Per tant, aquest és el nivell de segur etat mínim necessari del certificat de 
+signatura electrònica admesa per a la signatura del DEUC i de l’oferta.  
+Pel que fa als certificats estrangers comunitaris, s’acceptaran els certificats qualificats a 
+qualsevol país de la Unió Europea d’acord amb l’article 25.3 del Reglament (UE) 
+910/2014/UE sobre identificació electrònica i serveis de confiança, esmentat, el qual disposa 
+que “una signatura electrònica qualificada basada en un certificat qualificat emès a un Estat 
+membre serà reconeguda com a signatura electrònica qualificada a la resta dels Estats 
+membres”. 
+11.5. Les ofertes o propostes s’han de presentar en un únic document, signat 
+digitalment pel licitador o la persona que el representi . S’ha de fer constar la 
+denominació de la licitació, la menció del seu contingut i el nom o raó social del candidat.  
+11.6. Els licitadors han de presentar -se electrònicament a través de l’eina integrada en la 
+Plataforma de Serveis de Contractació Pública  
+(https://contractaciopublica.cat/ca/perfils-contractant/detall/28027859?categoria=0), la qual 
+incorpora, entre les funcionalitats disponibles, la presentació telemàtica d’ofertes i, un cop 
+dins l’anunci de licitació, es pot accedir a una guia explicativa.  
+Les propostes s’han de presentar en la forma, el termini i al lloc indicats a l’anunci de licitació 
+mitjançant un únic arxiu digital. 
+ 
+SOBRE ÚNIC 
+ 
+PROPOSTA PER PRENDRE PART EN LA LICITACIÓ PÚBLICA PER PROCEDIMENT 
+SIMPLIFICAT ABREUJAT PER A LA CONTRACTACIÓ DEL SUBMINISTRAMENT DE LA 
+SUBSCRIPCIÓ DE LLICÈNCIES DE PROGRAMARI BIMCOLLAB   
+ 
+Té la denominació «SOBRE ÚNIC» i ha de contenir: 
+ 
+A) El document europeu únic de contractació (DEUC) o una declaració responsable, 
+indistintament. 
+ 
+Les empreses licitadores poden trobar el DEUC als enllaços següents:  
+ 
+https://visor.registrodelicitadores.gob.es/espd-web/filter?lang=es 
+ 
+https://contractacio.gencat.cat/ca/contractar-administracio/deuc 
+ 
+Els licitadors que optin per la declaració responsable, han d’omplir el model de l’annex 
+d’aquest plec. 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 9/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P10 ---
+ 
+ 
+10 
+ 
+Tant si és a través del DEUC com si és per una declaració responsable, les declaracions 
+han de contenir el següent:  
+ 
+— Que la societat està constituïda vàlidament i que, de conformitat amb el seu objecte social, 
+es pot presentar a la licitació, així com que el signatari del DEUC té la representació deguda 
+per presentar la proposta i el DEUC. 
+— Que compleix els requisits de solvència econòmica i financera, i tècnica i professional, de 
+conformitat amb els requisits mínims que exigeix aquest plec. 
+— Que no està incursa en prohibició de contractar. 
+— Que la plantilla de l’empresa (en cas de disposar de 50 treballadors o més) està integrada 
+per un nombre de treballadors amb discapacitat no inferior al 2 % o que s’ha adoptat alguna 
+de les mesures alternatives que preveu la legislació vigent. 
+— Que l’empresa disposa d’un pla d’igualtat d’oportunitats entre dones i homes i que aquest 
+resta inscrit al Registre laboral corresponent (en el cas de disposar de 50 o més treballadors).  
+— Que compleix la resta de requisits que estableix aquest plec i que es poden acreditar 
+mitjançant el DEUC. 
+ 
+Així mateix, s’hi ha d’incloure el nom, els cognoms i el NIF de la persona o les persones 
+autoritzades per accedir a les notificacions electròniques, així com les adreces de correu 
+electrònic on s’han d’enviar aquestes notificacions. Per tal de garantir la  recepció de les 
+notificacions electròniques, es recomana designar més d’una persona autoritzada a rebre -
+les, així com diverses adreces de correu electrònic suplementàries a les que s’han indicat. 
+Aquestes dades s’han d’incloure en l’apartat relatiu a «Persona o persones de contacte» de 
+la part II.A del DEUC o bé a la mateixa declaració responsable.  
+ 
+A més, les empreses licitadores han d’indicar en el DEUC o la declaració responsable, si 
+escau, la informació relativa a la persona o les persones habilitades per representar -les en 
+aquesta licitació. El DEUC o la declaració responsable s’ha de presentar s ignat 
+electrònicament per la persona o les persones que tenen la representació deguda de 
+l’empresa per presentar la proposta.  
+ 
+En cas d’empreses que concorrin a la licitació amb el compromís d’agrupar-se en una unió 
+temporal si són adjudicatàries del contracte, cadascuna ha d’acreditar la seva personalitat, 
+capacitat i solvència i presentar un DEUC o una declaració responsable per separat. A més 
+del DEUC o la declaració responsable, han d’aportar un document on consti el compromís 
+de constituir-se formalment en unió temporal en cas de ser adjudicatàries del contracte.  
+ 
+En cas que l’empresa licitadora recorri a la solvència i als mitjans d’altres empreses, de 
+conformitat amb el que preveu l’article 75 de la LCSP, o tingui la intenció de subscriure 
+subcontractes, ha d’indicar aquesta circumstància en el DEUC o declaració r esponsable i 
+s’ha de presentar un altre DEUC o declaració responsable per separat per a cadascuna de 
+les empreses a la solvència de les quals recorri o que tingui intenció de subcontractar. 
+ 
+Les empreses licitadores que figurin en una base de dades nacional d’un estat membre de 
+la Unió Europea, com un expedient virtual de l’empresa, un sistema d’emmagatzematge 
+electrònic de documents o un sistema de prequalificació , d’accés gratuït, només han de 
+facilitar en cada part del DEUC o declaració responsable la informació que no figuri en 
+aquestes bases. Així, les empreses inscrites en el RELIC, regulat pel Decret 107/2005, del 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 10/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P11 ---
+ 
+ 
+11 
+ 
+31 de maig, o en el ROLECE només estan obligades a indicar en el DEUC o declaració 
+responsable la informació que no figuri inscrita en aquests registres o la que no hi consti 
+vigent o actualitzada. En tot cas, aquestes empreses han d’indicar en el DEUC o declaració 
+responsable la informació necessària que permeti a l’òrgan de contractació, si escau, accedir 
+als documents o certificats justificatius corresponents.  
+ 
+L’aportació de la documentació justificativa del compliment dels requisits que exigeix aquest 
+plec, el compliment dels quals s’ha indicat en el DEUC o declaració responsable, l’ha 
+d’efectuar l’empresa licitadora en qui recaigui la proposta d’adjudicació per haver presentat 
+l’oferta més avantatjosa, amb caràcter previ a l’adjudicació.  
+ 
+Tanmateix, l’òrgan de contractació o la mesa de contractació poden demanar a les empreses 
+licitadores que presentin la totalitat o una part de la documentació justificativa del compliment 
+dels requisits previs si consideren que hi ha dubtes raonables sobre la vigència o la fiabilitat 
+del DEUC o declaració responsable o si cal per al bon desenvolupament del procediment. 
+No obstant això, l’empresa licitadora que estigui inscrita en el RELIC o en el ROLECE o que 
+figuri en una base de dades nacional d’un estat membre de la Unió Europea d’accés gratuït 
+no està obligada a presentar els documents justificatius o cap altra prova documental de les 
+dades inscrites en aquests registres.  
+ 
+B) Una declaració de submissió als jutjats i als tribunals espanyols. 
+ 
+Les empreses estrangeres han d’aportar una declaració de submissió als jutjats i als 
+tribunals espanyols de qualsevol ordre per a totes les incidències que puguin sorgir 
+del contracte, amb la renúncia expressa al seu fur propi. 
+ 
+C) Una declaració, si escau, de pertinença a un grup empresarial, d’acord amb els 
+supòsits de l’article 42 del Codi de comerç, amb la indicació de totes les empreses 
+pertanyents al grup. 
+ 
+D) En cas de tractar-se d’una unió temporal d’empreses: el compromís d’agrupar-se 
+en una unió temporal (clàusula 4.5).  
+ 
+E) Declaració responsable de l’empresa de disposar d’un pla d’igualtat d’oportunitats 
+entre dones i homes i que aquest ha estat inscrit al Registre laboral corresponent, si 
+així es requereix: 
+ 
+DECLARACIÓ 
+ 
+El senyor/la senyora ……………………………………, amb NIF núm. ……………, 
+en nom propi/en representació de l’empresa ……………, en qualitat de ...............… 
+segons l’escriptura pública ………, amb CIF núm., DECLARA 
+RESPONSABLEMENT: 
+ 
+Que l’empresa disposa d’un pla d’igualtat d’oportunitats entre dones i homes i que 
+aquest està inscrit al Registre laboral corresponent (en el cas de disposar de 50 o 
+més treballadors) 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 11/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P12 ---
+ 
+ 
+12 
+ 
+ 
+  SÍ     
+  NO     
+  NO obligada per normativa en disposar de menys de 50 treballadors 
+ 
+Signatura. 
+ 
+ 
+F) La part de la proposta que sigui susceptible de ser ponderada mitjançant l’aplicació 
+de fórmules matemàtiques, és a dir, segons la clàusula 10, i, en concret, el model 
+que es proposa tot seguit signat pel proposant: 
+ 
+ 
+PROPOSTA PER PRENDRE PART EN LA LICITACIÓ PÚBLICA PER PROCEDIMENT 
+OBERT SIMPLIFICAT ABREUJAT PER A LA CONTRACTACIÓ DEL 
+SUBMINISTRAMENT DE LA SUBSCRIPCIÓ DE LLICÈNCIES DE PROGRAMARI 
+BIMCOLLAB   
+ 
+El senyor/la senyora (nom i cognoms), amb DNI * i residència a (localitat), al carrer *, 
+número *, assabentat/assabentada de l’anunci de licitació pública per procediment obert 
+simplificat abreujat per a la contractació  de la subscripció de llic ències de programari 
+BIMcollab, i de les condicions i els requisits que s’exigeixen en el Plec de prescripcions 
+tècniques i el Plec de clàusules administratives particulars, es compromet en nom (propi / 
+de l’empresa XXXXXXXXXXX la qual representa) a executar aquests treballs, amb estricta 
+subjecció als requisits i les condicions esmentats i conforme amb la proposta formulada en 
+el present sobre, per la quantitat de * euros, IVA exclòs (en lletres i xifres).  
+ 
+L’import de l’IVA, al 21 % és de …… euros.  
+ 
+Lloc, data i signatura.  
+ 
+12. Obertura de propostes i proposta de classificació i adjudicació  
+ 
+12.1. Finalitzat el termini de presentació, es procedeix a obrir les propostes presentades, i la 
+valoració de les propostes la fan els serveis tècnics en un termini no superior a set dies. 
+ 
+12.2. El licitador proposat com a adjudicatari, abans de l’adjudicació i dins del termini de set 
+dies hàbils a comptar de la data d’enviament del requeriment electrònic que preveu l’article 
+159.4 de la LCSP, ha de:  
+ 
+a) Acreditar, si escau, el compromís d’integració efectiva de la solvència amb mitjans 
+externs.  
+b) Acreditar la resta de circumstàncies consignades en la declaració o declaracions 
+responsables aportades i la resta que sigui exigible, tret de la solvència. 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 12/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P13 ---
+ 
+ 
+13 
+ 
+L’òrgan de contractació pot comprovar d’ofici en el RELIC o ROLECE que l’adjudicatari 
+proposat està constituït degudament, que el signatari de la proposta té poder suficient per 
+formular l’oferta i que té la solvència econòmica, financera i tècnica o, si e scau, la 
+classificació corresponent, i que no es troba incurs en cap prohibició per contractar, de 
+conformitat amb l’article 159.4.f).3r de la LCSP, sens perjudici del que preveuen la normativa 
+per a les empreses no espanyoles d’estats membres de la Unió Europea o dels estats 
+signataris de l’acord sobre l’Espai Econòmic Europeu i l’article 159.4.g) de la LCSP. En cas 
+de no estar inscrit en cap d’aquests dos registres, és obligatori que l’adjudicatari aporti tota 
+la documentació necessària per acreditar la personalitat i la capacitat d’obrar, la 
+representació, l’habilitació professional o empresarial, i la solvència econòmica i financera. 
+ 
+En cas de no presentar la documentació en el termini previst, s’entén que el licitador ha 
+retirat la seva oferta, se li exigeix l’import del 3 % del pressupost base de licitació, IVA exclòs, 
+en concepte de penalització, i es procedeix a favor del candidat següent en puntuació. 
+ 
+ 
+13. Adjudicació del contracte 
+ 
+13.1. L’òrgan de contractació ha de dictar una resolució motivada d’adjudicació a favor del 
+licitador que hagi presentat l’oferta més avantatjosa, sempre que aquest hagi presentat tota 
+la documentació i hagi acreditat que reuneix tots i cadascun dels requi sits exigits, de 
+conformitat amb el que estableix la clàusula 4. 
+ 
+13.2. L’acord d’adjudicació es notifica als candidats en la forma que preveu l’article 151 de 
+la LCSP i, simultàniament, es publica al Perfil de contractant. 
+ 
+13.3. Les ofertes presentades i la documentació relativa a la valoració d’aquestes són 
+accessibles de manera oberta per mitjans informàtics sense cap restricció des del moment 
+en què es notifiqui l’adjudicació del contracte. 
+ 
+ 
+13.bis. Desistiment del procediment d’adjudicació del contracte  
+El present procediment es tramita sotmetent l’adjudicació del contracte a la condició 
+suspensiva d’existència de crèdit adequat i suficient per finançar les obligacions derivades 
+d’aquest en l’exercici o exercicis corresponents, conforme amb el que estableix l’article 117.2 
+i la disposició addicional tercera, apartat segon, de la LCSP. 
+L’article 152 de la LCSP preveu que l’òrgan de contractació, abans de la formalització, pot 
+desistir del procediment tramitat si aquest té defectes que no es puguin esmenar.  
+Així doncs, en el supòsit que finalment no es consolidin efectivament els recursos que han 
+de finançar el present contracte, s’ha d’indemnitzar els licitadors admesos i que no hagin 
+estat exclosos per les despeses que la seva participació els hagi ocasiona t efectivament. 
+Aquestes s’han d’acreditar efectivament i, per satisfer -les, els esmentats licitadors han de 
+presentar prèviament la seva sol·licitud, quantificació i justificació davant d’aquesta 
+Administració. 
+Només se satisfan les despeses que hagin estat acreditades efectivament.  
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 13/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P14 ---
+ 
+ 
+14 
+ 
+En qualsevol cas, aquestes indemnitzacions tenen un import màxim de 500,00 euros. 
+ 
+ 
+Capítol III 
+ 
+FORMALITZACIÓ DEL CONTRACTE 
+ 
+14. Formalització del contracte  
+ 
+De manera ordinària, la formalització s’entén efectuada mitjançant l’acceptació de 
+l’adjudicació per part del contractista proposat, que ha de tenir lloc dins el termini de 15 dies 
+hàbils a comptar de l’endemà de la recepció de la notificació de l’adjudicació.  
+En el supòsit que l’adjudicatari sigui una unió temporal d’empreses, aquesta ha d’estar 
+formalment constituïda abans de l’acceptació de l’adjudicació i la formalització del contracte.  
+En tractar -se d’un contracte no susceptible de recurs especial, l’adjudicatari s’obliga a 
+formalitzar-lo mitjançant un document administratiu dins el termini de 15 dies hàbils a 
+comptar de l’endemà de la recepció de la notificació de l’adjudicació. 
+Ara bé, puntualment pot ser oportú formalitzar el contracte de conformitat amb el que 
+disposen els articles 153 i 159.6.g) de la LCSP. 
+ 
+Capítol IV 
+ 
+EXECUCIÓ DEL CONTRACTE 
+ 
+15. Responsable dels treballs 
+ 
+15.1. La direcció de serveis que ha proposat la contractació pot designar un tècnic, amb 
+titulació adequada i suficient, com a responsable d’aquests treballs, que és la senyora Élida 
+Ballarín García.  
+15.2. Conforme amb el que estableix l’article 62 de la LCSP, són funcions del responsable:  
+• Supervisar l’execució del contracte, adoptant i donant les ordres i les instruccions 
+adequades per aconseguir els objectius dels treballs i adequant-lo a l’interès públic 
+que es persegueix. 
+ 
+• Donar compte a l’òrgan de contractació de les incidències que sorgeixin en l’execució 
+dels treballs contractats perquè aquest adopti les resolucions oportunes com a òrgan 
+competent. 
+ 
+ 
+16. Lloc de lliurament del subministrament 
+ 
+El lliurament de l’objecte del subministrament s’ha de fer a la seu de la AMB. 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 14/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P15 ---
+ 
+ 
+15 
+ 
+ 
+17. Obligacions del contractista 
+ 
+17.1. El contracte s’ha d’executar amb subjecció estricta a les estipulacions que conté el 
+present Plec de clàusules administratives particulars, el Plec de prescripcions tècniques i les 
+ordres i les instruccions que, si escau, doni el responsable dels treballs O, si és el cas, doni 
+al contractista el responsable del contracte, en els àmbits de les seves competències. 
+17.2. Conforme amb el que disposa l’article 197 de la LCSP, l’execució del contracte es fa a 
+risc i ventura del contractista i aquest respon, en tot cas, de la qualitat dels béns i dels vicis 
+ocults que es puguin detectar en el termini de garantia. 
+ 
+17.3. El contractista no té dret a cap indemnització per causa de pèrdues, avaries i perjudicis 
+ocasionats als béns objecte del subministrament abans de lliurar-los a l’Administració, llevat 
+que aquesta hagi incorregut en mora en rebre’ls. 
+ 
+17.4. És obligació del contractista, de conformitat amb el que estableix l’article 194 de la 
+LCSP, indemnitzar tercers per tots els danys i perjudicis que ell mateix o el personal o els 
+mitjans que en depenguin els causin a conseqüència de les operacions q ue requereixi 
+l’execució del contracte. 
+ 
+17.5. El contractista s’obliga a complir, sota la seva responsabilitat exclusiva, les 
+disposicions vigents en matèria laboral, de seguretat social, de prevenció de riscos laborals 
+i de seguretat i salut en el treball, d’integració social de les persones am b discapacitat, 
+d’igualtat efectiva entre dones i homes, fiscal, de protecció de dades i mediambiental. 
+ 
+17.6. El contractista s’obliga a guardar confidencialitat respecte a les dades, les informacions 
+i els antecedents que, no tenint el caràcter de públics o notoris, li siguin confiats o dels quals 
+tingui coneixement en ocasió de l’encàrrec objecte d’aquesta contractació. 
+ 
+17.7. El contractista està obligat a fer totes les operacions que calguin per a la instal·lació, 
+la posada en funcionament o la posada en marxa dels béns que s’han de subministrar, de 
+conformitat amb el que estableix el Plec de prescripcions tècniques, considerant que el seu 
+cost està inclòs en el preu del contracte. 
+ 
+ 
+18. Obligacions del contractista en matèria de transparència 
+ 
+18.1. Dret d’accés a la informació pública: el contractista es compromet a facilitar a 
+l’Administració, en compliment de les obligacions de transparència a les quals resta sotmès, 
+la informació que li sigui requerida per tal de fer efectius la publicitat activa i el dret d’accés 
+dels ciutadans en relació amb la prestació contractada. 
+ 
+18.2. Transparència col·laborativa: l’adjudicatari resta obligat a facilitar a l’Administració la 
+informació que estableix la Llei 19/2014, del 29 de desembre, de transparència, accés a la 
+informació pública i bon govern, referent a les activitats directament relacionades amb el 
+sector públic. 
+ 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 15/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P16 ---
+ 
+ 
+16 
+ 
+19. Condició especial d’execució 
+ 
+19.1. De conformitat amb l’article 202 de la LCSP, les condicions especials d’execució del 
+contracte són les següents:  
+• En la mesura que sigui possible, totes les reunions de seguiment i coordinació del 
+contracte es faran de manera telemàtica, evitant així desplaçaments i contribuït a 
+rebaixar el nivell d’emissions de CO2.  
+19.2. Totes les condicions especials d’execució que formin part del contracte s’han d’exigir 
+a tots els subcontractistes. 
+  
+ 
+20. Clàusula sobre protecció de les dades personals 
+Ateses la naturalesa i les condicions del contracte, no es preveu la necessitat de dur a terme 
+cap tractament de dades personals en nom de l’AMB o de tercers en el seu nom. 
+ 
+ 
+21. Clàusula de bon govern 
+ 
+Els licitadors i els contractistes han d’adoptar una conducta èticament exemplar i actuar per 
+evitar la corrupció en qualsevol de les seves possibles formes.  
+ 
+En aquest sentit, i al marge de la resta de deures vinculats al principi d’actuació esmentat 
+en el punt anterior, derivats dels principis ètics i de les regles de conducta als quals els 
+licitadors i els contractistes han d’adequar la seva activitat, assume ixen particularment les 
+obligacions següents:  
+ 
+a) Comunicar immediatament a l’òrgan de contractació les possibles situacions 
+de conflicte d’interessos.  
+b) No sol·licitar, directament o indirectament, que un càrrec o un empleat públic 
+influeixi en l’adjudicació del contracte.  
+c) No oferir ni facilitar a càrrecs o empleats públics avantatges personals o 
+materials, ni per a ells mateixos ni per a persones vinculades amb el seu 
+entorn familiar o social.  
+d) No fer accions que posin en risc l’interès públic. 
+e) Respectar els principis de lliure mercat i de concurrència competitiva i 
+abstenir-se de tenir conductes que tinguin per objecte o puguin produir 
+l’efecte d’impedir, restringir o falsejar la competència com, per exemple, els 
+comportaments col·lusoris o de c ompetència fraudulenta (ofertes de 
+resguard, eliminació d’ofertes, assignació de mercats, rotació d’ofertes, etc.).  
+f) Denunciar qualsevol acte o conducta dirigit a les dites finalitats i relacionat 
+amb la licitació o el contracte dels quals tingui coneixement. 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 16/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P17 ---
+ 
+ 
+17 
+ 
+g) Aplicar la màxima diligència en el coneixement, el foment i el compliment de 
+la legalitat vigent. 
+h) Garantir el principi d’indemnitat als denunciants d’irregularitats. 
+ 
+ 
+22. Despeses per compte del contractista 
+ 
+El contractista està obligat a satisfer les despeses de tot ordre derivades de la licitació, la 
+formalització i el compliment del contracte. 
+ 
+ 
+23. Pagament del contracte 
+ 
+23.1. El pagament del preu del contracte s’efectua mitjançant la presentació de la factura o 
+factures, prèviament conformades pel responsable del treball i per la direcció de serveis 
+corresponent, en les quals el contractista ha d’incloure les dades o els requisits que conté 
+l’article 6 del Reial decret 1619/2012, del 30 de novembre, pel qual s’aprova el Reglament 
+pel qual es regulen les obligacions de facturació i es modifica el Reglament de l’impost sobre 
+el valor afegit. 
+El pagament es realitzarà mitjançant la presentació d’una factura per a cadascuna de les 
+tres anualitats contractades. 
+La presentació d’aquestes factures queda supeditada a l’autorització per part del 
+responsable del contracte designat per l’AMB. Aquesta autorització es produirà un cop s’hagi 
+verificat que s’ha realitzat el subministrament de les llicències objecte d’aquesta licitació. 
+23.2. El contractista ha de presentar la factura al registre de l’AMB en un termini màxim de 
+dos dies naturals des del lliurament del subministrament. A la factura s’ha d’indicar el servei 
+de l’AMB responsable del contracte, el número de l’expedient i el n úmero de document 
+comptable.  
+ 
+Les factures s’han d’emetre obligatòriament de manera electrònica. Es poden emetre les 24 
+hores del dia, qualsevol dia de l’any, entrant a l’apartat Tràmits de la web de l’AMB 
+http://www.amb.cat/factura-electronica, o bé entrant directament a la bústia electrònica de 
+l’AMB a través de l’enllaç https://efact.eacat.cat/bustia/?emisorld=173.  
+ 
+23.3. El contractista ha de presentar -la juntament amb el document «Certificacions 
+tributàries de contractistes i subcontractistes» (model 01C de l’Agència Tributària), que 
+exigeix l’article 43.1.f) de la Llei 58/2003, del 17 de desembre, general tributària. En cas que 
+no es presenti aquest document, l’ordenació de pagament queda en suspens fins a la seva 
+aportació efectiva, de conformitat amb el que disposa l’article 22.1. a) de la Llei 9/2015, de 
+l’1 d’octubre, del procediment administratiu comú de les administracions públiques. 
+ 
+23.4. L’AMB ha d’abonar l’import de la factura en els terminis, en les condicions i amb els 
+efectes que preveu l’article 216 de la LCSP en relació amb la disposició transitòria sisena 
+d’aquesta llei.  
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 17/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P18 ---
+ 
+ 
+18 
+ 
+23.5. La presentació de la factura o del certificat que preveu l’apartat 23.2 anterior fora dels 
+terminis que preveu la present clàusula interromp el còmput del termini màxim de pagament 
+que preveu l’article 216.4 de la LCSP.  
+ 
+ 
+24. Compliment dels terminis i penalitzacions 
+ 
+24.1. El contractista està obligat a complir els terminis d’execució del contracte que preveu 
+el present plec. En cas de demora en el compliment dels terminis per una causa que li sigui 
+imputable, l’Administració pot optar, indistintament, pel que establei x l’article 193.3 de la 
+LCSP, per la resolució del contracte o per la imposició d’una penalització de 0’60 euros/dia 
+per cada 1.000,00 euros del preu del contracte, IVA exclòs. 
+ 
+24.2. Cada cop que les penalitzacions per demora superin un múltiple del 5  % del preu del 
+contracte, l’òrgan de contractació està facultat per resoldre el contracte o acordar -ne la 
+continuïtat de l’execució amb la imposició de noves penalitats. 
+ 
+24.3. La imposició de la penalització no exclou la indemnització a què pugui tenir dret 
+l’Administració pels danys i els perjudicis ocasionats per la demora imputable al contractista. 
+ 
+24.4. La constitució en mora del contractista no requereix cap intimació prèvia per part de 
+l’Administració. 
+ 
+24.5. Si es produeix un retard en el compliment dels terminis per causes no imputables al 
+contractista, l’Administració pot, a petició d’aquest o bé d’ofici, concedir la pròrroga per un 
+temps igual al temps perdut, llevat que el contractista en sol·liciti un altre de més curt, d’acord 
+amb el que disposa l’article 195.2 de la LCSP. 
+ 
+ 
+25. Compliment defectuós o incompliment parcial de l’execució del subministrament 
+objecte del contracte 
+ 
+25.1. L’AMB ha de valorar i establir si el subministrament fet pel contractista s’adequa a les 
+prescripcions establertes per executar-lo i complir-lo correctament. Si escau, ha de requerir 
+l’execució de les prestacions contractades i l’esmena de deficiències observades en ocasió 
+de la seva recepció. Si el subministrament efectuat no s’ajusta a la prestació contractada a 
+conseqüència de vicis o defectes imputables al contractista, es pot rebutjar i l’AMB resta 
+exempta de l’obligació de pagament o, si escau, té dret a recuperar el preu satisfet.  
+ 
+25.2. Fins que no tingui lloc la recepció de l’encàrrec, el contractista respon del fet 
+d’executar-lo correctament i dels defectes que hi pugui haver.  
+ 
+25.3. El contractista queda exempt de responsabilitat si els defectes o la mala execució són 
+conseqüència d’una ordre de l’AMB.  
+ 
+25.4. L’AMB pot exigir l’esmena per part del contractista dels defectes, les insuficiències 
+tècniques, les errades materials, les omissions i les infraccions de preceptes legals o 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 18/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P19 ---
+ 
+ 
+19 
+ 
+reglamentaris que pugui tenir l’encàrrec objecte d’aquesta contractació i que siguin 
+imputables al contractista, i atorgar-li un termini no superior a un mes.  
+ 
+25.5. Si el contractista executa defectuosament l’objecte del contracte o no corregeix les 
+deficiències o els defectes detectats en el termini atorgat, l’òrgan de contractació pot optar 
+per resoldre el contracte amb la confiscació de la garantia constituïd a, o bé imposar-li una 
+penalització econòmica proporcional a la gravetat de l’incompliment, que es fixa en un màxim 
+de 2,00 euros/dia per cada 1.000,00 euros del preu del contracte, a comptar de l’endemà 
+del dia en què s’acabava el termini per esmenar els defectes, sense que es pugui superar el 
+10 % del pressupost del contracte.  
+ 
+ 
+26. Cessió i subcontractació 
+ 
+26.1. De conformitat amb el que s’estableix en l’article 214 de la LCSP, està prohibida la 
+cessió total o parcial dels drets i les obligacions del contracte, sense que hi hagi prèviament 
+l’autorització de l’òrgan de contractació i sempre que les qualitats tècniques o personals de 
+qui cedeix no hagin estat raó determinant de l’adjudicació del contracte. 
+L’autorització prèvia i expressa de l’Administració resta condicionada a la comprovació dels 
+requisits que estableix l’esmentat article 214 de la LCSP i, en particular, en primer lloc, al fet 
+que la cessió no és una restricció efectiva de la competència en  el mercat i, en segon lloc, 
+al fet que no comporta cap alteració substancial de les característiques de l’empresa 
+contractista si aquestes constitueixen un element essencial del contracte. 
+Addicionalment, cal que el cedent hagi executat, almenys, un 20 % de l’import del contracte. 
+No obstant això, aquest requisit no s’aplica si la cessió es produeix en cas que el contractista 
+estigui en concurs, malgrat que s’hagi obert la fase de liquidació, o en el supòsit que hagi 
+posat en coneixement del jutjat competent per a la declaració del concurs que ha iniciat les 
+negociacions per assolir un acord de refinançament o per obtenir adhesions a una proposta 
+anticipada de conveni, de conformitat amb la legislació concursal.  
+En tot cas, s’ha de comprovar, com a requisit indispensable previ a l’autorització, que el 
+concessionari té la capacitat per contractar amb l’Administració i la solvència exigible en 
+funció de la fase d’execució del contracte, havent d’estar degudament classificat, si escau, i 
+si no està incurs en cap causa de prohibició de contractar. La manca de compliment de 
+qualsevol d’aquests requisits comporta que es resolgui no atorgar l’autorització de la cessió.  
+La cessió es formalitza, entre l’adjudicatari i el cessionari, en escriptura pública.  
+El cessionari resta subrogat en tots els drets i obligacions que corresponien al cedent. 
+26.2. La possible subcontractació dels treballs objecte del contracte està sotmesa al 
+compliment de les disposicions que preveuen els articles 215 i 216 de la LCSP i, 
+especialment, al compliment dels requisits següents:  
+ 
+− L’empresa contractista ha de comunicar per escrit, després de l’adjudicació del 
+contracte i, a tot estirar, quan n’iniciï l’execució, a l’òrgan de contractació la intenció 
+de subscriure subcontractes, indicar la part de la prestació que pretén subcontractar 
+i la identitat, les dades del contacte i el representant o representants legals de 
+l’empresa subcontractista, justificar suficientment l’aptitud d’aquesta per executar-la 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 19/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P20 ---
+ 
+ 
+20 
+ 
+amb referència als elements tècnics i humans de què disposa i a la seva experiència, 
+i acreditar que no està incursa en prohibició de contractar. 
+ 
+Si l’empresa subcontractista té la classificació adequada per executar la part del 
+contracte objecte de la subcontractació, la comunicació d’aquesta circumstància és 
+suficient per acreditar-ne l’aptitud. 
+ 
+− L’empresa contractista ha de notificar per escrit a l’òrgan de contractació qualsevol 
+modificació que pateixi aquesta informació durant l’execució del contracte i tota la 
+informació necessària sobre els nous subcontractes. 
+ 
+− La subscripció de subcontractes està sotmesa al compliment dels requisits i les 
+circumstàncies que regula l’article 215 de la LCSP. 
+ 
+− La infracció de les condicions que estableixen aquesta clàusula i l’article 215 de la 
+LCSP per procedir a la subcontractació, així com la falta d’acreditació de l’aptitud de 
+l’empresa subcontractista o de les circumstàncies determinants de la situació 
+d’emergència o de les que fan urgent la subcontractació, té, en funció de la 
+repercussió en l’execució del contracte, les conseqüències següents:  
+ 
+a) la imposició a l’empresa contractista d’una penalització de fins a un 50  % de 
+l’import del subcontracte; o b) bé la resolució del contracte, sempre que es 
+compleixin els requisits que estableix el segon paràgraf de la lletra f) de l’apartat 1 
+de l’article 211 de la LCSP. 
+ 
+− Les empreses subcontractistes  estan obligades només davant l’empresa 
+contractista principal, la qual assumeix, per tant, la responsabilitat total de l’execució 
+del contracte davant l’Administració, de conformitat amb aquest plec i amb els termes 
+del contracte, incloent-hi el compliment de les obligacions en matèria mediambiental, 
+social o laboral a què es refereix la clàusula 22 d’aquest plec. El coneixement que 
+l’Administració tingui dels contractes subscrits o l’autorització que atorgui no alteren 
+la responsabilitat exclusiva del contractista principal.  
+ 
+− Les empreses subcontractistes no tenen acció directa davant de l’Administració 
+contractant per les obligacions que hi ha contret l’empresa contractista a 
+conseqüència de l’execució del contracte principal i dels subcontractes.  
+ 
+− En cap cas, l’empresa o les empreses contractistes no poden concertar l’execució 
+parcial del contracte amb persones inhabilitades per contractar d’acord amb 
+l’ordenament jurídic o que es trobin incurses en alguna de les causes de prohibició 
+de contractar que preveu l’article 71 de la LCSP. 
+ 
+− L’empresa contractista ha d’informar sobre qui exerceix la representació dels 
+treballadors de la subcontractació, d’acord amb la legislació laboral.  
+ 
+− Els subcontractes tenen, en tot cas, naturalesa privada. 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 20/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P21 ---
+ 
+ 
+21 
+ 
+ 
+− El pagament a les empreses subcontractistes i a les empreses subministradores es 
+regeix pel que disposen els articles 216 i 217 de la LCSP. 
+ 
+26.3. De conformitat amb l’apartat tercer de l’article 217 de la LCSP, escau, en tot cas, la 
+imposició de penalitzacions al contractista si, mitjançant una resolució judicial o arbitral ferma 
+aportada pel subcontractista o pel subministrador a l’òrgan de contractació queda acreditat 
+l’impagament per part del contractista a un subcontractista  o subministrador vinculat a 
+l’execució del contracte en els terminis que preveu la Llei 3/2004, del 29 de desembre, i 
+sempre que aquesta demora en el pagament no estigui motivada per l’incompliment d’alguna 
+de les obligacions contractuals assumides pel su bcontractista o pel subministrador en 
+l’execució de la prestació. La penalització que s’ha d’imposar es correspon al 5  % del preu 
+del contracte i pot reiterar-se cada mes mentre persisteixi l’impagament fins a aconseguir el 
+límit conjunt del 50 % d’aquest preu. La garantia definitiva respon de les penalitzacions que 
+s’imposin per aquest motiu. 
+ 
+26.4. En cas que el contractista incompleixi les seves obligacions envers els subcontractistes 
+o els treballadors intervinents al subministrament i que aquest incompliment derivi en una 
+demanda o reclamació a l’AMB, aquesta pot retenir les quantitats reclamades fins que 
+s’acrediti fefaentment el compliment de les obligacions reclamades. Si la reclamació és per 
+via judicial, l’AMB pot igualment retenir les quantitats reclamades en cas que aquesta 
+Administració sigui igualment demandada. En cas que els tribunals declarin que aquesta 
+Administració té algun tipus de responsabilitat solidària o subsidiàr ia i que es condemni 
+l’AMB a pagar quantitats per l’incompliment del contractista principal, aquesta Administració 
+ha d’abonar les quantitats a càrrec del contractista, bé de les quantitats retingudes per 
+aquest motiu, bé a càrrec seu, i es reserva el dret  de reclamar aquestes quantitats al 
+contractista o compensar -les amb obligacions de l’esmentada empresa contractista, 
+establertes posteriorment. 
+ 
+ 
+ 
+Capítol V 
+MODIFICACIÓ DEL CONTRACTE 
+ 
+27. Modificació  
+27.1. El contracte es pot modificar per raons d’interès públic en els casos i en la forma que 
+preveu la subsecció 4a de la secció 3a del llibre segon del títol I i d’acord amb el procediment 
+que regulen els articles 191 i 207 de la LCSP. 
+27.2. En qualsevol cas, l’òrgan de contractació ha d’aprovar, prèviament a la seva execució, 
+la modificació del contracte, i ambdues parts han de subscriure la corresponent addenda al 
+contracte inicial, d’acord amb el que estableix l’article 203 de la LCSP, en relació amb l’article 
+153 d’aquesta llei. 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 21/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P22 ---
+ 
+ 
+22 
+ 
+28. Suspensió del treball objecte del contracte  
+28.1. Si l’Administració acorda la suspensió del contracte o aquesta té lloc per l’aplicació del 
+que disposa l’article 198.5 de la LCSP, se n’ha d’aixecar una acta en què, conforme amb el 
+que disposa l’article 208 de la LCSP, s’han de consignar les circums tàncies que ho han 
+motivat i la situació de fet en l’execució del contracte. 
+28.2. Acordada la suspensió, l’Administració ha d’indemnitzar el contractista pels danys i els 
+perjudicis soferts efectivament, que s’han de xifrar d’acord amb el que preveuen els apartats 
+2 i 3 de l’article 313 de la LCSP. 
+ 
+Capítol VI 
+FINALITZACIÓ DEL CONTRACTE 
+ 
+29. Compliment del contracte  
+29.1. El contracte s’entén complert pel contractista quan aquest hagi executat la totalitat del 
+seu objecte, de conformitat amb el que estableixen aquest plec i el Plec de prescripcions 
+tècniques i a satisfacció de l’Administració.  
+29.2. La conformitat de l’Administració s’expressa mitjançant un informe favorable del 
+director responsable del treball, que s’ha d’emetre, si és el cas, en un termini màxim d’un 
+mes des del lliurament del treball. 
+29.3. Si l’objecte del contracte no es pot donar per rebut, se n’ha de deixar constància 
+expressa i s’han de donar al contractista les ordres i les instruccions precises per corregir 
+els defectes observats o perquè procedeixi a una nova execució total de conformitat amb el 
+que s’ha pactat, i és aplicable el que preveu la clàusula 23 d’aquest plec. Si, malgrat tot, els 
+treballs executats no s’adeqüen a la prestació contractada a conseqüència de vicis o 
+defectes imputables al contractista, l’Administració pot  refusar-los, queda exempta de 
+l’obligació de pagament i té dret, si escau, a recuperar el preu satisfet.  
+ 
+30. Resolució i extinció del contracte  
+30.1. A banda del supòsit de compliment, el contracte s’extingeix quan es resol perquè 
+concorre alguna de les causes que preveuen els articles 211 i 313 de la LCSP i amb els 
+efectes que preveuen els articles 213, 313.2 i 313.3 d’aquesta mateixa llei. 
+30.2. És també causa de resolució l’incompliment per part del contractista del deure de 
+confidencialitat que preveu la clàusula 17.6 d’aquest plec. 
+ 
+31. Termini de garantia 
+D’acord amb l’article 210 de la LCSP, i atès que l’execució correcta del servei contractat és 
+comprovable en els termes que preveu la clàusula 29.2 d’aquest plec, no s’estableix cap 
+termini de garantia. 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 22/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P23 ---
+ 
+ 
+23 
+ 
+ 
+Capítol VII 
+RÈGIM DE RECURSOS I JURISDICCIÓ COMPETENT  
+32. Règim de recursos 
+32.1 Els actes de preparació i d’adjudicació, i els adoptats en relació amb els efectes i 
+l’extinció d’aquest contracte, són susceptibles de recurs potestatiu de reposició davant 
+l'òrgan que l'ha adoptat, d’acord amb el que estableix la Llei 39/2015, d’1 d’octu bre, del 
+procediment administratiu comú de les administracions públiques, o del recurs contenciós 
+administratiu, de conformitat amb el que disposa la Llei 29/1998, de 13 de juliol, reguladora 
+de la jurisdicció contenciosa administrativa. 
+ 
+ 
+33.  Jurisdicció competent  
+ 
+L’ordre jurisdiccional contenciós administratiu és el competent per a la resolució de les 
+qüestions litigioses que es plantegin en relació amb la preparació, l’adjudicació, els 
+efectes, la modificació i l’extinció d’aquest contracte.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 23/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P24 ---
+ 
+ 
+24 
+ 
+ 
+ANNEX  
+ 
+Exp. 914787/26: Subministrament de la subscripció de llicencies de programari 
+BIMcollab 
+ 
+MODEL DE DECLARACIÓ RESPONSABLE  
+ 
+ 
+CAL INSERIR-LO EN EL SOBRE ÚNIC –per al procediment obert simplificat 
+abreujat únicament amb criteris automàtics. 
+ 
+ 
+El senyor/la senyora……………………………………, amb NIF núm. ……………, en nom 
+propi/en representació de l’empresa ……………, en qualitat de …, i segons l’escriptura 
+pública autoritzada davant del notari ……, en data …… i amb número de protocol … o 
+document ..., amb CIF núm. .............., domiciliada a…………, al carrer ............ ............, 
+núm. ……… (persona de contacte …………………, adreça de correu electrònic …………… 
+i telèfon núm. ……………), opta a la contractació relativa a ( consigneu l’objecte del 
+contracte i els lots, si escau) i DECLARA RESPONSABLEMENT: 
+ 
+− Que el perfil d’empresa és el següent: 
+ 
+Tipus 
+d’empresa 
+Característiques Marqueu amb 
+una creu 
+Microempresa 
+Menys de 10 treballadors, amb un volum de 
+negocis anual o balanç general anual no superior a 
+2.000.000,00 d’euros. 
+ 
+Petita empresa 
+Menys de 50 treballadors, amb un volum de 
+negocis anual o balanç general anual no superior a 
+10.000.000,00 d’euros. 
+ 
+Mitjana 
+empresa 
+Menys de 250 treballadors, amb un volum de 
+negocis anual no superior a 50.000.000,00 d’euros 
+o balanç general anual no superior a 43.000.000,00 
+d’euros. 
+ 
+Gran empresa 
+250 treballadors o més, amb un volum de negocis 
+anual superior a 50.000.000,00 d’euros o balanç 
+general anual superior a 43.000.000,00 d’euros. 
+ 
+ 
+− Que les facultats de representació que té són suficients i vigents (si s’actua per 
+representació); que reuneix totes i cadascuna de les condicions establertes legalment i 
+que no incorre en cap de les prohibicions per contractar amb l’Administració que 
+preveuen els articles del 65 al 97 de la LCSP. 
+− Que està al corrent del compliment de les obligacions tributàries i amb la Seguretat 
+Social. 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 24/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P25 ---
+ 
+ 
+25 
+ 
+− Que està inscrit en el Registre de licitadors de la Generalitat de Catalunya o de 
+l’Administració General de l’Estat i que les dades que hi consten no han experimentat 
+cap variació.  
+− Que disposa de l’habilitació empresarial o professional, així com de la solvència 
+econòmica i financera i tècnica o professional, exigides en els termes de la clàusula 4 
+del Plec de clàusules administratives particulars. 
+ 
+− Que, en el cas de recórrer a solvència externa, compta amb el compromís per escrit de 
+les entitats corresponents per disposar dels seus recursos i capacitats per utilitzar -los 
+en l’execució del contracte. 
+− Que, en cas que les activitats objecte del contracte impliquin un contacte habitual amb 
+menors d’edat, disposa de les certificacions que s’estableixen legalment i vigents per 
+acreditar que totes les persones que s’adscriguin a l’acompliment d’aquestes activitats 
+no han estat condemnades per sentència ferma per algun delicte contra la llibertat i la 
+indemnitat sexuals. 
+− Que compleix tots els deures que estableix la Llei 31/1995, del 8 de novembre, de 
+prevenció de riscos laborals en matèria preventiva, i que disposa dels recursos humans 
+i tècnics necessaris per fer front a les obligacions que puguin derivar-se del Reial decret 
+171/2004, del 30 de gener, pel qual es desenvolupa l’article 24 de la Llei 31/1995, del 8 
+de novembre, de prevenció de riscos laborals, en matèria de coordinació d’activitats 
+empresarials. 
+− Que no ha subscrit cap acord amb altres operadors econòmics destinats a falsejar la 
+competència en l’àmbit d’aquest contracte i que no coneix cap conflicte d’interessos 
+vinculat a la seva participació en aquest procediment de contractació. 
+− Que, en cas que es tracti d’una empresa estrangera, se sotmet a la jurisdicció dels 
+jutjats i tribunals espanyols. 
+− Que la plantilla de l’empresa està integrada per un nombre de treballadors amb 
+discapacitat no inferior al 2  % o que s’ha adoptat alguna de les mesures alternatives 
+que preveu la legislació vigent. 
+ 
+  SÍ  
+   NO  
+   NO obligada per normativa 
+ 
+ 
+− Que l’empresa disposa d’un pla d’igualtat d’oportunitats entre dones i homes i que 
+aquest resta inscrit al Registre laboral corresponent. 
+ 
+  SÍ  
+   NO  
+   NO obligada per normativa  
+ 
+ 
+− Respecte de l’impost sobre el valor afegit (IVA), l’empresa:  
+• Està subjecta a l’IVA. 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 25/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P26 ---
+ 
+ 
+26 
+ 
+• No està subjecta a l’IVA o n’està exempta i les circumstàncies que donen lloc a la no 
+subjecció o a l’exempció són vigents. 
+ 
+− Respecte de l’impost sobre activitats econòmiques (IAE), l’empresa: 
+• Està subjecta a l’IAE. 
+• No està subjecta a l’IAE o n’està exempta i les circumstàncies que donen lloc a la no 
+subjecció o a l’exempció són vigents.  
+− Que, en cas que el licitador tingui intenció de concórrer a la licitació en unió temporal 
+d’empreses, declara: 
+• Que SÍ que té la intenció de concórrer-hi en unió temporal d’empreses: 
+(Indiqueu els noms i les circumstàncies dels integrants i la participació de 
+cadascun, així com l’assumpció del compromís de constituir-se formalment en unió 
+temporal en cas de ser adjudicataris.) 
+ 
+• Que NO té la intenció de concórrer-hi en unió temporal d’empreses. 
+ 
+− Es designa com a persona o persones autoritzades per rebre l’avís de les 
+notificacions, les comunicacions i els requeriments per mitjans electrònics a:  
+ 
+Persona 
+autoritzada* 
+DNI* Correu electrònic 
+professional* 
+Mòbil 
+professional 
+    
+    
+ 
+* Camps obligatoris. 
+ 
+Si l’adreça electrònica o el número de telèfon mòbil facilitats per rebre avisos de notificació, 
+comunicacions i requeriments queden en desús, s’ha de comunicar aquesta circumstància, 
+per escrit, a l’Àrea Metropolitana de Barcelona per tal de fer la modificació corresponent. 
+El licitador o contractista declara que ha obtingut el consentiment exprés de les persones a 
+qui autoritza per rebre les notificacions, les comunicacions i els requeriments derivats 
+d’aquesta contractació per tal que l’Àrea Metropolitana de Barcelona pugui  facilitar-les al 
+servei e-Notum a aquests efectes. 
+ 
+− Que, en cas que formulin ofertes empreses vinculades, el grup empresarial a què 
+pertanyen és (indiqueu les empreses que el componen).  
+− Que, en cas de ser proposat com a adjudicatari, es compromet a aportar la 
+documentació que s’assenyala en la clàusula 4 del Plec de clàusules administratives 
+particulars. 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 26/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES
+
+--- P27 ---
+ 
+ 
+27 
+ 
+(Data i signatura) 
+ 
+Codi per a validació :4AEPR-3DI3U-P7PTU
+Verificació :https://verificador.amb.cat/verificadorDocumento/home
+Aquesta és una còpia impresa del document electrònic referènciat : 27/27.
+APROVAT 
+AREA METROPOLITANA DE BARCELONA - PLEC CLAUSULES ADMINISTRATIVES

@@ -1,0 +1,229 @@
+--- P1 ---
+P.P.T.P. PARA EL SUMINISTRO DE SUSCRIPCION DE
+LICENCIAS DE SOFTWARE CAD 
+1/4
+1.-SITUACION ACTUAL Y OBJETIVOS: 
+El área de obras municipales ha dispuesto hasta la fecha de aplicaciones de 
+diseño en CAD, con licencias de Autodesk, que han permitido el desarrollo de los 
+trabajos necesarios para la redacción de proyectos de obras.
+Para el correcto funcionamiento de dicha área, se necesita aprovechar los 
+conocimientos previos en el manejo de programas de diseño gráfico del personal 
+municipal, especialmente del servicio de delineación, y avanzar en la formación y en la 
+adquisición de equipos que forzosamente deben ser cada día más potentes. El 
+programa debe integrarse en los programas ya dominados por el personal municipal, 
+de manera que la curva de aprendizaje sea óptima y permita obtener resultados desde 
+el primer momento de implementación del nuevo software.
+Por este motivo, y por ser una aplicación referente en el sector, se ha 
+seleccionado el paquete ofertado por Autodesk, que integra que integra los programas 
+de AutoCad (Software Cad en 2D y 3D), Revit (Planificación y diseño BIM en 
+arquitectura), Civil 3D (Software de diseño BIM en Ingeniería Civil), Infraworks 
+(Software de análisis y diseño para infraestructuras civiles) y Navisworks (Software de 
+detección de conflictos y coordinación avanzada), así como una serie de programas 
+complementarios que permiten de manera integrada analizar aspectos específicos de 
+diseño, como el software de trayectorias de barrido de vehículos, el modelado y 
+animación en 3D para la visualización de los diseños o el renderizado de los modelos.
+2.-OBJETO DEL CONTRATO
+El objeto del presente contrato la adquisición  del  suministro por suscripción 
+de 3 licencias de Autodesk Architecture, Engineering and Construcction Collection, 
+con una vigencia de tres años, así como el servicio de soporte técnico necesario para 
+su instalación y mantenimiento durante dicho periodo.
+El presente pliego tiene por objeto el establecimiento de las condiciones 
+técnicas por las que han de regularse dicho suministro de licencias de Software Cad 
+para la implantación de la metodología BIM en el Excmo. Ayuntamiento de Antequera.
+3.-CARACTERÍSTICAS DEL SUMINISTRO 
+El objetivo del presente contrato es obtener un suministro totalmente 
+externalizado de las licencias que a continuación se describen, para su utilización por 
+parte del Excmo. Ayuntamiento de Antequera en la elaboración y seguimiento de 
+proyectos a través de una metodología BIM.
+Las versiones de los productos instalados permitirán en todo momento el 
+tratamiento de ficheros de versiones anteriores e ira disponiendo e implementando las 
+posibles actualizaciones y últimas versiones ofrecidas por la empresa propietaria 
+durante la vigencia del contrato.
+Las licencias contaran con el soporte técnico ofrecido por el fabricante 
+(Autodesk) de manera conjunta con la propia suscripción de la licencia.
+El conjunto de aplicaciones deben cumplir con las siguientes especificaciones:
+Capacidad de trabajo nativa en formato .rvt.
+Capacidad de conexión a IFC.
+Capacidad de disponer de software de recorrido de vehículos.
+Modelado paramétrico BIM en 3D.
+Capacidad de conexión directa con sistemas GIS y ESRI.
+CSV: 07EA0037A16B00Q0B3I5I8W8Q4
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037A16B00Q0B3I5I8W8Q4
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JOSE ANTONIO DIAZ OROZCO-JEFE CENTRO PROCESO DE DATOS  -  10/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  10/11/2026 10:02:36
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P2 ---
+P.P.T.P. PARA EL SUMINISTRO DE SUSCRIPCION DE
+LICENCIAS DE SOFTWARE CAD 
+2/4
+Capacidad de análisis de modelos en función de geometría, materiales y 
+ubicación.
+Capacidad de renderizado.
+Capacidad de tratamiento de nubes de puntos en formatos compatibles 
+con BIM.
+Gestión documental en la nube, con compatibilidad de archivos en 
+extensiones pdf, dwg, dxf, ifc, rvt, entre otras.
+Capacidad de diseño preliminar y precalculo de elementos de obra civil.
+Integración con software de diseño de redes urbanas en base a 
+normativa española.
+Integración de software de trazado y recorrido de vehículos. Diseño de 
+rotondas.
+Lectura de curvas de nivel, a través de levantamiento de nubes de 
+puntos.
+Capacidad de análisis de tráfico en viales.
+Las tres licencias de Autodesk Architecture, Engineering and Construction 
+Collection deberán contar para ello con las últimas versiones de al menos los 
+siguientes programas:
+Revit
+Civil 3D
+AutoCad
+InfraWorks
+Navisworks Manage
+Autodesk Docs
+Advance Steel
+Insight
+FormIt Pro
+ReCap Pro
+Robot Structural Analysis Professional
+3ds Max
+Autodesk Rendering
+Vehicle Tracking
+Fabrication CADmep
+Structural Bridge Design
+Autodesk Drive
+Las suscripciones contratadas deberán suministrarse en el plazo de UN (1) 
+MES, a partir de la firma del contrato.
+El soporte técnico personalizado se realizará por técnico informático designado 
+por el contratista que deberá cumplir con las siguientes especificaciones:
+Especializado en soporte de software de diseño gráfico por ordenador.
+Avalado por ISO de soporte de IT de software diseño gráfico, 20.000-1.
+Experiencia acreditada de más de 5 años en soporte de la 
+administración pública.
+CSV: 07EA0037A16B00Q0B3I5I8W8Q4
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037A16B00Q0B3I5I8W8Q4
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JOSE ANTONIO DIAZ OROZCO-JEFE CENTRO PROCESO DE DATOS  -  10/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  10/11/2026 10:02:36
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P3 ---
+P.P.T.P. PARA EL SUMINISTRO DE SUSCRIPCION DE
+LICENCIAS DE SOFTWARE CAD 
+3/4
+4.-PRESUPUESTO
+El importe máximo de licitación es de CUARENTA MIL SEISCIENTOS 
+CINCUENTA Y SEIS EUROS (40.656,00 €), de los cuales TREINTA Y TRES MIL 
+SEISCIENTOS EUROS (33.600,00 €) corresponden a la base imponible y SIETE MIL 
+CINCUENTA Y SEIS EUROS (7.056,00 €) corresponden al 21% de I.V.A. del contrato.
+De la base imponible, 30.000,00 € corresponden a las tres suscripciones por 
+tres meses de las licencias AEC Collection de Autodesk y 3.600,00 €, corresponden al 
+servicio de instalación y soporte técnico durante el periodo de duración del contrato. 
+En dicho importe se encuentran incluidos todos los gastos que de acuerdo con 
+el presente pliego son de cuenta del adjudicatario, incluso los de desplazamiento, así 
+como todos los costes directos e indirectos a los que este haya de hacer frente para 
+presentar su oferta y cumplir con todas las obligaciones contractuales. 
+La facturación del suministro se podrá realizar en cuatro fases:
+- Suministro e instalación de las 3 licencias AEC Collection de Autodesk: 
+30.000,00 €, IVA no incluido, tras la instalación y puesta en 
+funcionamiento en los tres equipos informáticos.
+- Servicio de Soporte Técnico del 1º Año: 1.200,00 €, IVA no incluido, al 
+término del periodo.
+- Servicio de Soporte Técnico del 2º Año: 1.200,00 €, IVA no incluido, al 
+término del periodo.
+- Servicio de Soporte Técnico del 3º Año: 1.200,00 €, IVA no incluido, al 
+término del periodo.
+5.-REPRESENTANTES 
+El contratista designará una persona con poder y capacidad suficiente para 
+representarle en sus comunicaciones con el Ayuntamiento, dando su acreditación y 
+los datos para comunicarse con él al formalizar el contrato. 
+Las comunicaciones que haya de realizar el adjudicatario al Ayuntamiento por 
+causa de la ejecución del contrato se realizarán entre el representante de aquel y el 
+personal municipal, salvo aquellas cuestiones que deban efectuarse directamente ante 
+el Órgano de Contratación. Las comunicaciones deberán realizarse ordinariamente por 
+fax o correo electrónico, sin perjuicio de las comunicaciones telefónicas para 
+cuestiones que requieran mayor inmediatez. 
+El cambio de representante deberá ser comunicado a la otra parte, con quince 
+días de antelación.
+6.-INSPECCIÓN Y CONTROL 
+El control de calidad de la instalación y mantenimiento de las aplicaciones 
+informáticas se desarrollará por el adjudicatario de acuerdo con su propio sistema 
+interno de control de calidad, sin perjuicio de la potestad del Ayuntamiento de 
+verificar en cualquier momento la realización por parte del empresario de dicho control 
+de calidad. 
+El adjudicatario estará obligado a la corrección inmediata, en el plazo de 
+CINCO (5) DIAS HABILES, de los defectos o irregularidades que se detecten durante el 
+funcionamiento, sin derecho a indemnización por ello.
+CSV: 07EA0037A16B00Q0B3I5I8W8Q4
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037A16B00Q0B3I5I8W8Q4
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JOSE ANTONIO DIAZ OROZCO-JEFE CENTRO PROCESO DE DATOS  -  10/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  10/11/2026 10:02:36
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P4 ---
+P.P.T.P. PARA EL SUMINISTRO DE SUSCRIPCION DE
+LICENCIAS DE SOFTWARE CAD 
+4/4
+7.-PUESTA EN SERVICIO 
+La puesta en Servicio se producirá desde el mismo momento en que queden 
+instaladas las licencias y verificado su correcto funcionamiento en los tres equipos que 
+se designaran a dichos efectos.
+8.-DURACIÓN DEL CONTRATO 
+La duración estimada del contrato es de TRES (3) AÑOS, y comprenderá el 
+periodo del 1 de Febrero de 2027 al 31 de enero de 2030, ambos incluidos.
+En Antequera
+Jefe del Centro de Proceso de Datos
+(Fecha y firma electrónica al pie)
+José Antonio Diaz Orozco
+CSV: 07EA0037A16B00Q0B3I5I8W8Q4
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037A16B00Q0B3I5I8W8Q4
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JOSE ANTONIO DIAZ OROZCO-JEFE CENTRO PROCESO DE DATOS  -  10/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  10/11/2026 10:02:36
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 

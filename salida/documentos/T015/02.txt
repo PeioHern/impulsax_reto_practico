@@ -1,0 +1,364 @@
+--- P1 ---
+ 
+c/ Illes Balears, 25 · Polígono de Son Bugadelles · 07180 Santa Ponça · Calvià · Illes Balears · Tel. 971 699 200 · buzon@calvia2000.es 
+Página 1 de 7 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS PARTICULARES PARA LICITAR EL CONTRATO MIXTO 
+DE SUMINISTRO EN MODALIDAD SAAS DE LA APLICACIÓN DE GESTION DE RECURSOS 
+HUMANOS Y NÓMINAS A3INNUVA Y SERVICIO DE MANTENIMIENTO  
+1.- OBJETO DEL CONTRATO 
+El objetivo del presente pliego técnico es describir las especi ficaciones, características y necesidades 
+técnicas para la implantación del programa informático de gestión de recursos humanos A3Innuva Laboral 
+– Nóminas (hasta 800 trabajadores) junto con el módulo de gesti ón de la formación y el módulo de 
+WebServices (que permitirá integrarlo con aplicaciones externas) en la modalidad de suscripción (SaaS) 
+para 8 usuarios concurrentes. Tal implantación conlleva el análisis funcional, la configuración y puesta en 
+funcionamiento de A3INNUVA, incluida la migración de los datos existentes, hasta su total operatividad. 
+Asimismo, la empresa adjudicataria deberá ofrecer un servicio d e mantenimiento dando soporte técnico 
+a la misma durante la totalidad del periodo de servicio que se exige. Dicho servicio de mantenimiento 
+contemplará también las actualizaciones a realizar, y la formac ión y asesoramiento continuo, funcional y 
+técnico, de los usuarios finales de Calvià 2000. 
+2.- NECESIDAD E IDONEIDAD 
+La empresa Calvià 2000 se encarga de la recogida de residuos, l a limpieza viaria, el mantenimiento de 
+las redes de saneamiento, estaciones de impulsión y tratamiento  de aguas residuales, estaciones de 
+regeneración y red de distribución de estas, en el municipio de  Calvià. Desde el año 2018, la gestión de 
+los procesos de nómina, seguros sociales, IRPF, contratos de tr abajo, presentaciones telemáticas, etc. 
+se están realizando con la aplicación de gestión A3EQUIPO, de la empresa Wolters Kluwer, instalada en 
+la intranet de Calvià 2000. Dado que el soporte de actualizaciones para dicha modalidad tecnológica llega 
+a su fin, es necesario migrar a la aplicación A3INNUVA en la mo dalidad de suscripción con las mismas 
+prestaciones de las que se dispone actualmente. 
+ 
+3.- ALCANCE Y MODALIDAD DE LA PRESTACIÓN 
+ 
+3.1. Solvencia técnica y cualificación del contratista 
+Las empresas licitadoras deberán acreditar su condición de Partner Gold de Wolters Kluwer para la 
+solución A3INNUVA, así como su relación comercial con el fabricante y su autorización para prestar los 
+servicios objeto del contrato, destinados a garantizar el mantenimiento y el correcto funcionamiento de la 
+aplicación. 
+Asimismo, deberán disponer de las siguientes certificaciones: 
+ ISO 9001, de gestión de la calidad, aplicable al departamento de atención al cliente. 
+ ISO 14001, de gestión medioambiental 
+ ISO 27001, de gestión de la seguridad de la información. 
+ ENS de nivel medio, de cumplimiento del marco normativo de ciberseguridad en España.  
+Los contratistas que presten servicios o provean soluciones a l as entidades del Sector Público han de 
+cumplir con las obligaciones relativas a los sistemas de información y contar con las medidas necesarias 
+para cumplir la política de seguridad establecidas en el Real D ecreto 311/2022, por el que se regula el 
+Esquema Nacional de Seguridad y el alcance de dicha obligación vendrá determinado por lo dispuesto 
+en los pliegos. 
+Todos los trabajos objeto del contrato serán realizados por personal experto, cualificado y acreditado por 
+el fabricante para los productos y servicios correspondientes. 
+  
+
+--- P2 ---
+ 
+c/ Illes Balears, 25 · Polígono de Son Bugadelles · 07180 Santa Ponça · Calvià · Illes Balears · Tel. 971 699 200 · buzon@calvia2000.es 
+Página 2 de 7 
+ 
+3.2. Migración de datos 
+El contratista será responsable de prestar un servicio personalizado de migración y traspaso completo de 
+la base de datos del actual software A3EQUIPO a la solución A3INNUVA. 
+Este servicio incluirá la revisión de los datos migrados y el acompañamiento de un técnico especialista en 
+A3INNUVA, con el fin de garantizar la correcta transferencia de la información. 
+ 
+3.3. Soporte técnico y mantenimiento 
+La contratación incluirá el servicio anual de soporte y mantenimiento de la solución A3INNUVA y de todos 
+sus módulos, que comprenderá, como mínimo, las siguientes prestaciones: 
+ Instalación y aplicación de actualizaciones, incluidos los cambios legales que resulten necesarios, 
+así como las mejoras incorporadas a la aplicación. 
+ Atención al usuario para la resolución de consultas relacionada s con la operativa y el uso de la 
+aplicación. 
+ Soporte técnico ante incidencias, averías, errores de funcionam iento, resultados inesperados o 
+problemas derivados de actualizaciones y cambios legales. 
+El servicio de atención al cliente estará disponible, como míni mo, de lunes a viernes, de 9:00 a 16:00 
+horas, durante los días laborables. 
+Para la comunicación de consultas e incidencias, el contratista deberá poner a disposición de Calvià 2000, 
+como mínimo, una línea de atención telefónica y una dirección d e correo electrónico. Asimismo, deberá 
+ofrecer atención mediante una plataforma web para la gestión de consultas operativas. 
+La atención y el soporte se prestarán en idioma castellano.  
+La aplicación y todos sus módulos deberán permitir el uso simul táneo por un mínimo de ocho usuarios 
+concurrentes. 
+ 
+4. Formación 
+La contratación incluirá la formación necesaria para el uso y m anejo de la solución A3INNUVA y de sus 
+diferentes módulos, haciendo hincapié en las diferencias de funcionamiento respecto a A3EQUIPO. 
+La formación se impartirá de manera gradual, una vez configurados los correspondientes módulos. 
+Las sesiones se distribuirán e impartirán a demanda, de acuerdo  con las necesidades de Calvià 2000, 
+por personal experto y cualificado. El especialista responsable  de la formación deberá acreditar una 
+experiencia mínima de cinco años. 
+ 
+5.- EQUIPO DE TRABAJO 
+El licitador especificará los recursos humanos dedicados al pro yecto, así como los perfiles y roles 
+profesionales de los mismos. No será preciso que tengan dedicación a tiempo completo al contrato siendo 
+suficiente con que estén a disposición cuando las necesidades así lo requieran. 
+Los recursos implicados en el proyecto serán cuantos recursos técnicos y funcionales estime necesarios 
+el adjudicatario para la realización de los trabajos con la ded icación necesaria para la buena marcha de 
+estos. 
+Para ello el equipo de trabajo propuesto estará equilibrado en cuanto a conocimientos para dar respuesta 
+a los objetivos recogidos en el presente pliego y a los criterios de solvencia técnica recogidos en el mismo. 
+Este personal contará con las competencias, conocimientos y cua lificaciones necesarias. A lo largo del 
+
+--- P3 ---
+ 
+c/ Illes Balears, 25 · Polígono de Son Bugadelles · 07180 Santa Ponça · Calvià · Illes Balears · Tel. 971 699 200 · buzon@calvia2000.es 
+Página 3 de 7 
+desarrollo de la prestación, el responsable del Contrato podrá solicitar su relevo o sustitución debidamente 
+motivado. 
+Los licitadores deberán presentar en el sobre mixto el equipo de trabajo propuesto para la prestación del 
+servicio. En general, deberán presentar: 
+ Perfiles que forman parte del equipo de trabajo. 
+ Funciones específicas de cada uno de los perfiles dentro del equipo. 
+ Currículum de los perfiles propuestos, así como dedicaciones y funciones de estos. 
+ En su caso, copias de las certificaciones adecuadas y necesarias para sus funciones. 
+ 
+Los perfiles propuestos por el adjudicatario deberán adecuarse a los servicios detallados en el presente 
+pliego, y se incorporarán en la fecha de inicio del contrato, q ue se determinará de conformidad con lo 
+establecido en el presente pliego. 
+Las personas que intervengan en la demostración práctica de los criterios de adjudicación deberán formar 
+parte del equipo previsto para la ejecución del contrato. 
+Durante la ejecución del proyecto el adjudicatario no podrá modificar la composición del equipo encargado 
+del contrato sin el consentimiento explícito de Calvià 2000, qu e deberá evaluar la necesidad o 
+conveniencia de cualquier modificación del equipo. 
+La falsedad en el nivel de conocimientos técnicos de los perfiles que se incorporen, deducida del contraste 
+entre la información especificada en la oferta y los conocimientos reales demostrados en la ejecución de 
+los trabajos, implicará la imposición de penalidades y la susti tución de este y, en su caso, la resolución 
+del contrato. 
+Además, en el caso de que sea necesario realizar una sustitució n de un recurso, el adjudicatario se 
+compromete a remplazar dicho recurso por otro de igual perfil en un plazo no superior a 15 días laborables. 
+ 
+6.- ACUERDOS DE NIVEL DE SERVICIO, TIEMPO DE RESPUESTA Y RESOLUCIÓN 
+La prestación de los servicios objeto de este pliego estarán sujetos a acuerdos de nivel de servicio (ANS) 
+con penalizaciones asociadas en caso de incumplimiento. La finalidad de los ANS es establecer un marco 
+objetivo para medir el cumplimiento de los compromisos adquiridos en el contrato. 
+Se exige una disponibilidad mensual del sistema del 99,9%. 
+Las incidencias se clasificarán en críticas, altas, medias y ba jas, con la siguiente definición y tiempos de 
+respuesta y solución. 
+ 
+ 
+Prioridad Definición propuesta Ejemplos en nóminas 
+CRÍTICA 
+Incidencia que impide total o 
+sustancialmente realizar un proceso 
+esencial y puede impedir el pago de 
+nóminas o el cumplimiento de una 
+obligación legal dentro de plazo , sin 
+alternativa razonable. También 
+incidentes graves de seguridad o 
+integridad de datos. 
+No se puede calcular/recalcular la nómina/atrasos.; 
+cálculos masivos erróneos; imposibilidad de generar 
+fichero bancario/SEPA para pagar salarios en fechas 
+de pago; imposibilidad de generar o presentar 
+ficheros de cotización cuando vence el plazo; 
+imposibilidad de generar las nóminas en fechas de 
+pago, error generalizado en 
+bases/cotizaciones/IRPF; sistema completamente 
+inaccesible durante cierre; pérdida/corrupción de 
+datos; actualización legal que impide cerrar nómina.
+
+--- P4 ---
+ 
+c/ Illes Balears, 25 · Polígono de Son Bugadelles · 07180 Santa Ponça · Calvià · Illes Balears · Tel. 971 699 200 · buzon@calvia2000.es 
+Página 4 de 7 
+Prioridad Definición propuesta Ejemplos en nóminas 
+ALTA 
+Incidencia que afecta de forma 
+relevante a una funcionalidad esencial 
+o a un número significativo de 
+personas, pero existe una solución 
+provisional o no existe todavía 
+riesgo inmediato de incumplimiento 
+de plazo. 
+Error de cálculo en nominas/seguros/irpf, problemas 
+con atrasos, IT, embargos, pagas extras o 
+regularizaciones; fallo de importación masiva; 
+errores en CRA o cotización que pueden corregirse 
+antes del plazo; imposibilidad de emitir determinados 
+documentos de nómina; problema que afecta a 
+varios usuarios, pero no bloquea totalmente el cierre.
+MEDIA 
+Incidencia que afecta a una 
+funcionalidad no esencial, a casos 
+individuales o que dispone de 
+alternativa operativa suficiente, sin 
+comprometer pago ni obligaciones 
+legales. 
+Error en una nómina individual fácilmente corregible; 
+problema en informes/listados; fallo en una plantilla o 
+documento; dificultad para modificar un dato 
+concreto; incidencia en una integración secundaria; 
+consulta sobre parametrización de un concepto; error 
+de visualización que no afecta al cálculo. 
+BAJA 
+Consulta, petición de información, 
+mejora, ajuste de configuración o 
+incidencia menor que no afecta a la 
+operativa ni a los resultados. 
+Consulta de uso; solicitud de nuevo informe; 
+modificación de formato; mejora de pantalla; cambio 
+estético; petición de explicación sobre una 
+funcionalidad; propuesta de mejora o 
+parametrización futura. 
+ 
+La prioridad de la incidencia se determinará atendiendo conjunt amente a su impacto funcional, número 
+de personas afectadas, existencia o no de una solución alternat iva y proximidad de un plazo de pago o 
+de una obligación legal. Una incidencia podrá elevarse automáticamente a prioridad crítica cuando pueda 
+comprometer el pago puntual de las nóminas o el cumplimiento dentro de plazo de obligaciones laborales, 
+fiscales o de Seguridad Social. 
+La definición de tiempo de respuesta y periodo de resolución a contemplar es la siguiente: 
+• Tiempo de Respuesta : intervalo de tiempo necesario para que el adjudicatario reali ce un primer 
+procesamiento de la solicitud de servicio del usuario de Calvià 2000 y ofrezca una primera respuesta. 
+Esta respuesta no tiene por qué ser la resolución definitiva, p ero al menos debe contener una primera 
+valoración y una fecha de resolución aproximada. 
+• Tiempo de Resolución: Se entenderá por tiempo de resolución el período transcurrido desde el registro 
+de la incidencia hasta que esta haya sido solucionada y se haya  restablecido el funcionamiento correcto 
+del servicio. 
+En base a los parámetros definidos, el servicio requiere como mínimo los siguientes tiempos de respuesta 
+y resolución. 
+Prioridad Crítica Alta Media Baja 
+Tiempo respuesta 30 minutos 2 horas 1 día hábil 1 semana 
+Tiempo resolución 2 horas* 1 día hábil 1 semana 2 semanas 
+ 
+*Crítica: r espuesta máxima 30 minutos y restauración del servicio, solució n provisional o medida de 
+contingencia en un máximo de 2 horas. La resolución definitiva deberá producirse en el menor plazo 
+técnicamente posible, manteniéndose seguimiento continuo hasta el cierre de la incidencia. 
+ 
+
+--- P5 ---
+ 
+c/ Illes Balears, 25 · Polígono de Son Bugadelles · 07180 Santa Ponça · Calvià · Illes Balears · Tel. 971 699 200 · buzon@calvia2000.es 
+Página 5 de 7 
+7.- PLAZO DE EJECUCIÓN. DURACIÓN 
+El plazo máximo para llevar a cabo el proceso de migración y pu esta en funcionamiento de la solución 
+será de un máximo de 30 días naturales desde el inicio del cont rato. El contrato tendrá una duración de 
+3 años. 
+El contrato se ejecutará a riesgo y ventura del contratista y de conformidad con lo establecido en el Pliego 
+de Cláusulas Administrativas Particulares, el Pliego de Prescripciones Técnicas, la oferta presentada por 
+el contratista y las instrucciones que imparta Calvià 2000 o, en su caso, el responsable del contrato. 
+En caso de incumplimiento de los plazos máximos previstos en cada fase de ejecución se podrán aplicar 
+las penalizaciones previstas en el Pliego Modelo de Cláusulas Administrativas. 
+ 
+8.- PROTECCIÓN DE DATOS PERSONALES 
+La realización de los trabajos y servicios objeto de esta contratación requerirá, en 
+atención al contenido de los mismos, el acceso por parte del contratista a datos de 
+carácter personal contenidos en los sistemas de información de Calvià 2000. 
+A efectos del Reglamento Europeo de Protección de Datos (UE) 2016/679, en adelante 
+RGPD, se entenderá por: 
+1) «datos personales»: toda información sobre una persona física i dentificada o 
+identificable («el interesado»); se considerará persona física identificable toda persona 
+cuya identidad pueda determinarse, directa o indirectamente, en particular mediante un 
+identificador, como por ejemplo un nombre, un número de identif icación, datos de 
+localización, un identificador en línea o uno o varios elemento s propios de la identidad 
+física, fisiológica, genética, psíquica, económica, cultural o social de dicha persona; 
+2) «tratamiento»: cualquier operación o conjunto de operaciones realizadas sobre datos 
+personales o conjuntos de datos personales, ya sea por procedimientos automatizados 
+o no, como la recogida, registro, organización, estructuración, conservación, adaptación 
+o modificación, extracción, consulta, utilización, comunicación  por transmisión, difusión 
+o cualquier otra forma de habilitación de acceso, cotejo o inte rconexión, limitación, 
+supresión o destrucción. En este contexto, el contratista decla ra expresamente el 
+cumplimiento del Reglamento UE 2016/679 (RGPD) relativo a la pr otección de las 
+personas físicas en lo que respecta al tratamiento de datos per sonales y a la libre 
+circulación de estos datos y por el que se deroga la Directiva 95/46/CE. 
+El contratista deberá ofrecer garantías suficientes en cuanto a la aplicación de las 
+medidas técnicas y organizativas apropiadas, de manera que el tratamiento sea 
+conforme con los requisitos del RGPD y garantice la protección de los derechos del 
+interesado (artículo 21.1 del RGPD). 
+El contratista realizará el tratamiento por cuenta de Calvià 2000, actuando como 
+Encargado de tratamiento.  
+El tratamiento por el encargado se regirá por un contrato que vincule al encargado 
+respecto del responsable y establezca el objeto, la duración, la naturaleza y la 
+finalidad del tratamiento, el tipo de datos personales y categorías de interesados, y las 
+obligaciones y derechos del responsable. Dicho contrato de acceso a datos deberá ser 
+suscrito con carácter simultáneo a la firma del contrato resultante de la presente 
+licitación. 
+
+--- P6 ---
+ 
+c/ Illes Balears, 25 · Polígono de Son Bugadelles · 07180 Santa Ponça · Calvià · Illes Balears · Tel. 971 699 200 · buzon@calvia2000.es 
+Página 6 de 7 
+En todo caso, y sin perjuicio de lo que se establezca y detalle en el contrato de acceso 
+a datos, el contratista se obliga a observar las siguientes previsiones: 
+a) Toda la información a la que tenga acceso la empresa contratista con ocasión 
+de la ejecución del contrato tiene carácter confidencial, y est ará obligada al 
+deber de secreto. 
+b) Únicamente tratará los datos a los que acceda conforme a las in strucciones 
+del Responsable de Tratamiento, y de acuerdo con la finalidad o bjeto del 
+contrato. 
+c) El contratista y el personal por el asignado a la ejecución del  contrato no 
+pueden utilizar para sí, ni proporcionar a terceros, dato o información alguna 
+de los trabajos contratados o a la que tengan acceso con ocasió n de la 
+ejecución, sin autorización escrita de Calvià 2000. 
+d) El contratista debe garantizar que las personas autorizadas para tratar datos 
+personales se hayan comprometido a respetar la confidencialidad  y guardar 
+el secreto profesional, y a que reciban la formación necesaria sobre sus 
+obligaciones en materia de protección de datos personales. 
+e) Cuando la prestación del servicio tenga lugar presencialmente en los locales 
+de Calvià 2000, el contratista y su personal estarán obligados a observar las 
+medidas de seguridad que, en materia de protección de datos, Ca lvià 2000 
+tenga implantadas en cada momento. 
+f) Siempre que se realicen trabajos que no impliquen el tratamient o de datos 
+personales, quedará prohibido al contratista y su personal acce der a datos 
+personales, y mantendrán obligación de secreto respecto a los d atos que el 
+personal hubiera podido conocer con motivo de la prestación del servicio. 
+g) El contratista, actuando como encargado del tratamiento, llevar á un registro 
+de todas las categorías de actividades de tratamiento efectuadas por cuenta 
+de Calvià 2000. 
+h) El contratista deberá haber realizado un análisis de riesgos pa ra determinar 
+y adoptar las salvaguardas que permitan reducir o eliminar los riesgos 
+detectados. Las medidas de seguridad resultantes pueden incluir  medidas 
+técnicas, administrativas y organizativas, e incluir sus centros de tratamiento, 
+locales, equipos, sistemas y programas utilizados para el trata miento de 
+datos personales objeto de este contrato. 
+i) El contratista no recurrirá a otro encargado de tratamiento (su bencargado) 
+sin la autorización previa por escrito, ya sea específica o gen eral, del 
+responsable. En este último caso, el encargado informará al responsable de 
+cualquier cambio previsto en la incorporación o sustitución de otros 
+encargados, dando así al responsable la oportunidad de oponerse  a dichos 
+cambios. La autorización específica o general podrá ser detalla da en el 
+acuerdo para encargados de tratamiento. 
+j) El contratista deberá asistir al responsable, teniendo cuenta la naturaleza del 
+tratamiento, para que este pueda cumplir con su obligación de r esponder a 
+las solicitudes que tengan por objeto el ejercicio de los derec hos de los 
+interesados. 
+k) El contratista notificará a Calvià 2000, las violaciones de la seguridad de los 
+datos personales a su cargo de las que tenga conocimiento sin d ilación 
+indebida, juntamente con toda la información relevante para la 
+documentación y comunicación de la incidencia, cuando sea probable que la 
+
+--- P7 ---
+ 
+c/ Illes Balears, 25 · Polígono de Son Bugadelles · 07180 Santa Ponça · Calvià · Illes Balears · Tel. 971 699 200 · buzon@calvia2000.es 
+Página 7 de 7 
+violación suponga un alto riesgo para los derechos y las libert ades de las 
+personas físicas. 
+l) La obligación de guardar confidencialidad sobre los datos a los  que la 
+contratista o su personal pudiera tener acceso perdurará aún después de que 
+el contrato se haya extinguido, ya sea por su cumplimiento o po r su 
+resolución. 
+m) Una vez finalizada la prestación objeto del contrato, el contratista suprimirá o 
+devolverá todos los datos personales, y suprimirá las copias ex istentes a 
+menos que se requiera la conservación de los datos personales p or 
+obligación legal, en cuyo caso se mantendrían debidamente bloqueados. La 
+destrucción se realizará de tal manera que sea imposible aplica r cualquier 
+proceso de recuperación. La certificación de la devolución o de strucción de 
+los ficheros se realizará mediante un acta suscrita por el representante de la 
+adjudicataria y por el director de los trabajos en la que const en tales 
+circunstancias. 
+n) En virtud del RGPD (art.28), el contratista pondrá a disposició n del 
+responsable toda la información necesaria para demostrar el cum plimiento 
+de las obligaciones establecidas en el Reglamento de Protección de Datos y 
+normativa estatal aplicable, así como para permitir y contribuir a la realización 
+de auditorías, incluidas inspecciones, por parte del responsabl e o de otro 
+auditor autorizado por dicho responsable. 
+9.- CONFIDENCIALIDAD. 
+Sin perjuicio de lo dispuesto en este Pliego y en el de Cláusul as Administrativas Particulares con 
+relación a la publicidad de la adjudicación y con la información que deba darse a los licitadores, el 
+Órgano de Contratación no podrá divulgar la información facilit ada por los licitadores que éstos 
+hayan designado como confidencial, afectando este carácter, en particular, a los secretos técnicos 
+o comerciales. En ningún caso tendrán carácter confidencial las  ofertas presentadas por los 
+licitadores. 
+El contratista deberá respetar el carácter confidencial de aquella información a la que tenga acceso 
+con ocasión de la ejecución del contrato y a la que se dé el referido carácter en el contrato, o que 
+por su propia naturaleza deba ser tratada como tal. 
+En particular, serán consideradas como confidenciales, no pudie ndo ser objeto de publicación o 
+difusión, las informaciones, documentos, archivos o especificac iones en cualquier soporte, que 
+sean facilitadas al contratista como consecuencia de la ejecuci ón del contrato y, en particular: la 
+información relacionada con la contabilidad, RR. HH., nóminas y  retribuciones del personal de 
+Calvià 2000. 

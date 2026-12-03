@@ -1,0 +1,2061 @@
+--- P1 ---
+ 
+1 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+Expediente contratación 50/2026-8044F 
+ 
+PLIEGO DE CLÁUSULAS ADMINISTRATIVAS PARTICULARES 
+PARA CONTRATOS DE SUMINISTRO, POR PROCEDIMIENTO 
+ABIERTO, ABIERTO SIMPLIFICADO Y SUPER SIMPLIFICADO 
+ 
+1. DISPOSICIONES GENERALES ....................................................................................... 3 
+1.1 OBJETO Y LOTES ...................................................................................... 3 
+1.2 CPV .......................................................................................................... 3 
+1.3 PLAZO DE DURACIÓN DEL CONTRATO ................................................... 3 
+1.4 LUGAR DE EJECUCIÓN DEL CONTRATO .................................................. 3 
+2. NATURALEZA JURÍDICA Y RÉGIMEN JURÍDICO .................................................... 3 
+3. ÓRGANO DE CONTRATACIÓN, RESPONSABLE DEL CONTRATO Y PERFIL 
+DEL CONTRATANTE .......................................................................................................... 4 
+3.1 ÓRGANO DE CONTRATACIÓN ................................................................. 4 
+3.2 RESPONSABLE DEL CONTRATO ............................................................... 4 
+3.3 PERFIL DEL CONTRATANTE ..................................................................... 5 
+4. PRESUPUESTO, VALOR ESTIMADO, REVISIÓN DE PRECIOS, EXISTENCIA DE 
+CRÉDITO ............................................................................................................................... 5 
+4.1 PRESUPUESTO .......................................................................................... 5 
+4.2 VALOR ESTIMADO ................................................................................... 5 
+4.3 REVISIÓN DE PRECIOS ............................................................................. 5 
+4.4 EXISTENCIA DE CRÉDITO ........................................................................ 6 
+5. CAPACIDAD Y SOLVENCIA DE LOS LICITADORES Y DOCUMENTACIÓN DE 
+LAS PROPOSICIONES ......................................................................................................... 6 
+5.1 CAPACIDAD Y SOLVENCIA DE LOS LICITADORES ..................................... 6 
+5.2 PRESENTACIÓN DE PROPOSICIONES ....................................................... 7 
+5.3 FORMA DE PRESENTACIÓN DE PROPOSICIONES ...................................... 8 
+5.4 LUGAR Y PLAZO DE ENTREGA ................................................................ 11 
+6. CRITERIOS DE ADJUDICACIÓN ................................................................................. 12 
+7. LA MESA DE CONTRATACIÓN ................................................................................... 12 
+8. COMITÉ DE EXPERTOS ............................................................................................... 12 
+9. APERTURA DE PROPOSICIONES Y PROPUESTA DE ADJUDICACIÓN .............. 13 
+9.1 APERTURA DE SOBRES ............................................................................ 13 
+9.2 PROPUESTA DE ADJUDICACIÓN .............................................................. 13 
+9.3 REQUERIMIENTO AL LICITADOR QUE HAYA PRESENTADO LA MEJOR 
+OFERTA ....................................................................................................... 14 
+9.4 GARANTÍA DEFINITIVA .......................................................................... 16 
+9.5 ADJUDICACIÓN ....................................................................................... 16 
+10. FORMALIZACIÓN DEL CONTRATO. ....................................................................... 17 
+10.1 FORMALIZACIÓN DEL CONTRATO ........................................................ 17 
+10.2 PLAZO PARA LA FORMALIZACIÓN DEL CONTRATO ............................... 18 
+11. EJECUCIÓN DEL CONTRATO Y MODIFICACIÓN DEL CONTRATO ................ 18 
+11.1 EJECUCIÓN DEL CONTRATO ................................................................. 18 
+11.2 MODIFICACIÓN ..................................................................................... 19 
+12. OBLIGACIONES DEL ADJUDICATARIO .................................................................. 20 
+
+--- P2 ---
+ 
+2 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+12.1 OBLIGACIONES LABORALES, SOCIALES, PARA LA IGUALDAD EFECTIVA 
+ENTRE MUJERES Y HOMBRES, DE PROTECCIÓN DEL MEDIO AMBIENTE, 
+PROTECCION DE DATOS Y PROPIEDAD INTELECTUAL ................................ 20 
+12.2 CUMPLIMIENTO DE PLAZOS .................................................................. 26 
+12.3 SECRETO PROFESIONAL .................................................................. 26 
+13. DERECHOS DEL CONTRATISTA: ABONO DE LOS TRABAJOS Y FACTURACIÓN
+ ............................................................................................................................................... 27 
+13.1 ABONO .................................................................................................. 27 
+13.2 FACTURACIÓN ...................................................................................... 27 
+14. PENALIDADES .............................................................................................................. 28 
+14.1 APLICACIÓN DE PENALIDADES ............................................................. 28 
+14.2 FALTAS PENALIZABLES ......................................................................... 28 
+15. CESIÓN Y SUBCONTRATACIÓN ............................................................................... 30 
+15.1 CESIÓN ................................................................................................. 30 
+15.2 SUBCONTRATACIÓN .............................................................................. 31 
+16. EXTINCIÓN DEL CONTRATO .................................................................................. 32 
+16.1 CUMPLIMIENTO DEL CONTRATO ........................................................................ 32 
+16.2 PLAZO DE GARANTIA ............................................................................ 33 
+16.3 RESOLUCIÓN DEL CONTRATO .............................................................. 33 
+17. PRERROGATIVAS Y JURISDICCIÓN ......................................................................... 34 
+17.1 PRERROGATIVAS DEL ÓRGANO DE CONTRATACIÓN ............................ 34 
+17.2 JURISDICCIÓN ....................................................................................... 34 
+ANEXO I. MODELO DE PROPOSICIÓN DE CRITERIOS CUANTIFICABLES POR 
+FÓRMULA ............................................................................................................................ 35 
+ANEXO II: MODELO DE DECLARACIÓN DE EMPRESAS VINCULADAS. .............. 36 
+ANEXO III. MODELO DE DECLARACIÓN CUMPLIMIENTO OBLIGACIONES 
+LABORALES, SOCIALES, PARA LA IGUALDAD EFECTIVA ENTRE MUJERES Y 
+HOMBRES, DE PROTECCION DEL MEDIO AMBIENTE, PROTECCION DE 
+DATOS Y PROPIEDAD INTELECTUAL ......................................................................... 37 
+ANEXO IV. INTEROPERABILIDAD ............................................................................... 39 
+ANEXO V: MODELO DE DECLARACIÓN RESPONSABLE EN CASO DE 
+SUBCONTRATACIÓN ....................................................................................................... 41 
+ANEXO VI: MODELO DE DECLARACIÓN RESPONSABLE DONDE EL LICITADOR 
+SE COMPROMETE A APORTAR LOS MEDIOS TÉCNICOS Y/O MATERIALES ..... 42 
+ANEXO VII: MODELO DE DECLARACIÓN RESPONSABLE DE ESTAR INSCRITOS 
+EN EL ROLECE O REGISTRO OFICIAL DE LA CORRESPONDIENTE 
+COMUNIDAD AUTONOMA O DECLARACIÓN RESPONSABLE DE HABER 
+PRESENTADO SOLICITUD DE INSCRIPCIÓN ............................................................ 43 
+ 
+ 
+
+--- P3 ---
+ 
+3 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+1. DISPOSICIONES GENERALES 
+1.1 OBJETO Y LOTES 
+Es objeto de este Pliego el establecimiento de los pactos y condiciones definidores de los derechos y 
+obligaciones que han de regir en sus aspectos jurídicos, administrativos y económicos en la 
+contratación de los servicios a que se refiere el apartado B.1) del Cuadro de Características del 
+Contrato – en adelante, Cuadro de Características -.  
+Las necesidades a satisfacer mediante el presente contrato son las que constan desarrolladas en el Pliego 
+de Prescripciones Técnicas y en el apartado B.2) del Cuadro de Características.   
+Si el contrato está dividido en lotes, los licitadores podrán optar a un lote, a varios o a todos ellos y 
+resultar adjudicatarios de uno, varios o todos ellos, salvo que se establezca un número máximo de 
+lotes por licitador a efectos de participación y/o adjudicación, para lo que se estará a lo estipulado en 
+el apartado B.4) del Cuadro de Características. 
+Respecto de las variantes, se estará a lo dispuesto en el apartado B.5) del Cuadro de Características. 
+1.2 CPV 
+ 
+El código CPV y NACE es el señalado en el apartado B.3) del Cuadro de Características adjunto al 
+presente pliego.  
+ 
+1.3 PLAZO DE DURACIÓN DEL CONTRATO 
+La duración del presente contrato será la señalada en el apartado D.1) del Cuadro de Características. 
+El plazo de duración del contrato, así como los plazos parciales que, en su caso, pudieran establecerse, 
+serán los fijados en el apartado D.2) del Cuadro de Características (o el que resulte de la adjudicación 
+del contrato de acuerdo con la oferta presentada por el adjudicatario), y comenzará a contar desde el 
+día siguiente al de la formalización del contrato o, en el caso del procedimiento abierto súper 
+simplificado desde el siguiente a la aceptación de la notificación de la adjudicación. 
+Si bien el responsable del contrato podrá indicar la fecha exacta de inicio del mismo, debiendo quedar 
+constancia de dicha circunstancia en el expediente. 
+ 
+1.4 LUGAR DE EJECUCIÓN DEL CONTRATO 
+ 
+El contrato se ejecutará en el lugar que se indique en el apartado D.5) del Cuadro de Características.  
+ 
+2. NATURALEZA JURÍDICA Y RÉGIMEN JURÍDICO 
+Este contrato se regirá por el presente pliego, que constituye la ley del contrato, con fuerza vinculante para 
+ambas partes, junto con el Pliego de Prescripciones Técnicas, y en lo no previsto en éstos será de aplicación 
+la Ley 9/2017 de 8 de noviembre de Contratos del Sector Público, por la que se trasponen al ordenamiento 
+jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE de 26 
+de febrero de 2014 (en adelante, LCSP) y demás normativa aplicable. 
+
+--- P4 ---
+ 
+4 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+El presente pliego, el Pliego de Prescripciones Técnicas y el Cuadro de Características del contrato de que 
+se trate, sus Anexos y demás documentos anexos revestirán carácter contractual.  
+En caso de discordancia entre el presente pliego y cualquiera del resto de documentos contractuales, 
+prevalecerá este pliego. Asimismo, tendrá carácter contractual la oferta técnica y económica que resulte 
+adjudicataria del contrato y en su caso, el documento de formalización del contrato. 
+El desconocimiento de las cláusulas del contrato en cualquiera de sus términos, de los otros documentos 
+contractuales que forman parte y de las instrucciones o de la normativa que resulten de aplicación en la 
+ejecución de la cosa pactada, no exime al adjudicatario de la obligación de cumplirlas. 
+En caso de que conforme a lo dispuesto en el apartado C.6) del Cuadro de Características existiera 
+financiación europea de este contrato la contratación deberá supeditarse a las disposiciones del Tratado y 
+a los actos fijados en virtud del mismo 
+Al comprender el contrato tanto prestaciones calificadas de suministros como de servicios, se trata de un 
+contrato mixto tal y como establece el artículo 18 de la Ley 9/2017, siendo la prestación de mayor 
+importancia económica los suministros, se aplicará la normativa aplicable al contrato de SUMINISTRO. 
+La contratación del suministro se adjudicará por el procedimiento abierto sujeto a regulación 
+armonizada y no armonizada (art.156 LCSP), por el procedimiento abierto simplificado (art.159 LCSP) 
+o por el súper simplificado (art.159.6 LCSP), tal y como se indique en el Cuadro de Características.  
+3. ÓRGANO DE CONTRATACIÓN, RESPONSABLE DEL CONTRATO Y PERFIL 
+DEL CONTRATANTE 
+3.1 ÓRGANO DE CONTRATACIÓN 
+La Administración que promueve el expediente es el Ayuntamiento de Leioa, con dirección en 
+Elexalde Auzoa, 1, cp 48940 Leioa (Bizkaia). 
+El órgano de contratación es el establecido en el apartado A2) del Cuadro de Características, de 
+acuerdo a lo establecido en el apartado 1 de la Disposición adicional segunda de LCSP.  
+Para la adjudicación del contrato, el órgano de contratación estará asistido por una Mesa de Contratación, de 
+acuerdo a lo establecido en el apartado 7 del presente Pliego. 
+ 
+3.2 RESPONSABLE DEL CONTRATO 
+De conformidad con lo previsto en el artículo 62 LCSP, el Responsable del Contrato vendrá 
+identificado en el apartado A.3) del Cuadro de Características. 
+El Responsable del contrato es la persona directamente responsable de la comprobación, 
+coordinación y vigilancia de la correcta realización del servicio contratado. Para el desempeño de su 
+función podrá contar con colaboradores a sus órdenes, que desarrollarán sus actividades en función 
+de las atribuciones derivadas de sus títulos profesionales o de sus conocimientos específicos o de su 
+puesto en la organización del Ayuntamiento. 
+La Dirección del contrato constatará la correcta ejecución de la prestación, y si estimase cumplidas 
+las prescripciones técnicas propondrá que se lleve a cabo la recepción. 
+En el caso de que estimase incumplidas las prescripciones técnicas del contrato, dará por escrito al 
+contratista las instrucciones precisas y detalladas con el fin de remediar las faltas o defectos 
+observados, haciendo constar en dicho escrito el plazo que para ello fije y las observaciones que 
+estime oportunas. 
+
+--- P5 ---
+ 
+5 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+Si existiese reclamación por parte del contratista respecto de las observaciones formuladas por el 
+representante del órgano de contratación, éste la elevará, con su informe, al órgano de contratación, 
+que resolverá sobre el particular. 
+Si el contratista no reclamase por escrito respecto a las observaciones del representante del órgano 
+de contratación, se entenderá que se encuentra conforme con las mismas y obligado a corregir o 
+remediar los defectos observados. 
+El contratista será responsable de la calidad técnica del trabajo que desarrolle y de las prestaciones y 
+servicios realizados, así como de las consecuencias que se deduzcan para la Administración o para 
+terceros de las omisiones, errores, métodos inadecuados o conclusiones incorrectas en la ejecución 
+del contrato. 
+3.3 PERFIL DEL CONTRATANTE 
+ 
+El acceso al perfil de contratante del órgano de contratación se efectuará a través de la siguiente 
+dirección de Internet: 
+http://www.leioa.net/es/tramites_gestiones/anuncios/Anuncios+de+Contrataci%C3%B
+3n.html, donde se publicará toda la información recogida en el artículo 63 LCSP. 
+4. PRESUPUESTO, VALOR ESTIMADO, REVISIÓN DE PRECIOS, EXISTENCIA DE 
+CRÉDITO 
+ 
+4.1 PRESUPUESTO 
+El presupuesto de gasto máximo del presente contrato previsto para el periodo de vigencia inicial del 
+contrato se detalla en el apartado C.1 del Cuadro de Características y ha de servir de base a la licitación.  
+A todos los efectos se entenderá que en las ofertas presentadas están incluidos todos los factores de 
+valoración, gastos que la empresa adjudicataria deba realizar para la correcta ejecución del contrato, 
+como son los gastos generales, material fungible, herramientas y utensilios, gastos financieros, seguros, 
+transportes y desplazamientos, así como toda clase de tributos que sean de aplicación según las 
+disposiciones vigentes, atendiendo en todo caso a las especificaciones contempladas en el Pliego de 
+Prescripciones Técnicas. La cantidad correspondiente al IVA se detallará como partida independiente. 
+Las proposiciones que superen dicho presupuesto serán desechadas. 
+4.2 VALOR ESTIMADO 
+El valor estimado, a los efectos del artículo 101 LCSP, es el que se señala en el apartado C.2) del Cuadro 
+de Características. 
+El cálculo del valor estimado de un contrato está basado en el importe total, sin incluir el IVA. Para 
+este cálculo se tendrá en cuenta el importe total estimado, incluida cualquier forma de opción eventual 
+y las eventuales prórrogas del contrato, el importe de las modificaciones del contrato calculado sobre 
+el importe del presupuesto de licitación y, en su caso, las primas o pagos a los candidatos o licitadores, 
+así, como en su caso, el resto de aspectos señalados en dicho artículo. 
+4.3 REVISIÓN DE PRECIOS 
+De preverlo así el apartado C.5) del Cuadro de Características existirá revisión de precios. En tal caso, 
+se utilizará el índice o fórmula que figure en dicho apartado, todo ello de conformidad con los 
+artículos 103 a 105 LCSP. 
+
+--- P6 ---
+ 
+6 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+4.4 EXISTENCIA DE CRÉDITO 
+La aplicación presupuestaria es la señalada en el apartado C.4) del Cuadro de Características. 
+En caso de que conforme al Cuadro de Características se tramite anticipadamente el expediente la 
+adjudicación del contrato queda condicionada a la existencia de crédito adecuado y suficiente con 
+cargo al presupuesto del ejercicio siguiente. Asimismo, el Ayuntamiento de Leioa contraerá la 
+obligación de consignar anualmente en los presupuestos las cuantías suficientes para dar efectividad 
+a los gastos que exige la contratación, si alcanzara a otros ejercicios.  
+En caso de tratarse de servicios que se ejecuten en varias anualidades la existencia de crédito y su 
+disponibilidad futura se contemplan en el apartado C.4) del Cuadro de Características del contrato. 
+En caso de existir financiación externa se reflejará este extremo en el apartado C.6) del Cuadro de 
+Características. 
+5. CAPACIDAD Y SOLVENCIA DE LOS LICITADORES Y DOCUMENTACIÓN DE 
+LAS PROPOSICIONES 
+5.1 CAPACIDAD Y SOLVENCIA DE LOS LICITADORES 
+1º) Podrán presentar proposiciones las personas naturales o jurídicas, españolas o extranjeras, individuales 
+o agrupados en uniones temporales (art. 69 LCSP) que, tengan plena capacidad de obrar, y que no se 
+encuentren en alguna de las prohibiciones de contratar establecidas en el artículo 71 LCSP u otra 
+disposición aplicable. 
+Cuando los licitadores sean personas jurídicas, las prestaciones del contrato objeto del presente Pliego 
+han de estar comprendidas dentro de los fines, objeto o ámbito de actividad que, conforme a sus 
+estatutos o normas fundacionales, les sean propios y dispongan de la adecuada infraestructura para 
+la correcta ejecución del contrato. 
+2º) Además, las personas interesadas deberán acreditar disponer de la solvencia económica y 
+financiera suficiente para que la correcta ejecución de este contrato no corra peligro de ser alterada 
+por incidencias de carácter económico o financiero. Para la ejecución del contrato deberá disponerse, 
+asimismo, de la solvencia técnica o profesional adecuada para la correcta ejecución del mismo.  
+Todo ello se acreditará por los medios que se especifiquen en el apartado F) del Cuadro de 
+Características. 
+En los contratos no sujetos a regulación armonizada, cuando el contratista sea una empresa de nueva 
+creación, entendiendo por tal aquella que tenga una antigüedad inferior a cinco años, su solvencia 
+técnica se acreditará por los medios señalados al efecto en el apartado F.2) específicamente para las 
+empresas de nueva creación. 
+3º) Acreditación de la solvencia por referencia a otras empresas. 
+En el supuesto de personas jurídicas dominantes de un grupo de sociedades, se podrá tener en cuenta 
+a las sociedades pertenecientes al grupo, a efectos de acreditación de la solvencia económica, 
+financiera y técnica o profesional, en su caso, de la persona jurídica dominante, siempre y cuando este 
+acredite que tiene efectivamente a su disposición los medios de dichas sociedades necesarios para la 
+ejecución de los contratos. 
+Para acreditar la solvencia necesaria para celebrar un contrato determinado, el empresario podrá 
+basarse en la solvencia y medios de otras entidades, independientemente de la naturaleza jurídica de 
+los vínculos que tenga con ellas, siempre que demuestre que durante toda la duración de la ejecución 
+del contrato dispondrá efectivamente de esa solvencia y medios y la entidad a la que recurra no esté 
+incursa en una prohibición de contratar. 
+
+--- P7 ---
+ 
+7 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+En las mismas condiciones, los empresarios que concurran agrupados en las uniones temporales a 
+que se refiere el artículo 69 LCSP, podrán recurrir a las capacidades de entidades ajenas a la unión 
+temporal. 
+No obstante, con respecto a los criterios relativos a los títulos de estudios y profesionales que se 
+indican en el artículo 90.1.e) LCSP, o a la experiencia profesional pertinente, las empresas únicamente 
+podrán recurrir a las capacidades de otras entidades si estas van a prestar servicios para los cuales son 
+necesarias dichas capacidades. 
+Cuando una empresa desee recurrir a las capacidades de otras entidades, demostrará al poder 
+adjudicador que va a disponer de los recursos necesarios mediante la presentación a tal efecto del 
+compromiso por escrito de dichas entidades. 
+El compromiso a que se refiere el párrafo anterior se presentará por el licitador que hubiera 
+presentado la mejor oferta. 
+Cuando una empresa recurra a las capacidades de otras entidades en lo que respecta a los criterios 
+relativos a la solvencia económica y financiera, el poder adjudicador podrá exigir formas de 
+responsabilidad conjunta entre aquella entidad y las otras en la ejecución del contrato, incluso con 
+carácter solidario. 
+5.2 PRESENTACIÓN DE PROPOSICIONES 
+1º) Cada licitador sólo podrá presentar una propuesta, y no podrá suscribir ninguna propuesta en 
+agrupación temporal con otras, si lo ha hecho individualmente, o figurar en más de una unión temporal. 
+La contravención de este principio dará lugar automáticamente a la no admisión de todas las por él 
+presentadas. 
+2º) La presentación de proposiciones supone por parte del licitador la aceptación incondicional del 
+contenido de la totalidad de las cláusulas o condiciones previstas en los Pliegos sin salvedad o reserva 
+alguna. 
+3º) De conformidad con lo previsto en el artículo 133 LCSP, las empresas licitadoras tendrán que 
+indicar, si es el caso, mediante una declaración complementaria motivada qué documentos 
+administrativos y técnicos y datos presentados son, a su parecer, constitutivos de ser considerados 
+confidenciales. Este deber se mantendrá durante un plazo de cinco años desde el conocimiento de 
+esa información, de conformidad con el art 133 LCSP. Esta circunstancia deberá además reflejarse 
+claramente (sobreimpresa, al margen o de cualquier otra forma) en el propio documento señalado 
+como tal. Los documentos y datos presentados por las empresas licitadoras pueden ser considerados 
+de carácter confidencial cuando se trate de secretos técnicos o comerciales, a los aspectos 
+confidenciales de las ofertas y a cualesquiera otras informaciones cuyo contenido pueda ser utilizado 
+para falsear la competencia, ya sea en ese procedimiento de licitación o en otros posteriores. El deber 
+de confidencialidad del órgano de contratación, así como de sus servicios dependientes no podrá 
+extenderse a todo el contenido de la oferta del adjudicatario ni a todo el contenido de los informes y 
+documentación que, en su caso, genere directa o indirectamente el órgano de contratación en el curso 
+del procedimiento de licitación. Únicamente podrá extenderse a documentos que tengan una difusión 
+restringida, y en ningún caso a documentos que sean públicamente accesibles. 
+De no aportarse esta declaración motivada se considerará que ningún documento o dato posee dicho 
+carácter.  
+El Órgano de Contratación garantiza la confidencialidad de las propuestas presentadas por los 
+licitadores, de conformidad con el art. 133 LCSP. 
+Los interesados podrán solicitar por email aquella información adicional sobre los pliegos y demás 
+documentación complementaria que estimen pertinente, que serán contestadas a más tardar seis días 
+
+--- P8 ---
+ 
+8 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+naturales antes de la fecha límite de presentación de ofertas, siempre que se hayan solicitado con doce 
+días naturales antes del último día de presentación de ofertas. Las respuestas serán publicadas en el 
+Perfil de Contratación. 
+En los expedientes que hayan sido calificados de urgentes, el plazo de seis días a más tardar antes de 
+que finalice el plazo fijado para la presentación de ofertas será de 4 días a más tardar antes de que 
+finalice el citado plazo en los contratos de obras, suministros y servicios sujetos a regulación 
+armonizada siempre que se adjudiquen por procedimientos abierto y restringido. 
+4º Una vez presentada una proposición, no podrá ser retirada bajo ningún pretexto, salvo causa 
+justificada.  
+5.3 FORMA DE PRESENTACIÓN DE PROPOSICIONES 
+La presentación de ofertas debe realizarse EXCLUSIVAMENTE de FORMA ELECTRÓNICA. Para 
+poder enviar las ofertas de forma telemática, las empresas o entidades interesadas deberán disponer de 
+un certificado de firma electrónica y acceder a la página http://www.contratacion.euskadi.eus dentro 
+del apartado Licitar Electrónicamente. 
+Si tienen cualquier duda pueden ponerse en contacto con el Servicio de Atención a Usuarios en el 
+teléfono 945016298 que les ayudará a configurar sus equipos y realizar los envíos. Es recomendable 
+hablar con dicho servicio lo antes posible para realizar la configuración en los ordenadores y hacer una 
+prueba antes del fin de plazo de la presentación de ofertas del expediente. 
+ 
+A) CONTENIDO COMÚN DE LOS SOBRES EN TODOS LOS TIPOS DE 
+PROCEDIMIENTOS (ABIERTO, ABIERTO SIMPLIFICADO Y ABIERTO 
+SÚPER SIMPLIFICADO):  
+ 
+A1) SOBRE QUE CONTENGA LA DECLARACIÓN RESPONSABLE: 
+- Declaración responsable, obligatoriamente, con el documento europeo único de contratación (DEUC), conforme al modelo que se publicará junto a cada contratación.  En caso de constituir una unión de empresarios o acreditar la solvencia con medios externos, deberá cumplimentarse tal extremo en el DEUC y cumplimentarse por todos los miembros de la unión de empresarios, y, en su caso, por las entidades cuya solvencia se integrase. En el compromiso se indicarán los nombres y circunstancias de los que la constituyan y la participación de cada uno, así como que asumen el compromiso de constituirse formalmente en unión temporal en caso de resultar adjudicatarios del contrato. Cada empresa deberá presentar su DEUC. También deberá presentarse un DEUC por las empresas cuya solvencia se integrase. 
+- Declaración responsable de relación de empresas vinculadas con el oferente ajustado al 
+Anexo II. 
+- Declaración responsable relativa al cumplimiento de las obligaciones laborales, sociales, 
+para la igualdad efectiva entre mujeres y hombres, de protección del medio ambiente, 
+protección de datos y propiedad intelectual ajustada al Anexo III. 
+ 
+- Anexo IV. Interoperabilidad. 
+ 
+- Anexo V. Subcontratación. 
+ 
+- Anexo VI. En su caso, declaración responsable donde el licitador se compromete a 
+
+--- P9 ---
+ 
+9 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+aportar los medios técnicos y materiales de conformidad con lo indicado en el PPT. 
+ 
+- Anexo VII. En su caso, declaración de confidencialidad en los términos indicados en la 
+cláusula 5.2. 3º del PCAP. 
+ 
+La documentación adicional que, en su caso, se establezca en el apartado G.1) del Cuadro de Características. 
+ 
+A2) SOBRE EN EL QUE DEBA INCORPORARSE LOS CRITERIOS 
+SOMETIDOS A JUICIO DE VALOR (CRITERIOS CUALITATIVOS): 
+- Los licitadores deberán presentar los documentos necesarios para la valoración y ponderación de sus ofertas con respecto a los criterios de valoración de ofertas no cuantificables por fórmulas establecidos en el apartado J) del Cuadro de Características. 
+- En ningún caso se deberá contener en este sobre la oferta económica, ni documentos relevantes de su oferta económica, ni documentos relativos a criterios cuantificables por fórmula. - Para el caso de que se prevea la posibilidad de presentar variantes (mejoras) en el apartado B.5) del Cuadro de Características, las que se propongan deberán tener relación directa con el objeto del contrato, deberán estar valoradas económicamente, debiendo respetar las condiciones establecidas en el citado apartado. Estas mejoras, en el supuesto de ser aceptadas expresamente por el órgano de contratación en el acuerdo de adjudicación formarán parte del contrato. 
+ 
+A3) SOBRE EN EL QUE DEBA INCORPORARSE LA DOCUMENTACION 
+RELATIVA A CRITERIOS CUANTIFICABLES POR FÓRMULA. 
+- Contendrá una sola proposición firmada por el licitador o persona que le represente, redactada conforme al modelo que figura como Anexo I del presente Pliego. 
+No obstante, en el caso de que se autorice en el apartado B.5) la presentación de variantes, podrá contener cuantas soluciones o variantes se autorice con llevando, en consecuencia, ofertas económicas variantes. 
+• La oferta económica indicará como partida independiente el IVA que debe ser 
+repercutido. 
+• El importe de la oferta económica no podrá superar el presupuesto de licitación del 
+contrato. 
+•  A todos los efectos se entenderá incluido en el precio ofertado todos los conceptos 
+incluyendo los gastos, tasas y arbitrios de cualquier esfera fiscal y el beneficio industrial del contratista, excepto el IVA, que será repercutido como partida independiente. 
+ 
+No se aceptarán aquellas proposiciones que contengan omisiones o errores que 
+impidan conocer claramente lo que el Ayuntamiento estime fundamental para considerar la 
+oferta, carezcan de concordancia con la documentación examinada y admitida, excedan del 
+presupuesto de licitación, varíen sustancialmente el modelo de proposición establecido que 
+figura como Anexo I a este Pliego, tengan cifras comparativas como, por ejemplo, las 
+expresión “tanto menos” o bien “tanto por ciento menos” que la proposición más ventajosa 
+o conceptos similares, así como aquellas en las que existiese reconocimiento por parte del 
+licitador de que adolece de error o inconsistencia que la hagan inviable.  
+
+--- P10 ---
+ 
+10 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ 
+En caso de discrepancia entre la oferta expresada en letras y la expresada en números, 
+prevalecerá (con la excepción en el supuesto de que únicamente dicha cantidad exceda del 
+tipo de licitación), la cantidad que se consigne en letras, salvo que, utilizando criterios 
+racionales derivados del examen de la documentación, la Mesa de Contratación adopte otra 
+postura. 
+ 
+Se hace constar que los errores de cuenta en la oferta económica darán lugar a su corrección. 
+ 
+En caso de contradicciones que no supongan rechazo de ofertas, se tomará en cuenta lo que 
+resulte más ventajoso para el Ayuntamiento de Leioa.  
+ 
+B) CONTENIDO ESPECÍFICO EN CADA TIPO DE PROCEDIMIENTO. Además de 
+la documentación señalada en el apartado anterior deberá presentarse la siguiente: 
+ 
+B1) PRESENTACIÓN EN EL PROCEDIMENTO ABIERTO SUJETO A 
+REGULACIÓN ARMONIZADA Y NO ARMONIZADA 
+Las proposiciones se presentarán en DOS SOBRES CERRADOS (nº 1 y 2) e identificados 
+en su exterior con la denominación del contrato y rotulados del siguiente modo: 
+ SOBRE Nº 1: DECLARACIÓN RESPONSABLE. 
+ SOBRE Nº 2: CRITERIOS CUANTIFICABLES POR FÓRMULA. 
+La documentación exigida de los sobres será la siguiente: 
+ SOBRE Nº 1: DECLARACIÓN RESPONSABLE: Debe incorporarse la 
+documentación señalada en el apartado A1) anterior. 
+ SOBRE Nº 2: DOCUMENTACION RELATIVA A CRITERIOS 
+CUANTIFICABLES POR FÓRMULA: Debe incorporarse la documentación señalada en el apartado A3) anterior. 
+En el caso de que se valoren criterios sometidos a juicio de valor las proposiciones se presentarán en TRES SOBRES CERRADOS (1, 2 y 3) e identificados en su exterior con la 
+denominación del contrato y rotulados del siguiente modo: 
+ SOBRE Nº 1: DECLARACIÓN RESPONSABLE. 
+ SOBRE Nº 2: CRITERIOS SOMETIDOS A JUICIO DE VALOR. 
+ SOBRE Nº 3: CRITERIOS CUANTIFICABLES POR FÓRMULA. 
+La documentación exigida de los sobres será la siguiente: 
+ SOBRE Nº 1: DECLARACIÓN RESPONSABLE: Debe incorporarse la documentación señalada en el apartado A1) anterior. 
+ SOBRE Nº 2: CRITERIOS SOMETIDOS A JUICIO DE VALOR (CRITERIOS 
+CUALITATIVOS): Debe incorporarse la documentación señalada en el apartado A2) 
+anterior. 
+ SOBRE Nº 3: DOCUMENTACION RELATIVA A CRITERIOS 
+CUANTIFICABLES POR FÓRMULA: Debe incorporarse la documentación señalada 
+en el apartado A3) anterior. 
+
+--- P11 ---
+ 
+11 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ 
+ 
+B2) PRESENTACIÓN EN EL PROCEDIMENTO ABIERTO SIMPLIFICADO 
+(ART. 159.1 LCSP). 
+Las proposiciones se presentarán en UN único SOBRE identificado en su exterior con la 
+denominación del contrato y rotulado del siguiente modo: 
+ SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN. 
+La documentación exigida del sobre que debe incorporarse es la señalada en el apartado A1) y A3) anterior. 
+En el caso de que se valoren criterios sometidos a juicio de valor, las proposiciones se 
+presentarán en DOS SOBRES rotulados del siguiente modo: 
+ SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y CRITERIOS SOMETIDOS A 
+JUICIO DE VALOR. 
+ SOBRE Nº 2: CRITERIOS CUANTIFICABLES POR FÓRMULA. 
+La documentación exigida de los sobres será la siguiente: 
+ SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y CRITERIOS SOMETIDOS A 
+JUICIO DE VALOR: 
+ Debe incorporarse la documentación señalada en el apartado A1) y A2) anterior. 
+ Certificación de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas, salvo que en el apartado G.1) del Cuadro de Características se establezca otra cosa.   
+ SOBRE Nº 2: CRITERIOS CUANTIFICABLES POR FÓRMULA. 
+ Debe incorporarse la documentación señalada en el apartado A3) anterior.  
+B3) PRESENTACIÓN EN EL PROCEDIMENTO ABIERTO SÚPER 
+SIMPLIFICADO (ART. 159.6 LCSP). 
+Contendrá UN único SOBRE con la siguiente rotulación y los siguientes documentos: SOBRE Nº 1: DECLARACIÓN RESPONSABLE Y PROPOSICIÓN: - Debe incorporarse la documentación señalada en el apartado A1) y A2) anterior. - Certificación de inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público, o en el Registro Oficial de la correspondiente Comunidad Autónoma, en la fecha final de presentación de ofertas, salvo que en el apartado G.1) del Cuadro de Características se establezca otra cosa.  
+5.4 LUGAR Y PLAZO DE ENTREGA 
+El Pliego de Cláusulas Administrativas Particulares y demás documentación estarán disponibles en el 
+
+--- P12 ---
+ 
+12 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+Perfil del Contratante y en las dependencias del Ayuntamiento de Leioa (Departamento de Compras 
+94-400.80.25), durante las horas de atención al público, hasta la terminación del plazo para la 
+presentación de proposiciones.  
+Los licitadores con anterioridad a la presentación de proposiciones, podrán tomar contacto con dicho 
+Servicio al objeto de tratar sobre las circunstancias específicas que concurren en la presente licitación.  
+ 
+Los interesados podrán solicitar por sede electrónica: 
+https://udaletxean.leioa.eus/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=PTS
+_HOME&lang=ES aquella información adicional sobre los pliegos y demás documentación 
+complementaria que estimen pertinente, que serán contestadas a más tardar seis días naturales antes de 
+la fecha límite de presentación de ofertas, siempre que se hayan solicitado con doce días naturales antes 
+del último día de presentación de ofertas. Las respuestas serán publicadas en el Perfil de Contratación 
+del Ayuntamiento de Leioa, a través de la plataforma de contratación de Euskadi.  
+ 
+En los expedientes que hayan sido calificados de urgentes, el plazo será de 4 días a más tardar antes 
+de que finalice el citado plazo en los contratos de obras, suministros y servicios sujetos a regulación 
+armonizada siempre que se adjudiquen por procedimientos abierto y restringido  
+Conforme a la disposición adicional decimoquinta de la LCSP, las comunicaciones o notificaciones 
+que deba dirigir esta Administración a los licitadores podrá realizarlas mediante comparecencia 
+electrónica. 
+Las proposiciones se presentarán en el Registro y en horario indicado en el apartado H del Cuadro 
+de Características. 
+La presentación electrónica de las ofertas se realizará en la dirección electrónica designada al efecto 
+en el apartado H.3) del Cuadro de Características. 
+6. CRITERIOS DE ADJUDICACIÓN 
+Los criterios de adjudicación de las ofertas presentadas por los licitadores se detallan en el apartado J 
+del Cuadro de Características.  
+ 
+En el caso de que se produzca empate en la puntuación total entre dos o más licitadores éste se 
+dirimirá en la forma contenida en el apartado J.2) del Cuadro de Características. 
+7. LA MESA DE CONTRATACIÓN 
+La Mesa de Contratación se compone de los miembros que figuran en el apartado I del Cuadro de 
+Características. 
+En el procedimiento abierto súper simplificado no existirá Mesa de no preverlo expresamente el 
+Cuadro de Características. 
+8. COMITÉ DE EXPERTOS 
+La valoración de los criterios cuya cuantificación dependa de un juicio de valor corresponderá, en los 
+casos en que proceda por tener atribuida una ponderación mayor que la correspondiente a los criterios 
+evaluables de forma automática, a un comité formado por expertos con cualificación apropiada, que 
+cuente con un mínimo de tres miembros, que podrán pertenecer a los servicios dependientes del 
+órgano de contratación, pero en ningún caso podrán estar adscritos al órgano proponente del 
+contrato, al que corresponderá realizar la evaluación de las ofertas; o encomendar ésta a un organismo 
+técnico especializado, debidamente identificado en los pliegos. 
+
+--- P13 ---
+ 
+13 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+9. APERTURA DE PROPOSICIONES Y PROPUESTA DE ADJUDICACIÓN 
+9.1 APERTURA DE SOBRES 
+Finalizado el plazo de presentación de ofertas, la Mesa de Contratación se reunirá en sesión privada para 
+revisar la documentación relativa a los sobres nº 1. 
+Si la Mesa observare defectos o errores materiales de carácter subsanable en la documentación 
+presentada lo comunicará mediante comparecencia electrónica a los interesados, y concederá un plazo 
+no superior a tres días para que el licitador subsane el error, bajo apercibimiento de exclusión definitiva 
+del solicitante si en el plazo concedido no procede a la subsanación de la documentación. 
+No presentar alguno de los sobres exigidos es causa de exclusión. 
+La Mesa de Contratación, una vez calificada la documentación del sobre nº 1 y realizadas 
+subsanaciones, en su caso, procederá, a la apertura y examen de las proposiciones del sobre que 
+contenga los criterios cualitativos de forma interna, si los hubiera. 
+Tras la valoración de los criterios cualitativos, o, en caso de no haberlos, tras la apertura del sobre nº 
+1, se procederá en acto público y en el lugar, día y hora señalados en el anuncio de licitación, a la lectura 
+del anuncio del contrato, hará el recuento de las proposiciones presentadas y dará cuenta de las 
+empresas que han sido admitidas y de las que han sido excluidas. En este último caso se especificarán 
+las causas de la exclusión.  
+A continuación, se procederá a la apertura de los sobres que contengan los criterios cuantificables 
+mediante la aplicación de fórmulas. 
+En los casos en que alguna/s ofertas fueran presumiblemente ofertas inviables por haber sido 
+formuladas en términos que las hacen anormalmente bajas, conforme a lo establecido en el apartado 
+J.3) del Cuadro de Características, se requerirá al licitador/es incursos en temeridad dando un plazo 
+suficiente para que justifiquen y desglosen razonada y detalladamente el bajo nivel de los precios, o 
+de costes, o cualquier otro parámetro en base al cual se haya definido la anormalidad de la oferta, 
+mediante la presentación de aquella información y documentos que resulten pertinentes a estos 
+efectos, todo ello, conforme a lo dispuesto en el artículo 149 LCSP. 
+9.2 PROPUESTA DE ADJUDICACIÓN 
+La Mesa de Contratación o, en su defecto, el órgano de contratación, clasificará, por orden 
+decreciente, las proposiciones presentadas, de conformidad con el artículo 150 LCSP. 
+La Mesa de Contratación, para dicha clasificación atenderá a los criterios de valoración señalados en 
+el apartado J del Cuadro de Características. 
+La Mesa de Contratación, una vez elaborado el informe correspondiente y hecha la valoración de los 
+criterios de adjudicación, hace la propuesta de adjudicación al Órgano de Contratación (en el caso de 
+que la clasificación se realice por la Mesa de Contratación) a favor del licitador con la mejor oferta. 
+Dicha propuesta de adjudicación no crea derecho alguno a favor del licitador propuesto, mientras no 
+exista acuerdo del Órgano de Contratación. 
+En ese momento, la mesa de contratación, por razones de interés público debidamente justificadas o 
+cuando aprecie una infracción no subsanable de las normas de preparación del contrato o de las 
+reguladoras del procedimiento de adjudicación, le corresponde la posibilidad de renunciar a celebrar 
+el contrato antes de la adjudicación.   
+Los acuerdos de la Mesa tendrán siempre carácter provisional. 
+
+--- P14 ---
+ 
+14 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+9.3 REQUERIMIENTO AL LICITADOR QUE HAYA PRESENTADO LA MEJOR 
+OFERTA 
+Una vez aceptada la propuesta de adjudicación de la Mesa de Contratación por el Órgano de 
+Contratación y, de conformidad con lo establecido en el artículo 150.2 LCSP, los servicios 
+correspondientes requerirán al licitador que haya presentado la mejor oferta para que, dentro del 
+plazo de diez días hábiles (siete en el procedimiento abierto simplificado y súper simplificado), a 
+contar desde el siguiente a aquél en que hubiera recibido el requerimiento: 
+1) Presente la siguiente documentación –que declaró responsablemente poseer con la presentación 
+del DEUC salvo que se haya aportado con anterioridad-, tanto del licitador como de aquellas otras 
+empresas a cuyas capacidades se recurra:  
+a) Los que acrediten la personalidad de la persona empresaria, en la forma siguiente: 
+a.1.- Cuando se trate de persona física, copia o fotocopia del Documento Nacional de 
+Identidad o del pasaporte del licitador, o en su caso de la persona que lo representara, 
+debidamente legalizada o mediante compulsa administrativa. Cuando se trate de persona 
+jurídica fotocopia legalizada o compulsada del CIF y Escritura de Constitución de la sociedad 
+o de modificación, en su caso, inscritas en el Registro Mercantil, cuando este requisito fuera 
+exigible por la legislación específica aplicable. Si no lo fuere, la acreditación de la capacidad 
+de obrar se realizará mediante la escritura o documento de constitución, estatutos o acta 
+fundacional, en el que consten las normas por las que se regula su actividad, inscritos, en su 
+caso, en el correspondiente Registro Oficial. 
+a.2.- Los poderes de representación. 
+La capacidad de obrar de personas empresarias no españolas que sean nacionales de 
+Estados miembros de la Unión Europea se acreditará mediante su inscripción en su 
+registro procedente de acuerdo con la legislación del Estado respectivo o mediante la 
+presentación de una declaración jurada o un certificado, en los términos que se establezcan 
+reglamentariamente, de acuerdo con las disposiciones comunitarias de aplicación. 
+Las personas empresarias no españolas de Estados no pertenecientes a la Unión Europea 
+deberán acreditar su capacidad de obrar con informe de la Misión Diplomática Permanente 
+de España en el Estado correspondiente o de la Oficina Consular en cuyo ámbito territorial 
+radique el domicilio de la empresa. Para celebrar contratos de obras será necesario, además, 
+que estas empresas tengan abierta sucursal en España, con designación de apoderados/as o 
+representantes para sus operaciones, y que estén inscritas en el Registro Mercantil.  
+Las empresas extranjeras aportarán una declaración expresa de someterse a la jurisdicción de 
+los Juzgados y Tribunales españoles en cualquier orden, para todas las incidencias que de 
+modo directo o indirecto pudieran surgir del contrato, con renuncia, en su caso, al fuero 
+jurisdiccional extranjero que pudiera corresponder al licitante.  
+Si varias empresas acudiesen a la licitación constituyendo una Unión Temporal deberá 
+aportarse la escritura de constitución formal de la UTE. Cada uno de los empresarios que 
+componen la agrupación, deberá acreditar su capacidad de obrar y la solvencia económica 
+financiera y técnica profesional. Así mismo, deberán nombrar un representante o apoderado 
+único de la Unión con poderes bastantes para ejercitar los derechos y cumplir las obligaciones 
+que del contrato se deriven hasta la extinción del mismo, sin perjuicio de la existencia de 
+poderes mancomunados que puedan otorgar las empresas para cobros y pagos de cuantía 
+significativa. Este documento deberá estar firmado por los representantes de cada una de las 
+empresas componentes de la Unión.  
+b) Que cuenta con la correspondiente clasificación, en su caso, o que cumple los requisitos 
+
+--- P15 ---
+ 
+15 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+de solvencia económica, financiera y técnica o profesional y la habilitación profesional 
+exigidos en el presente pliego y en los apartados F) del Cuadro de Características 
+Los servicios realizados se acreditarán mediante certificados expedidos o visados por el 
+órgano competente, cuando el destinatario sea una entidad del sector público, y cuando el 
+destinatario sea un comprador privado, mediante un certificado expedido por éste o, a falta 
+de este certificado, mediante una declaración del empresario. 
+En caso de que haya recurrido a otras empresas para acreditar su solvencia deberá aportar 
+acreditación de disponer efectivamente de los medios que se hubiese comprometido a dedicar o 
+adscribir a la ejecución del contrato conforme al artículo 76.2 LCSP. 
+- Documentación acreditativa del porcentaje de trabajadores con discapacidad en la plantilla de 
+la empresa. A efectos de resolver, en su caso, la igualdad entre las proposiciones más ventajosas, los 
+licitadores que tengan en su plantilla un número de trabajadores con discapacidad superior al 2 %, 
+podrán presentar documentación acreditativa de dicho extremo, así como el porcentaje de 
+trabajadores fijos con discapacidad en su plantilla. 
+Los documentos deberán ser originales o bien copias, que tengan carácter de auténticas 
+o compulsadas conforme a la legislación vigente en la materia y en lengua castellana o 
+mediante traducción oficial. 
+La presentación del certificado  de estar inscrito en el Registro Oficial de Licitadores y Empresas 
+Clasificadas del Sector Público del Estado, en el Registro Oficial de Contratistas de la Comunidad 
+Autónoma del País Vasco o en el Registro Oficial de Contratistas de la Diputación Foral de 
+Bizkaia, a tenor de lo en él reflejado y salvo prueba en contrario, eximirá a la licitadora de acreditar 
+las condiciones de aptitud del empresario en cuanto a  su personalidad y capacidad de obrar, 
+representación, habilitación profesional o empresarial, solvencia económica y financiera y técnica 
+o profesional, clasificación y demás circunstancias inscritas, así como la concurrencia o no 
+concurrencia de las prohibiciones de contratar que deban constar en el mismo (art. 96 LCSP). 
+Si se observasen defectos u omisiones subsanables en la documentación presentada se requerirá 
+al interesado, concediéndole un plazo no superior a tres (3) días, para su corrección o subsanación. 
+ 
+2) Documentación justificativa de los siguientes extremos: 
+a) En su caso, efectiva disposición de los medios que se hubiesen comprometido dedicar o adscribir 
+a la ejecución del contrato que le reclame el órgano de contratación conforme a los Pliegos.   
+b) Constitución de la garantía que, en su caso, sea procedente de conformidad con lo dispuesto en el 
+apartado E) del Cuadro de Características.  
+En el caso de que, en el plazo otorgado al efecto, el candidato propuesto como adjudicatario no presente 
+la garantía definitiva, se efectuará propuesta de adjudicación a favor del siguiente candidato en 
+puntuación, otorgándole el correspondiente plazo para la presentación de la documentación y la 
+constitución de la garantía en los términos señalados en la presente cláusula (art. 159.4 LCSP). 
+El licitador incurrirá en prohibición de contratar, de conformidad con lo previsto en el art. 71.1.e) 
+LCSP, si hubiera incurrido en falsedad al efectuar las declaraciones responsables sobre su capacidad, 
+representación y solvencia. 
+El licitador que no cumplimente lo establecido en este subapartado dentro del plazo señalado 
+mediando dolo, culpa o negligencia podrá ser declarado en prohibición de contratar según lo previsto 
+en el art. 71.2.a) LCSP 
+ 
+
+--- P16 ---
+ 
+16 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+El Servicio de Contratación del Ayuntamiento de Leioa, a través de las Plataformas de Intermediación 
+de datos disponibles, recabará los certificados de hallarse al corriente en el cumplimiento de las 
+obligaciones tributarias y con la Seguridad social. Si por causas técnicas la interoperabilidad no fuera 
+posible el Servicio de Contratación podrá requerir la presentación de dichos documentos. 
+ 
+Así mismo, en aquellos casos en los que las licitadoras hayan otorgado su consentimiento expreso 
+para que esta administración acceda a sus datos relativos al Impuesto sobre Actividades Económicas, 
+el órgano gestor del Servicio de Contratación recabará los certificados a emitir por las Haciendas 
+correspondientes.  
+ 
+No obstante, cuando la empresa no esté obligada a presentar las declaraciones o documentos a que 
+se refieren los artículos 13 y 14 del RGLCAP, se acreditará esta circunstancia mediante declaración 
+responsable. 
+9.4 GARANTÍA DEFINITIVA 
+El licitador que haya presentado la mejor oferta está obligado a acreditar, en un plazo máximo de diez 
+días hábiles a contar desde el siguiente a aquél en que hubiera recibido el requerimiento, una garantía 
+definitiva del 5% del importe de adjudicación, excluido el IVA, y en el caso de los contratos con precios 
+provisionales a que se refiere el artículo 102.7 LCSP, el citado porcentaje se calculará con referencia al 
+precio máximo fijado (IVA excluido). La forma de presentación, responsabilidades y devolución de la 
+garantía se ajustará a lo establecido en los artículos 107 a 114 LCSP. 
+Quedarán exceptuadas de la constitución de garantía definitiva las entidades que tengan reconocida 
+esta excepción por las leyes estatales o las disposiciones autonómicas correspondientes, limitadas en 
+este último supuesto al respectivo ámbito competencial.  
+Cuando, a consecuencia de la modificación del contrato, experimente variación el valor del mismo, 
+se reajustará la garantía en el plazo de 15 días naturales, contados desde la fecha en que se notifique 
+a la adjudicataria la resolución de modificación del contrato. 
+Motivadamente, si así figura en el apartado E) del Cuadro de Características, podrá establecerse una 
+garantía complementaria que se adicionará al importe de la garantía definitiva, con los límites 
+previstos en el artículo 107.2 LCSP. 
+Durante el plazo de garantía el contratista estará obligado a subsanar, a su costa, todas las deficiencias 
+que pudieren observarse en los servicios prestados, con independencia de las consecuencias que se 
+pudieran derivar de las responsabilidades en que hubiere podido incurrir, de acuerdo a lo establecido en 
+el presente pliego y en el artículo 311 LCSP. 
+Una vez finalizada la ejecución del contrato y transcurrido el periodo de garantía, se procederá a la 
+devolución de la garantía definitiva, siempre y cuando el contrato se haya cumplido satisfactoriamente, y 
+si no resultaren responsabilidades que hubieran de ejecutarse sobre la garantía, de conformidad con el 
+artículo 111 LCSP. 
+9.5 ADJUDICACIÓN 
+El Órgano de Contratación deberá dictar Resolución de Adjudicación dentro de los cinco días hábiles 
+siguientes a la recepción de la documentación, de conformidad con el artículo 150.3 LCSP. 
+La Resolución de Adjudicación deberá ser motivada, se notificará a los candidatos o licitadores y, 
+simultáneamente, se publicará la adjudicación en el Perfil del Contratante del Ayuntamiento:  
+
+--- P17 ---
+ 
+17 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+La notificación deberá contener, en todo caso, la información necesaria que permita al licitador 
+excluido o el candidato descartado interponer recurso suficientemente fundado contra la decisión de 
+adjudicación (151 LCSP).  
+En particular, expresará los siguientes extremos: 
+a) En relación con los candidatos descartados, la exposición resumida de las razones por las 
+que se haya desestimado su candidatura. 
+b) Con respecto a los licitadores excluidos del procedimiento de adjudicación, también en 
+forma resumida, las razones por las que no se haya admitido su oferta. 
+c) En todo caso, el nombre del adjudicatario, las características y ventajas de la proposición 
+del adjudicatario determinantes de que haya sido seleccionada la oferta de éste con 
+preferencia a las que hayan presentado los restantes licitadores cuyas ofertas hayan sido 
+admitidas. 
+La notificación se realizará por medios electrónicos de conformidad con la disposición adicional 15ª 
+LCSP. 
+Cuando el único criterio para seleccionar al adjudicatario del contrato sea el del precio, la adjudicación 
+deberá recaer en el plazo máximo de quince días a contar desde el siguiente al de apertura de las 
+proposiciones. 
+Cuando para la adjudicación del contrato deban tenerse en cuenta una pluralidad de criterios, o 
+utilizándose un único criterio sea este el del menor coste del ciclo de vida, el plazo máximo para 
+efectuar la adjudicación será de dos meses a contar desde la apertura de las proposiciones, salvo que 
+se hubiese establecido otro en el pliego de cláusulas administrativas particulares. 
+Si la proposición se contuviera en más de un sobre o archivo electrónico, de tal forma que estos 
+deban abrirse en varios actos independientes, el plazo anterior se computará desde el primer acto de 
+apertura del sobre o archivo electrónico que contenga una parte de la proposición. 
+Los plazos indicados previamente se ampliarán en quince días hábiles cuando se hubiere identificado 
+una o varias ofertas incursas en presunción de anormalidad tal y como se indica en apartado 4 del 
+artículo 149.4 LCSP. 
+De no producirse la adjudicación dentro de los plazos señalados, los licitadores tendrán derecho a 
+retirar su proposición. 
+10. FORMALIZACIÓN DEL CONTRATO. 
+10.1 FORMALIZACIÓN DEL CONTRATO 
+Una vez adjudicado, el contrato se formalizará en documento administrativo, al que se unirá formando 
+parte del contrato, la oferta de la empresa adjudicataria y un ejemplar del pliego de cláusulas 
+administrativas particulares y prescripciones técnicas, debidamente compulsados, constituyendo dicho 
+documento título suficiente para acceder a cualquier registro público.  
+No obstante, el contratista podrá solicitar que el contrato se eleve a escritura pública, corriendo de su 
+cargo los correspondientes gastos. 
+En el caso de que el contrato fuera adjudicado a una Unión Temporal de Empresas deberán éstas 
+acreditar la constitución de la misma, en escritura pública, dentro del plazo otorgado para la 
+formalización del Contrato, y NIF asignado a la Agrupación. 
+No podrá iniciarse la ejecución del contrato sin su previa formalización. 
+
+--- P18 ---
+ 
+18 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+En el procedimiento abierto súper simplificado, salvo de que se comunique lo contrario en el apartado 
+Q) del Cuadro de Características, no será necesaria la formalización del contrato. La formalización del 
+contrato podrá efectuarse mediante la firma de aceptación por el contratista de la resolución de 
+adjudicación. 
+Cuando por causas imputables al adjudicatario no se hubiese formalizado el contrato dentro del plazo 
+indicado en el apartado siguiente, se le exigirá el importe del 3 por ciento del presupuesto base de 
+licitación, IVA excluido, en concepto de penalidad, que se hará efectivo en primer lugar contra la 
+garantía definitiva, si se hubiera constituido, sin perjuicio de lo establecido en el artículo 71.2.b) LCSP. 
+En este caso, el contrato se adjudicará al siguiente licitador por el orden en que hubieran quedado 
+clasificadas las ofertas, previa presentación de la documentación establecida en el artículo 150.2 LCSP, 
+resultando de aplicación los plazos establecidos en el apartado anterior. 
+Si las causas de la no formalización fueren imputables al Ayuntamiento, se indemnizará al contratista 
+de los daños y perjuicios que la demora le pudiera ocasionar. 
+La formalización del contrato perfecciona el mismo, y por lo tanto no podrá iniciarse la ejecución sin 
+que esta haya tenido lugar. 
+Una vez formalizado el contrato se procederá a publicar el mismo en el Perfil del Contratante con 
+los mismos datos del anuncio de adjudicación.  
+En el caso de que este Contrato este sometido a Regulación Armonizada se procederá así mismo a 
+su publicación en el DOUE. 
+10.2 PLAZO PARA LA FORMALIZACIÓN DEL CONTRATO 
+La formalización del contrato deberá efectuarse no más tarde de los quince días hábiles siguientes a 
+aquél en que se reciba la notificación de la adjudicación a los licitadores y candidatos en la forma 
+prevista en el artículo 151 LCSP. 
+En el caso de que este procedimiento esté sujeto a Regulación Armonizada o pueda ser sometido a 
+Recurso Especial conforme al art.153.3 LCSP, la formalización del mismo no podrá efectuarse hasta 
+que no transcurran 15 días hábiles desde la remisión de la notificación de la adjudicación a los 
+licitadores y candidatos. Transcurrido este plazo se requerirá al Contratista para la formalización en 
+5 días hábiles, si no se hubiera entablado Recurso que conlleve la suspensión, o habiéndose entablado 
+esta se levantará por el Órgano Competente de resolver el Recurso, conforme a lo establecido en la 
+cláusula cuarta del presente Pliego. 
+En los supuestos de tramitación urgente, el plazo de formalización del contrato será de 7 días 
+siguientes a aquel en que se reciba la notificación de adjudicación por los licitadores y candidatos. En 
+caso de tratarse de un procedimiento esté sujeto a Regulación Armonizada o pueda ser sometido a 
+Recurso Especial conforme al art. 153.3 LCSP, la formalización del mismo no podrá efectuarse hasta 
+que no transcurran 15 días hábiles desde la remisión de la notificación de la Adjudicación a los 
+licitadores y candidatos. Transcurrido este plazo se requerirá al Contratista para la formalización en 
+3 días hábiles. 
+11. EJECUCIÓN DEL CONTRATO Y MODIFICACIÓN DEL CONTRATO 
+11.1 EJECUCIÓN DEL CONTRATO 
+ No podrá iniciarse la ejecución del contrato sin su previa formalización. 
+ El contratista deberá ejecutar el objeto del contrato con estricta sujeción a las cláusulas del 
+presente Pliego, a las del pliego de prescripciones técnicas, y conforme a las instrucciones que, 
+
+--- P19 ---
+ 
+19 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+en interpretación técnica del contrato, diera al contratista la Dirección del contrato en el 
+ámbito de su competencia. 
+ El contratista está obligado a la total ejecución del contrato en los términos previstos en los 
+artículos 192 y 197 LCSP. 
+ Si durante el desarrollo del trabajo procediera la modificación del contrato con arreglo a lo 
+dispuesto en el presente pliego, se actuará en la forma prevista en los arts. 190, 191 y 203 
+LCSP. Cada vez que se modifiquen las condiciones contractuales, el contratista queda obligado 
+a la actualización del Programa de Trabajo. En caso de producirse una suspensión del contrato, 
+se estará a lo estipulado en el art. 208 LCSP y normas de desarrollo. Si el Ayuntamiento 
+acordara una suspensión de los trabajos, se levantará la correspondiente Acta de Suspensión. 
+ Salvo pacto en contrario, los gastos de entrega y transporte de los bienes objeto del suministro 
+al lugar convenido serán de cuenta del contratista.  
+ La ejecución del contrato se realizará a riesgo y ventura del contratista, respondiendo éste de 
+la calidad de los bienes y de los vicios ocultos que pudieran apreciarse durante el plazo de 
+garantía.  
+ Quedan exceptuados de lo dispuesto en el apartado anterior los defectos que se puedan 
+apreciar que sean consecuencia directa e inmediata de una actuación u orden del Ayuntamiento 
+ El contratista no tendrá derecho a indemnización por causa de pérdidas, averías o perjuicios 
+ocasionados en los bienes antes de su entrega a la Administración, salvo que ésta hubiese 
+incurrido en mora al recibirlos. 
+ La recepción se realizará conforme a lo dispuesto en los arts. 210 LCSP. 
+ Comprobaciones de los suministros. La Administración ostenta las facultades previstas en el 
+artículo 303LCSP. En particular, se reserva el derecho de efectuar cuantas comprobaciones 
+estime convenientes de las calidades de los bienes durante su fabricación. A estos efectos, un 
+facultativo de la Administración podrá, en cualquier momento durante el proceso de 
+fabricación y sin previo aviso, efectuar in situ el control de las materias primas con la finalidad 
+de comprobar si las mismas corresponden al material ofertado por el empresario, levantando, 
+en su caso, acta de no conformidad, que podrá dar lugar a resolución del contrato. 
+ Tanto el contratista, como sus subcontratistas deberán cumplir las condiciones especiales de 
+ejecución señaladas en el apartado K) del Cuadro de Características. 
+ Su incumplimiento dará lugar a la incoación de un expediente de imposición de penalidades 
+que irá, atendiendo a su proporcionalidad, del 10% al 50% del precio del contrato e incluso, 
+podrán llevar aparejada la resolución del contrato.  
+11.2 MODIFICACIÓN 
+El Órgano de Contratación podrá acordar, una vez, perfeccionado el contrato y por razones de interés 
+público, modificaciones en el mismo en los casos y en la forma previstos en los artículos 203 a 205 
+LCSP. 
+Cabrá modificar el contrato si así se prevé de forma expresa en el apartado N) del Cuadro de 
+Características. 
+En su defecto, excepcionalmente, podrá modificarse el contrato en aplicación del artículo 205 LCSP. 
+
+--- P20 ---
+ 
+20 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+En estos casos, las modificaciones acordadas por el Órgano de Contratación serán obligatorias para 
+los contratistas, siempre que no supongan una variación de más del 20% del precio del contrato. 
+En caso de que la modificación suponga supresión o reducción de unidades, el contratista no tendrá 
+derecho a reclamar indemnización alguna. 
+Las modificaciones del contrato que no estén debidamente aprobadas por el Órgano de Contratación, 
+de acuerdo con lo previsto en este Pliego, originarán responsabilidad en el contratista, perdiendo todo 
+derecho al abono de dichas modificaciones ejecutadas sin autorización. 
+12. OBLIGACIONES DEL ADJUDICATARIO 
+Las obligaciones descritas en la presente cláusula constituyen condiciones especiales de ejecución. El 
+incumplimiento en materia medioambiental dará lugar a la imposición de penalidades tipificadas como 
+muy graves. 
+Tanto el contratista, como sus subcontratistas deberán cumplir las condiciones especiales de ejecución 
+señaladas en el apartado K) del Cuadro de Características. 
+Su incumplimiento dará lugar a la incoación de un expediente de imposición de penalidades que irá, 
+atendiendo a su proporcionalidad, del 10% al 50% del precio del contrato e incluso, podrán llevar 
+aparejada la resolución del contrato 
+12.1 OBLIGACIONES LABORALES, SOCIALES, PARA LA IGUALDAD EFECTIVA 
+ENTRE MUJERES Y HOMBRES, DE PROTECCIÓN DEL MEDIO AMBIENTE, 
+PROTECCION DE DATOS Y PROPIEDAD INTELECTUAL 
+El adjudicatario está obligado al cumplimiento de las disposiciones vigentes en materia fiscal, laboral, 
+de seguridad social, de prevención de riesgos profesionales o de protección social, de seguridad e 
+higiene en el trabajo, de protección de datos, propiedad intelectual y en general, cualquier otra 
+normativa que resulte aplicable a su actividad. 
+De esas disposiciones se derivan las siguientes obligaciones para el adjudicatario: 
+1.- Cumplimiento de la normativa social, laboral y medioambiental. - La empresa adjudicataria, 
+en ejecución del contrato, cumplirá las obligaciones aplicables en materia medioambiental, social o 
+laboral establecidas en el Derecho de la Unión Europea, el Derecho nacional, los convenios 
+colectivos o por las disposiciones de Derecho internacional medioambiental, social y laboral que 
+vinculen al Estado. Asimismo, realizará la pertinente declaración responsable de aplicación de dicha 
+normativa a la hora de elaborar la oferta, según el tenor al respecto referido en el ANEXO III de 
+DECLARACIÓN RESPONSABLE.  
+Asimismo, se establece la obligación de emplear un porcentaje de plantilla indefinida. Se establece 
+como condición especial de ejecución que el porcentaje mínimo de la plantilla indefinida sobre el 
+total del personal que ejecute el contrato será de un 50% de personal indefinido.  
+2.- Obligación de respetar los derechos laborales básicos y cumplimiento de las 
+convenciones fundamentales de la OIT. - La empresa contratista asume la obligación de respetar 
+los derechos laborales básicos a lo largo de todo el servicio y el cumplimiento de las convenciones 
+fundamentales de la Organización Internacional del Trabajo, y en especial las siguientes, según el 
+tenor al respecto referido en el ANEXO III, de DECLARACIÓN RESPONSABLE: 
+ Las Convenciones 29 y 105, relativas a la supresión del trabajo forzado. 
+ Las Convenciones 87 y 98, relativas a la libertad sindical, de asociación y negociación 
+colectiva. 
+
+--- P21 ---
+ 
+21 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ La Convención 100, relativa a la igualdad de remuneración entre la mano de obra 
+masculina y la mano de obra femenina por un trabajo de igual valor. 
+ La Convención 111, contra la discriminación en el acceso al empleo y las condiciones 
+laborales por razones de raza, color, sexo, religión, opinión pública, extracción nacional 
+u origen social. 
+ La Convención 138, relativa a la abolición de la explotación y el trabajo infantil. 
+ La Convención 182, relativa a la prohibición de las peores formas de trabajo infantil y de 
+la acción inmediata para su eliminación. 
+3.- Obligación legal de emplear personas con discapacidad.- La contratista, y durante la vigencia 
+del mismo, asume la obligación de tener empleadas personas trabajadoras con discapacidad en un 2 
+por 100, al menos, de la plantilla de la empresa, si esta alcanzara un número de 50 o más 
+trabajadores/as, de conformidad con el artículo 42 del texto refundido de la Ley General de los 
+derechos de las personas con discapacidad y de su inclusión social, aprobado por Real Decreto 
+Legislativo 1/2013, de 29 de noviembre, o de la adoptar las medidas alternativas establecidas en el 
+Real Decreto 364/2005, de 8 de abril. Asimismo, se compromete a acreditar el cumplimiento de la 
+referida obligación ante la persona responsable del contrato, cuando ésta se lo requiera, en cualquier 
+momento durante la vigencia del contrato o, en todo caso, antes de la remisión de la última factura 
+(ANEXO III, de DECLARACIÓN RESPONSABLE) 
+4.- Obligación legal de promover la igualdad entre mujeres y hombres. - La contratista, y 
+durante la vigencia del mismo, asume la obligación de promover la igualdad de mujeres y hombres, 
+conforme a lo dispuesto en el Decreto Legislativo 1/2023, de 16 de marzo, por el que se aprueba el 
+texto refundido de la Ley para la igualdad de mujeres y hombres y vidas libres de violencia machista 
+contra las mujeres. 
+Asimismo, se compromete a acreditar la disposición del Plan de Igualdad, si tuviese la obligación legal 
+(art. 45.2 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres) 
+o convencional de tenerlo, con el contenido indicado por el artículo 46 de la Ley Orgánica 3/2007, 
+de 22 de marzo, para la igualdad efectiva de mujeres y hombres.  
+Las empresas están obligadas a inscribir sus planes de igualdad en el Registro de Planes de Igualdad 
+de las Empresas, como parte de los Registros de convenios y acuerdos colectivos de trabajo 
+dependientes de la Dirección General de Trabajo del Ministerio de Trabajo, Migraciones y Seguridad 
+Social y de las Autoridades Laborales de las Comunidades Autónomas. La elaboración e implantación 
+de planes de igualdad será voluntaria para las demás empresas, previa consulta a la representación 
+legal de los trabajadores y trabajadoras. 
+Todo ello se acreditará ante los servicios técnicos, con carácter previo a la adjudicación del contrato, 
+junto a la documentación a la que se refiere el artículo 150 de la Ley 9/2017 de 8 de noviembre, de 
+Contratos del Sector Público. (con carácter previo a la adjudicación del contrato) ANEXO III, de 
+DECLARACIÓN RESPONSABLE. 
+5.- Obligación de evitar estereotipos sexistas.- En toda la documentación, publicidad, imagen o 
+material escrito o digital que se genere con motivo de la ejecución del contrato, la empresa o entidad 
+adjudicataria, así como la subcontratista, en su caso, deberá emplear un uso no sexista del lenguaje, 
+evitar cualquier imagen discriminatoria de las mujeres o estereotipos sexistas y fomentar una imagen 
+con valores de igualdad, presencia equilibrada, diversidad, corresponsabilidad de roles e identidad de 
+género. 
+
+--- P22 ---
+ 
+22 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+Toda la documentación referida deberá ser examinada por la persona responsable del contrato 
+designado por el órgano de contratación, previo a su uso o difusión.   
+6.- Convenio colectivo de aplicación a los trabajadores y trabajadoras que realicen la 
+actividad objeto del contrato.- Las licitadoras indicarán el convenio colectivo que será de aplicación 
+a los trabajadores y trabajadoras que realicen la actividad objeto del contrato, en el caso de resultar 
+adjudicatarias, incluyendo los convenios reguladores de las condiciones de trabajo que estuviesen en 
+vigor, facilitando cuanta información se requiera sobre dichas condiciones de trabajo que, una vez 
+adjudicado el contrato, se apliquen efectivamente a esos trabajadores y trabajadoras que realicen la 
+actividad objeto del contrato. (ANEXO III, de DECLARACIÓN RESPONSABLE) 
+7.-La información sobre el convenio colectivo que la empresa adjudicataria declare aplicable 
+a los trabajadores y trabajadoras que realicen la actividad objeto del contrato. - Esta 
+información se incluirá en la resolución de adjudicación y se publicará en el perfil del contratante. En 
+este sentido, la presentación de la oferta presupone para las licitadoras la aceptación voluntaria de dar 
+transparencia institucional a todos los datos derivados de los procesos de licitación, adjudicación y 
+ejecución hasta su finalización. 
+8.- Obligación del pago del salario recogido en el convenio. - La contratista deberá, a lo largo 
+de toda la ejecución del contrato, abonar el salario recogido en el convenio colectivo de aplicación 
+según la categoría profesional que le corresponda a la persona trabajadora, sin que en ningún caso el 
+salario a abonar pueda ser inferior a aquel (ANEXO III, de DECLARACIÓN RESPONSABLE). 
+9.- Obligación de subrogación. - En el caso de que el convenio colectivo imponga a la adjudicataria 
+la obligación de subrogarse como empleador en determinadas relaciones laborales, regirán las 
+siguientes cláusulas en cumplimiento de lo previsto en el artículo 6 de la Ley 3/2016, de 7 de abril, 
+para la inclusión de determinadas cláusulas en la contratación pública: 
+1. Se advierte de que la contratación se encuentra sometida a la subrogación de los contratos de 
+trabajo de todos los trabajadores y trabajadoras –en su caso con la antigüedad mínima que se 
+contemple en la norma de la que surge la obligación- que, a pesar de pertenecer a otra contrata, 
+vengan realizando la actividad objeto del contrato, quedando el nuevo empresario subrogado en los 
+derechos y obligaciones laborales y de Seguridad Social. 
+2.- A fin de permitir una exacta evaluación de los costes laborales que implica la medida de 
+subrogación de la adjudicataria como empleador por razón del convenio colectivo, la información 
+que resulta necesaria sobre las condiciones de los contratos de los trabajadores y trabajadoras a los 
+que afecta la subrogación de este contrato es el señalado en el anexo correspondiente.  
+Esta información ha sido elaborada con la información ofrecida por la empresa que viene efectuando 
+la prestación objeto del contrato a adjudicar y que tiene la condición de empleadora de las trabajadoras 
+y trabajadores afectados. 
+3.- En los casos en los que exista la obligación de subrogación, el adjudicatario presentará, 
+previamente al inicio de la prestación de los servicios, una relación nominal de las personas destinadas 
+a los mismos, de acuerdo a la relación de puestos de trabajo recogida en su oferta, de manera que el 
+responsable del contrato pueda identificar, en cualquier momento, a las personas que ejecutan los 
+trabajos planificados. Asimismo, la empresa contratista no podrá sustituir al personal establecido en 
+su oferta, ni realizar nuevas contrataciones, sin la expresa autorización del Ayuntamiento de Leioa.     
+10.- Condiciones especiales de ejecución en materia lingüística. - De conformidad con lo 
+señalado en la Normativa vigente en esta materia. 
+
+--- P23 ---
+ 
+23 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+Declaración responsable en la que se garantice que el 46% del personal está capacitado para prestar 
+el servicio en las dos lenguas oficiales de la CAPV. 
+11.- Obligación de promover el empleo para personas pertenecientes a colectivos 
+especialmente afectados por el desempleo.  
+El adjudicatario, en ejecución del contrato, se compromete a que, en las nuevas contrataciones, bajas 
+y sustituciones de personal necesario para la ejecución del contrato, dará preferencia a la contratación 
+de personas pertenecientes a colectivos especialmente afectados por el desempleo, de manera que, 
+salvo justificación de su imposibilidad atendiendo a las características del concreto trabajo a 
+desarrollar, garantizarán que, al menos un 25 % de las nuevas contrataciones que se realicen, se 
+refieran a personas de estos colectivos. Para dicho cómputo también serán tenidas en cuenta las 
+personas empleadas por las empresas o las entidades subcontratadas para la realización parcial de la 
+prestación. El compromiso se adquiere según la DECLARACIÓN RESPONSABLE adjunta. Si 
+existiera el deber de subrogar al personal u otras circunstancias en el momento de iniciarse la ejecución 
+del contrato que impidiesen cumplir el porcentaje señalado, la empresa deberá contratar este perfil 
+de personas en todas las nuevas contrataciones, bajas y sustituciones que precise o se produzcan 
+durante el periodo de vigencia del contrato hasta alcanzar dicho porcentaje. 
+A efectos de lo dispuesto en los apartados anteriores serán consideradas personas en especial 
+dificultad para acceder al mercado laboral las pertenecientes a los siguientes colectivos: 
+ Personas desempleadas de larga duración  Personas mayores de 45años  Personas menores de 30años  Personas víctimas de violencia machista.  Perceptores de RGI en situación de desempleo 
+ Personas sin hogar en proceso de acompañamiento social por recursos públicos. 
+ Jóvenes mayores de edad previamente tutelados por la Diputación Foral de Bizkaia. 
+ Personas con discapacidad física, intelectual, sensorial, visual o mental. 
+ Personas con el estatuto de refugiados. 
+12.-Prevención de riesgos laborales. 
+Toda empresa contratada por el Ayuntamiento de Leioa debe cumplir lo indicado en el Manual y 
+Procedimiento de Aseguramiento de la Prevención de la propia institución, así como las disposiciones 
+contenidas en la Ley de Prevención de Riesgos Laborales y en otras disposiciones legales en vigor 
+que sean de aplicación. A estos efectos, las empresas adjudicatarias deberán aportar la siguiente 
+documentación en materia de riesgos laborales, antes del inicio de la ejecución del contrato: 
+1.- Debidamente firmada la “Cláusula de Seguridad y Salud de contratas y subcontratas” 
+entregadas por el Ayuntamiento de Leioa. 
+2- Debidamente firmadas las “Normas generales de seguridad y salud para empresas 
+contratadas/subcontratadas” entregadas por el Ayuntamiento de Leioa. 
+3.- Documentación acreditativa de la modalidad de organización preventiva adoptada por la 
+empresa y sus especialidades. 
+
+--- P24 ---
+ 
+24 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ 4.- Listado del personal de la empresa contratada / subcontratada que interviene en el 
+contrato. 
+ 5.- TC1 y TC2 de los trabajadores citados en el punto anterior. En el caso de trabajadores 
+que, por su reciente incorporación, no aparezcan en los TCs, documentación acreditativa de filiación 
+a la seguridad social (haber sido dado de alta), con su fotocopia de D.N.I. 
+ 6.- Certificado de aptitud médica del personal interviniente. 
+ 7.- Póliza de Responsabilidad Civil y Póliza de Accidentes de Trabajo de la empresa 
+contratada / subcontratada. 
+ 8.- Evaluación de Riesgos de la empresa contratada / subcontratada del puesto de trabajo 
+que intervenga en las instalaciones del Ayuntamiento de Leioa y evaluación de los riesgos que pueda 
+generar su personal y/o los trabajos que realice, a los trabajadores propios del Ayuntamiento de Leioa. 
+ 9.- Documentación acreditativa de formación de los trabajadores en materia de prevención 
+de riesgos laborales. 
+10.- Certificado de empresa acreditada cuando ésta sea preceptiva para la realización de trabajos 
+de instalación, mantenimiento, revisión e inspección de instalaciones o equipos sometidos a 
+reglamentos específicos de seguridad industrial (calefacción, compresores, frigoríficas, alta tensión, 
+baja tensión, gas, equipos de elevación…). 
+En ningún supuesto el personal de la empresa adjudicataria podrá considerar con relación laboral o 
+funcionarial con el Ayuntamiento de Leioa. 
+13.- Protección de datos 
+ 
+El contratista, como encargado del tratamiento, tal y como se define en el artículo 3 de la Ley 
+Orgánica 3/2018, de 5 de diciembre, de Protección de datos Personales y garantía de los derechos 
+digitales, deberá saber que queda obligado al cumplimiento de lo dispuesto en la citada LOPD y 
+especialmente en sus Titulo II, Titulo III y Titulo IV y que adoptará las medidas de seguridad que le 
+correspondan, sometiéndose en todo momento a la normativa nacional y de la Unión Europea en 
+materia de protección de datos. 
+Sin perjuicio de lo establecido en el artículo 28.2 del Reglamento (UE) 2016/679 del Parlamento 
+Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo 
+que respecta al tratamiento de datos personales y la libre circulación de estos datos, en aquellos 
+contratos cuya ejecución requiera el tratamiento por el contratista de datos personales por cuenta del 
+responsable del tratamiento, se hará constar: 
+a) La finalidad para la cual se cederán dichos datos. Apartado R del Cuadro de Características.  
+b) La obligación del futuro contratista de someterse en todo caso a la normativa nacional y de la 
+Unión Europea en materia de protección de datos, sin perjuicio de lo establecido en el último párrafo 
+del apartado 1 del artículo 202. 
+c) La obligación de la empresa adjudicataria de presentar antes de la formalización del contrato una 
+declaración en la que ponga de manifiesto dónde van a estar ubicados los servidores y desde dónde 
+se van a prestar los servicios asociados a los mismos. 
+d) La obligación de comunicar cualquier cambio que se produzca, a lo largo de la vida del contrato, 
+de la información facilitada en la declaración a que se refiere la letra c) anterior. 
+e) La obligación de los licitadores de indicar en su oferta, si tienen previsto subcontratar los servidores 
+o los servicios asociados a los mismos, el nombre o el perfil empresarial, definido por referencia a las 
+
+--- P25 ---
+ 
+25 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+condiciones de solvencia profesional o técnica, de los subcontratistas a los que se vaya a encomendar 
+su realización. 
+En los pliegos correspondientes a los contratos a que se refiere el párrafo anterior las obligaciones 
+recogidas en las letras a) a e) anteriores en todo caso deberán ser calificadas como esenciales a los 
+efectos de lo previsto en la letra f) del apartado 1 del artículo 211. 
+A tal fin el adjudicatario se compromete explícitamente a formar e informar a su personal en las 
+obligaciones que de tales normas dimanan. 
+En particular, la empresa adjudicataria y el personal encargado de la realización de las tareas guardará 
+secreto profesional sobre todas las informaciones, documentos y asuntos a los que tenga acceso o 
+conocimiento durante la vigencia del contrato, estando obligado a no hacer públicos o enajenar 
+cuantos datos conozcan como consecuencia o con ocasión de su ejecución, incluso después de 
+finalizar el plazo contractual. 
+La documentación se entregará al adjudicatario para el exclusivo fin de la realización de las tareas 
+objeto de este contrato, quedando prohibido para el adjudicatario y para el personal encargado de su 
+realización, su reproducción por cualquier medio y la cesión total o parcial a cualquier persona física 
+o jurídica. Lo anterior se extiende asimismo al producto de dichas tareas. 
+El resultado de las tareas realizadas, así como el soporte utilizado (papel, fichas, CDs, etc.) serán 
+propiedad del Ayuntamiento de Leioa. 
+Asimismo, sin perjuicio de las disposiciones de LCSP, relativas a la publicidad de la adjudicación y a 
+la información que deba darse a los candidatos y a los licitadores, el órgano de contratación no podrá 
+divulgar la información facilitada por los empresarios que estos hayan designado como confidencial 
+en su propuesta técnica por razón de su vinculación a secretos técnicos o comerciales, exponiendo 
+las razones que justifican dicha vinculación. 
+ 
+14.-  Propiedad intelectual 
+ 
+La denominación del Ayuntamiento de Leioa y su logotipo constituyen un signo distintivo registrado 
+ante la Oficina Española de Patentes y Marcas, del que es titular el Ayuntamiento. La participación 
+en la presente licitación o la eventual adjudicación del mismo, no otorgan ningún derecho de 
+utilización sobre la marca antes mencionada. 
+ 
+Serán de titularidad exclusiva del Ayuntamiento, los resultados objeto del presente Pliego, así como 
+todos los derechos de propiedad industrial e intelectual que se generen como consecuencia de la 
+ejecución del contrato, incluido en su caso posibles actualizaciones, modificaciones, documentación, 
+manuales, etc. que se creen durante la vigencia del mismo.  
+ 
+En relación a las obras protegibles bajo propiedad intelectual, el adjudicatario deberá ceder en 
+exclusiva todos los derechos sobre las obras, incluyendo los derechos de reproducción, distribución, 
+comunicación pública y transformación, sin ningún tipo de limitación, para todas las modalidades de 
+explotación conocidas al momento de la firma del contrato por el máximo tiempo legalmente posible 
+y con un ámbito de eficacia mundial, sin que quepa ninguna compensación económica adicional. En 
+el caso de que las obras sean programas informáticos el adjudicatario deberá hacer entrega del código 
+fuente del software creado una vez finalizada la prestación, o en su caso en el momento en que el 
+contrato fuera rescindido por alguna de las partes.  
+ 
+En el caso de los derechos de propiedad industrial, la titularidad es igualmente exclusiva y 
+comprenderá la posibilidad de explotarlos en cualesquiera campos y de registrarlos o no ante 
+
+--- P26 ---
+ 
+26 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+cualesquiera oficinas de propiedad industrial, siendo el ámbito mundial y por el máximo tiempo 
+legalmente posible. 
+ 
+El adjudicatario deberá ser titular o tener autorización de quien ostente los derechos de explotación, 
+de los derechos de propiedad intelectual e industrial necesarios para la ejecución del contrato, 
+circunstancia que podrá ser comprobada por el Ayuntamiento en cualquier momento de la vigencia 
+del contrato. Así, el adjudicatario exonerará al Ayuntamiento de cualquier tipo de responsabilidad 
+frente a terceros por reclamaciones de cualquier índole dimanantes de los suministros, materiales, 
+procedimientos y medios utilizados para la ejecución del contrato objeto del presente Pliego, 
+procedentes de los titulares de los derechos de propiedad intelectual e industrial sobre los mismos. 
+12.2 CUMPLIMIENTO DE PLAZOS 
+El adjudicatario queda obligado al cumplimiento del plazo de ejecución del contrato y de los plazos 
+parciales fijados por la Administración. Si llegado el término de cualquiera de los plazos citados, el 
+contratista hubiera incurrido en mora por causas imputables al mismo, la Administración podrá optar 
+por la resolución del contrato o por la imposición de penalidades económicas.  
+La pérdida de la garantía o los importes de las penalidades, no excluyen la indemnización por daños 
+y perjuicios a que pueda tener derecho la Administración, originados por la demora del contratista. 
+Si el retraso fuera producido por motivos no imputables al contratista, se estará a lo dispuesto en el 
+artículo 195LCSP. 
+En todo caso, la constitución en mora del contratista no requerirá interpelación o intimación previa 
+por parte de la Administración. 
+12.3 SECRETO PROFESIONAL 
+ 
+Se entenderá como información confidencial, cualesquiera datos, procedimientos, técnicas, know-
+how, informaciones o explicaciones que sobre los anteriores elementos se realice, con independencia 
+de la naturaleza que tengan ya sea técnica, comercial o económica, que el Ayuntamiento revele, 
+comunique o ponga a disposición del adjudicatario, con independencia del medio o procedimiento 
+empleado para ello, incluido la comunicación oral, durante la vigencia del contrato. 
+No obstante, no tendrá la consideración de información confidencial y por tanto no estará sometida 
+a las obligaciones estipuladas en la presente cláusula toda aquella información que el adjudicatario 
+estuviera en condiciones de probar que: 
+– Hubiera sido conocida por el adjudicatario por un medio legítimo con anterioridad a 
+haber sido recibida del Ayuntamiento 
+– Sea en el momento de recibirla del Ayuntamiento, o se convierta más tarde, de carácter 
+público o de dominio público. 
+– Se reciba a través de terceros que no tengan ninguna obligación de confidencialidad con 
+el adjudicatario. 
+– Sea desarrollada por el adjudicatario independientemente de la información confidencial 
+que ha recibido del Ayuntamiento siempre y cuando se pueda acreditar documentalmente. 
+– El adjudicatario se vea obligado a poner en conocimiento de un tercero por exigencia 
+legal. No obstante, en dicho caso el adjudicatario notificará con la mayor brevedad posible 
+al Ayuntamiento dicha circunstancia para que pueda tomar las medidas que estime 
+oportunas con el fin de preservar la confidencialidad de dicha Información. En cualquier 
+caso, el adjudicatario se compromete a facilitar únicamente aquella información que estén 
+
+--- P27 ---
+ 
+27 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+obligadas a divulgar, y a llevar a cabo cuantos actos sean necesarios para preservar la 
+confidencialidad de la información. 
+– El Ayuntamiento de Leioa le autorice a divulgar. 
+13. DERECHOS DEL CONTRATISTA: ABONO DE LOS TRABAJOS Y FACTURACIÓN 
+13.1 ABONO 
+El abono de las prestaciones se realizará según se indica en el apartado C.8 del Cuadro de 
+Características. 
+El contratista tiene derecho al abono del precio convenido en la adjudicación, por los trabajos 
+efectivamente realizados y formalmente recibidos de conformidad por el Ayuntamiento, pero no 
+tendrá derecho a indemnización por las averías y perjuicios ocasionados en la ejecución del contrato, 
+salvo que el Ayuntamiento de Leioa hubiere incurrido en culpa. 
+Para el pago a cuenta de actuaciones preparatorias, acopio de materiales y equipo de maquinarias 
+adscritos a los servicios, se estará a lo dispuesto en los artículos 198 LCSP. 
+El contratista no podrá reclamar ningún precio ni indemnización por aquellos trabajos realizados 
+fuera de las estipulaciones del contrato ni aún en el caso de alegar y demostrar que las prestaciones 
+así ejecutadas eran absolutamente necesarias para asegurar una perfecta realización del suministro 
+como consecuencia de lo señalado en los párrafos anteriores. 
+El Ayuntamiento de Leioatendrá la obligación de abonar el precio dentro de los treinta días siguientes 
+a la aprobación de la factura acompañada de los documentos que acrediten la realización total o 
+parcial del contrato, debiendo aportarse a tal fin la factura. El pago, se realizará mediante transferencia 
+bancaria. 
+Si el Ayuntamiento de Leioa se demorase, deberá abonar al contratista, a partir del cumplimiento de 
+dicho plazo de treinta días los intereses de demora y la indemnización por los costes de cobro en los 
+términos previstos en la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha 
+contra la morosidad en las operaciones comerciales.  
+El contratista podrá ceder el derecho de cobro que tenga frente al Ayuntamiento conforme a 
+Derecho. 
+13.2 FACTURACIÓN 
+Las facturas deberán enviarse siempre al Departamento de Contabilidad para su oportuno registro y 
+posterior tramitación. Se enviarán por correo electrónico a una única dirección 
+kontabilitatea@leioa.eus desde donde se registrarán inmediatamente recibiendo a continuación el 
+proveedor un mensaje de confirmación con el día y número en que su factura ha sido correctamente 
+anotada en el Registro único de Facturas del Ayuntamiento de Leioa. 
+Las facturas deberán ser conformadas por el Responsable del Contrato, éste deberá acreditar la 
+efectiva y satisfactoria entrega de bienes, y deberá emitirse de conformidad con las disposiciones 
+vigentes y, específicamente constará: numeración seriada, fecha de expedición, descripción de los 
+trabajos realizados, NIF del expedidor y destinatario y el IVA repercutido. 
+Si se observase que la factura presentada adolece de algún requisito exigible, se solicitará su 
+subsanación sin que empiece a computarse el plazo para el pago hasta su corrección.  
+Según cada caso la factura puede ser electrónica o en papel de acuerdo con lo previsto en la normativa 
+reguladora de las obligaciones de facturación que se detalla a continuación. 
+
+--- P28 ---
+ 
+28 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ Factura electrónica. 
+En cumplimiento de lo previsto en el artículo 9 de la Ley 25/2013, de 27 de diciembre, de 
+impulso de la factura electrónica y creación del registro contable de facturas en el Sector 
+Público, y el art. 14.2 de la Ley 39/2015, de 1 de octubre, de Procedimiento Administrativo 
+Común de las Administraciones Públicas los contratistas que tengan la consideración de 
+personas jurídicas tienen la obligación de presentar factura electrónica a través de  la 
+plataforma gratuita del Gobierno Vasco  que las empresas pueden descargar en 
+www.e4faktur.com a fin de generar documentos en el formato exigido.  
+La obligación abarca a todas las personas jurídicas, sin perjuicio de su forma societaria y del 
+importe de la factura. 
+ Factura en papel 
+Se excluyen de la obligación de presentar factura electrónica a las emitidas por las personas 
+físicas o proveedores del exterior. 
+No obstante, las personas físicas, que no están obligadas a facturar electrónicamente, pueden 
+ejercer, en todo caso, su derecho a presentar facturas electrónicas.  
+En los supuestos en los que no se use la factura electrónica, las facturas emitidas por los 
+contratistas han de ser presentadas en el Departamento de Contabilidad del Ayuntamiento 
+de Leioa, sin perjuicio de lo establecido en el artículo 16 de la Ley 39/2015, de 1 de octubre, 
+de Procedimiento Administrativo Común de las Administraciones Publicas. 
+En la factura deberán identificarse los órganos administrativos a los que vaya dirigida la 
+misma. 
+14. PENALIDADES 
+14.1 APLICACIÓN DE PENALIDADES 
+Si el contratista no cumple con algunas de las condiciones y requisitos señalados en el presente Pliego 
+o en la LCSP, el Ayuntamiento de Leioa previa motivación, documentación del incumplimiento y 
+una vez ofrecida audiencia del interesado durante un plazo mínimo de 5 días naturales, podrá imponer 
+las penalizaciones que se señalan en los apartados siguientes, de acuerdo con las diferentes causas que 
+los hayan motivado. 
+Independientemente de la tipificación o no de la conducta como infracción contractual, el 
+Ayuntamiento descontará del abono a la empresa, el importe correspondiente a las prestaciones no 
+satisfechas exigiendo, si se producen daños o perjuicios, la correspondiente indemnización. 
+14.2 FALTAS PENALIZABLES 
+A efectos contractuales se considerará falta sancionable toda acción u omisión del contratista que 
+suponga un quebranto de las exigencias especificadas en el Pliego o en la LCSP. 
+ 
+Con el fin de determinar la existencia o no de infracción, habrá de valorarse la importancia de la 
+prestación no satisfecha, la concurrencia o no de negligencia, la reincidencia o reiteración de la 
+omisión de prestaciones, la importancia de la incidencia en relación al conjunto del contrato, etc. Por 
+lo que, a la hora de aplicar dichas penalizaciones, se tendrá en cuenta la calidad de las prestaciones 
+ejecutadas, debiendo ser proporcionales al tipo de incumplimiento causante de la penalización en el 
+conjunto del contrato. Sólo cuando de tal valoración resulte equitativa y proporcionalmente, la 
+existencia de una infracción, se iniciará el procedimiento de imposición de penalidades. La citada 
+valoración deberá efectuarse atendiendo a los criterios expuestos, equidad y proporcionalidad. 
+
+--- P29 ---
+ 
+29 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ 
+Toda falta cometida por el contratista, se clasificará atendiendo a su trascendencia, proporcionalidad 
+e intencionalidad en: leve, grave o muy grave, de acuerdo con los siguientes criterios: 
+ 
+Falta leve: Se considerarán faltas leves, aquellas que, afectando desfavorablemente al funcionamiento 
+y eficiencia del contrato, no sean debidas a actuación realizada maliciosamente, ni lleven unido peligro 
+a personas, animales o cosas, ni reduzca la vida económica de los trabajos realizados, ni causen 
+molestias a los usuarios de las vías, parques, etc. Entre otras serán las siguientes: 
+• La inobservancia de la mecánica operativa inicial y normal en los trabajos. 
+• El retraso o suspensión en la prestación del contrato inferior a tres días, negligencia o 
+descuido en el cumplimiento de las obligaciones.  
+• En general, la falta de puntualidad o el incumplimiento de sus deberes por negligencia o 
+descuido excusable. 
+• El incumplimiento de cualquier obligación de las establecidas en este pliego o en su 
+correspondiente de prescripciones técnicas que no esté calificado con mayor gravedad en 
+este pliego. 
+• La no retirada inmediata de materiales sobrantes una vez acabados los trabajos. 
+ 
+Falta grave: Son clasificadas como faltas graves aquellas que como consecuencia de la responsabilidad 
+imputable al contratista generen graves deficiencias en la prestación contratada o peligro a sus 
+usuarios, así como las siguientes: 
+• El retraso o suspensión en la prestación del contrato igual o superior a tres días e inferior 
+a quince días, las faltas repetidas de puntualidad, la negligencia o descuido continuado. 
+• En general el incumplimiento grave de los deberes y obligaciones y la comisión de tres 
+faltas leves en el transcurso de un año. 
+• No guardar la debida discreción respecto de los asuntos que se conozcan en razón del 
+contrato prestado. 
+• No reparar los daños producidos en los bienes del centro o de los usuarios como 
+consecuencia del uso de productos inadecuados. 
+• Existencia de tres incumplimientos leves en el mismo año. 
+• La inobservancia de las medidas de seguridad y salud en los trabajos. 
+• La no prestación de alguna de las operaciones contratadas, 
+• La falta o ausencia de recursos humanos o materiales. 
+• La colocación de publicidad no autorizada o permitida por el Pliego de Prescripciones 
+Técnicas.  
+ 
+Falta muy grave: Son clasificadas como faltas muy graves aquellas actuaciones que revistan una 
+infracción de condiciones de especial relevancia u obedezcan a una actuación maliciosa del 
+contratista. Entre otras las siguientes: 
+• Se impondrán al contratista penalidades por incumplir los criterios de adjudicación o 
+cuando se incumplan alguno o algunos de los compromisos asumidos en su oferta. 
+• El fraude económico al Ayuntamiento, mediante facturas no acordes con la realidad, o a 
+través de cualquier medio, sin que sea necesaria la existencia de dolo. 
+• El retraso o suspensión en la prestación del contrato igual o superior a quince días o el 
+abandono del contrato. 
+• La acumulación o reiteración de tres faltas graves cometidas en el transcurso de un año.  
+• La notoria falta de rendimiento, la prestación incorrecta y defectuosa del contrato, tanto en 
+su calidad como en la cantidad. 
+• La negativa infundada a realizar las prestaciones propias del contrato o las tareas ordenadas 
+por escrito por el responsable del contrato, siempre que ésta sea una actitud directamente 
+
+--- P30 ---
+ 
+30 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+imputable al adjudicatario o a sus directivos responsables o empleados. 
+• Cualquier conducta constitutiva de delito, especialmente, coacciones y robo en las 
+instalaciones. 
+• Ceder los derechos y obligaciones dimanantes del contrato sin autorización del 
+Ayuntamiento. 
+• La inobservancia de la obligación de secreto profesional. 
+• La actitud deliberada de permitir el deterioro de un elemento o instalación. 
+• La falsedad en los informes. 
+• No disponer de los medios personales y materiales suficientes para el cumplimiento del 
+plazo de ejecución ofertado o del objeto del contrato, así como de los requeridos tanto por 
+el Responsable del Contrato. 
+• El abandono del contrato. 
+• Incumplimiento de las obligaciones dispuestas en este Pliego en materia medioambiental. 
+• La reiteración de cualquier incumplimiento grave. 
+A estas penalidades se podrán adicionar las recogidas en el apartado L del Cuadro de Características. 
+ 
+1.1. CUANTÍA DE LAS PENALIDADES. 
+Por cada día de retraso en el inicio de la ejecución del contrato o de suspensión de la ejecución del 
+contrato, se impondrá la sanción prevista por el artículo 12.2 de este pliego, salvo que en el apartado 
+L del Cuadro de Características se establezca otra distinta. Además, se impondrán las siguientes 
+penalidades: 
+• Faltas leves: Cada falta leve, podrá ser sancionada con un importe de entre el 1% y el 3% 
+del precio de adjudicación del contrato. 
+• Faltas graves: Por cada comisión de una falta grave, podrá ser sancionado el contratista con 
+un importe de entre el 3,01% y el 5% del precio de adjudicación del contrato. 
+• Faltas muy graves: La falta muy grave será sancionada con un importe de entre el 5,01% y 
+el 10% del precio de adjudicación del contrato. 
+No podrán alegarse como causas de fuerza mayor o causa justificada para el incumplimiento de sus 
+obligaciones: 
+a) Condiciones climatológicas adversas no excepcionales o de efecto catastrófico. 
+b) Paros laborales internos de la empresa adjudicataria. 
+c) Vacaciones o bajas laborales de su personal o de terceros. 
+ 
+El adjudicatario en caso de incumplimiento deberá reparar el daño causado, todo ello sin perjuicio de 
+la exigencia de responsabilidad a que el hecho diera lugar. 
+ 
+Los importes de las penalidades se harán efectivos mediante deducción de los mismos en los pagos 
+o, en su caso, de la fianza. 
+ 
+La imposición de las penalidades no excluye la eventual indemnización al Ayuntamiento como 
+consecuencia de la infracción. 
+15. CESIÓN Y SUBCONTRATACIÓN 
+15.1 CESIÓN 
+Las partes podrán ceder los derechos dimanantes del presente contrato con los requisitos y condiciones 
+establecidos en el artículo 214 LCSP. 
+
+--- P31 ---
+ 
+31 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+Los derechos y obligaciones dimanantes del contrato podrán ser cedidos por el contratista a un 
+tercero siempre que las cualidades técnicas o personales del cedente no hayan sido razón determinante 
+de la adjudicación del contrato, y de la cesión no resulte una restricción efectiva de la competencia en 
+el mercado.  
+No podrá autorizarse la cesión a un tercero cuando esta suponga una alteración sustancial de las 
+características del contratista si estas constituyen un elemento esencial del contrato. 
+Para que los contratistas puedan ceder sus derechos y obligaciones a terceros, se deben cumplir, como 
+mínimo, los siguientes requisitos: 
+• Que el órgano de contratación autorice, de forma previa y expresa, la cesión.  
+• La autorización de la cesión se otorgará siempre que se den los siguientes requisitos: 
+• Que el cedente tenga ejecutado al menos un 20% del importe del contrato. No será de 
+aplicación este requisito si la cesión se produce encontrándose el contratista en 
+concurso, aunque se haya abierto la fase de liquidación, o ha puesto en conocimiento 
+del juzgado competente para la declaración del concurso que ha iniciado negociaciones 
+para alcanzar un acuerdo de refinanciación, o para obtener adhesiones a una propuesta 
+anticipada de convenio, en los términos previstos en la legislación concursal. 
+• Que el cesionario tenga capacidad para contratar con la Administración y la solvencia 
+que resulte exigible en función de la fase de ejecución del contrato, debiendo estar 
+debidamente clasificado si tal requisito ha sido exigido al cedente, y no estar incurso en 
+una causa de prohibición de contratar. 
+15.2 SUBCONTRATACIÓN 
+El contratista podrá concertar con terceros la realización parcial de la prestación con sujeción a lo 
+que dispongan los pliegos, salvo que, conforme a lo establecido en el apartado Ñ del Cuadro de 
+Características, la prestación o parte de la misma haya de ser ejecutada directamente por el primero. 
+La celebración de los subcontratos estará sometida al cumplimiento de los siguientes requisitos: 
+1. Si así se prevé en el apartado Ñ del Cuadro de Características, los licitadores deberán indicar 
+en la oferta la parte del contrato que tengan previsto subcontratar, señalando su importe, y el 
+nombre o el perfil empresarial, definido por referencia a las condiciones de solvencia 
+profesional o técnica, de los subcontratistas a los que se vaya a encomendar su realización. 
+Los subcontratos que no se ajusten a lo indicado en la oferta, por celebrarse con empresarios 
+distintos de los indicados nominativamente en la misma o por referirse a partes de la 
+prestación diferentes a las señaladas en ella, no podrán celebrarse hasta que transcurran veinte 
+días desde que se hubiese cursado la notificación y aportado las justificaciones de que éstos 
+no están incursos en prohibición de contratar, salvo que con anterioridad hubiesen sido 
+autorizados expresamente. Este régimen será igualmente aplicable si los subcontratistas 
+hubiesen sido identificados en la oferta mediante la descripción de su perfil profesional. 
+2. En todo caso, el contratista deberá comunicar por escrito , tras la adjudicación del contrato y, 
+a más tardar, cuando inicie la ejecución de este, al órgano de contratación la intención de 
+celebrar los subcontratos, señalando la parte de la prestación que se pretende subcontratar y 
+la identidad, datos de contacto y representante o representantes legales del subcontratista, y 
+justificando suficientemente la aptitud de este para ejecutarla por referencia a los elementos 
+técnicos y humanos de que dispone y a su experiencia, y acreditando que el mismo no se 
+encuentra incurso en prohibición de contratar. 
+
+--- P32 ---
+ 
+32 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+El contratista principal deberá notificar por escrito al órgano de contratación cualquier 
+modificación que sufra esta información durante la ejecución del contrato principal, y toda la 
+información necesaria sobre los nuevos subcontratistas. 
+En el caso que el subcontratista tuviera la clasificación adecuada para realizar la parte del 
+contrato objeto de la subcontratación, la comunicación de esta circunstancia será suficiente 
+para acreditar la aptitud del mismo. 
+La acreditación de la aptitud del subcontratista podrá realizarse inmediatamente después de la 
+celebración del subcontrato si esta es necesaria para atender a una situación de emergencia o 
+que exija la adopción de medidas urgentes y así se justifica suficientemente. 
+3. En el apartado Ñ del Cuadro de Características podrán establecerse que determinadas tareas 
+críticas no puedan ser objeto de subcontratación, debiendo ser estas ejecutadas directamente 
+por el contratista principal. La determinación de las tareas críticas deberá ser objeto de 
+justificación en el expediente de contratación. 
+4. Los subcontratistas quedarán obligados solo ante el contratista principal. No cabrá ejercer la 
+acción directa del artículo 1597 del Código Civil. 
+5. El contratista deberá informar a los representantes de los trabajadores de la subcontratación, 
+de acuerdo con la legislación laboral. Asimismo, deberá informar a las empresas 
+subcontratistas de las condiciones de ejecución previstas en el apartado K del Cuadro de 
+Características estando los mismos obligados, también, a su cumplimiento. 
+El contratista debe obligarse a abonar a los subcontratistas o suministradores el precio pactado en los 
+plazos y condiciones en el plazo de treinta días naturales desde la presentación de la factura. El plazo 
+para la aprobación o conformidad no será superior a treinta días naturales desde su presentación. 
+16. EXTINCIÓN DEL CONTRATO 
+ 
+16.1 CUMPLIMIENTO DEL CONTRATO 
+El contrato se entenderá cumplido por el contratista cuando éste haya realizado la totalidad de los 
+suministros, de conformidad con lo establecido en el presente pliego y el Pliego de Prescripciones 
+Técnicas, y dichos suministros hayan sido recibidos de conformidad por parte del Ayuntamiento, sin que 
+éste haya formulado queja ninguna. 
+Su constatación exigirá por parte de la Administración un acto formal y positivo de recepción o 
+conformidad dentro del mes siguiente de haberse producido la entrega o realización del objeto del 
+contrato. 
+El órgano de contratación determinará si la prestación realizada por el contratista se ajusta a las 
+prescripciones establecidas para su ejecución y cumplimiento, disponiendo para tal fin de las 
+prerrogativas establecidas en los artículos 304 y 305 de LCSP. 
+En el caso de que los bienes no se hallen en condiciones de ser recibidos o el Ayuntamiento haya realizado 
+alguna queja en caso de cualquier incumplimiento por parte del contratista, deberá dejarse constancia 
+expresa y el Consorcio dará instrucciones al contratista para que subsane los defectos observados o 
+proceda a un nuevo suministro conformidad con lo pactado. 
+Si aun así se incumple o se da un cumplimiento defectuoso de la prestación objeto del contrato, o se 
+da un incumplimiento de los compromisos o de las condiciones especiales de ejecución del contrato 
+que se hubiesen establecido, así como cuando el contratista, por causas imputables al mismo, 
+
+--- P33 ---
+ 
+33 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+incumpla la ejecución parcial de las prestaciones definidas en el contrato, se podrá establecer 
+penalidades, de conformidad con lo recogido en el apartado 14 de este Pliego. 
+Si aun así los suministros no se adecuan a lo contratado por causas imputables al contratista, el 
+Ayuntamiento de Leioa podrá rechazar dicha prestación y quedar exento de la obligación de pago de los 
+mismos 
+Dentro del plazo de un mes, a contar desde la fecha del acta de recepción, deberá, en su caso, 
+acordarse y ser notificada a la empresa contratista la liquidación correspondiente del contrato y 
+abonársele el saldo resultante. 
+16.2 PLAZO DE GARANTIA 
+El plazo de garantía será, en su caso, el establecido en el apartado D.4) del Cuadro de Características, 
+o en su caso, el ofertado por el adjudicatario. Salvo que por la naturaleza del contrato o características 
+intrínsecas no resulte necesario, lo que deberá justificarse debidamente en el expediente de 
+contratación y consignarse expresamente en dicho apartado. Transcurrido dicho plazo sin objeciones 
+por parte de la Administración, quedara extinguida la responsabilidad de la empresa contratista, salvo 
+la responsabilidad por vicios ocultos, procediéndose a la devolución o cancelación de la garantía, a la 
+liquidación del contrato y, en su caso, al pago de las obligaciones pendientes. 
+Si durante dicho plazo se acreditase la existencia de vicios o defectos en los trabajos efectuados, el 
+órgano de contratación tendrá derecho a reclamar la reposición de los que resulten inadecuados o la 
+reparación de los mismos si fuese suficiente.  
+Si el órgano de contratación estimase, durante el plazo de garantía, que los bienes suministrados no son 
+aptos para el fin pretendido como consecuencia de los vicios o defectos observados en ellos e imputables 
+al contratista y exista la presunción de que la reposición o reparación de dichos bienes no serán bastantes 
+para lograr el fin podrá, antes de expirar dicho plazo, rechazar los bienes dejándolos de cuenta del 
+contratista y quedando exento de la obligación de pago o teniendo derecho, en su caso, a la recuperación 
+del precio satisfecho. 
+Transcurrido el plazo de garantía indicado, sin que el Ayuntamiento de Leioa haya formalizado 
+ningún reparo, el Contratista quedará relevado de toda responsabilidad por razón de los bienes 
+suministrados y se procederá a la devolución de la garantía.  
+ 
+Transcurrido un año desde la fecha de terminación del contrato, sin que la recepción formal y la 
+liquidación hubiesen tenido lugar por causas no imputables a la empresa contratista, se procederá, sin 
+más demora, a la devolución o cancelación de la garantía, siempre que no se hayan producido las 
+responsabilidades a que se refiere el artículo 110 de LCSP. 
+16.3 RESOLUCIÓN DEL CONTRATO 
+La resolución del contrato tendrá lugar en los supuestos que se señalan en los artículos 211 y 306 de 
+LCSP y en los casos establecidos en este Pliego. La resolución se acordará por el órgano de 
+contratación de oficio o a instancia del contratista mediante procedimiento en el que se garantice la 
+audiencia de éste y con los efectos previstos en el artículo 213 y 307 LCSP:  
+Cuando el contrato se resuelva por culpa del adjudicatario, le será incautada la garantía definitiva, sin 
+perjuicio de la indemnización, en su caso, por daños y perjuicios originados a la Administración, en 
+lo que excedan del importe de garantía incautada. En cuanto a los incumplimientos del contrato se 
+estará a lo estipulado en el artículo 194 LCSP en relación con la imposición de penalidades 
+económicas. 
+
+--- P34 ---
+ 
+34 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+17. PRERROGATIVAS Y JURISDICCIÓN 
+17.1 PRERROGATIVAS DEL ÓRGANO DE CONTRATACIÓN 
+El órgano de contratación ostenta la prerrogativa de interpretar este contrato y resolver las dudas que 
+ofrezca su cumplimiento. Igualmente, podrá modificar, de conformidad con lo establecido en el 
+artículo 203 y siguientes de LCSP, acordar su resolución y determinar los efectos de ésta, dentro de los 
+límites y con sujeción a los requisitos y efectos señalados en la LCSP. 
+Los acuerdos que dicte el órgano de contratación, previo informe de la Asesoría Jurídica, en el ejercicio 
+de sus prerrogativas de interpretación, modificación y resolución, pondrán fin a la vía administrativa y 
+serán inmediatamente ejecutivos. 
+17.2 JURISDICCIÓN 
+Las cuestiones litigiosas surgidas sobre la interpretación, modificación, resolución y efectos de los 
+contratos administrativos, serán resueltas por el órgano de contratación competente, cuyos acuerdos 
+pondrán fin a la vía administrativa y contra los mismos podrán interponerse, potestativamente, los 
+siguientes recursos: 
+- Recurso Potestativo de Reposición, de conformidad con lo establecido en la Ley 39/2015, de 1 
+de octubre, de Procedimiento Administrativo Común de las Administraciones Publicas, en el plazo de 
+un mes. 
+- Recurso especial, cuando proceda (conforme a lo previsto en el apartado P del Cuadro de 
+Características) en materia de contratación pública ante el Tribunal Administrativo Central de Recursos 
+Contractuales en el plazo de quince días hábiles, conforme al artículo 50 LCSP. Si se recurriere la 
+adjudicación este acto quedará automáticamente suspendido. 
+- Recurso Contencioso Administrativo una vez agotada la vía administrativa en el plazo de dos 
+meses. Este plazo se computará a partir del día siguiente a la notificación o publicación del acto que se 
+recurra de conformidad con lo dispuesto en la Ley 29/98, de 13 de julio, reguladora de dicha 
+jurisdicción. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- P35 ---
+ 
+35 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ANEXO I. MODELO DE PROPOSICIÓN DE CRITERIOS CUANTIFICABLES POR 
+FÓRMULA  
+ 
+        
+D/Doña……………….., vecino/a de ……………………, con domicilio en……………, en 
+nombre propio o en representación de ……………., enterado/a de los Pliegos de Cláusulas 
+Administrativas Particulares y de Prescripciones Técnicas aprobados por el Ayuntamiento de Leioa 
+que han de regir el procedimiento para adjudicar la ejecución del contrato denominado 
+“SUMINISTRO DE LA LICENCIA DEL SOFTWARE PARA LA REALIZACIÓN Y GESTIÓN 
+DE LAS COPIAS DE SEGURIDAD DE LOS SERVIDORES MUNICIPALES” y, aceptando 
+íntegramente el contenido de los mismos, en nombre…….….. (Propio o de la persona o entidad que 
+representa, especificando en este último caso sus circunstancias), se compromete a realizar el citado 
+contrato conforme a los siguientes criterios establecidos en la presente licitación, en el mismo orden 
+y con el siguiente resultado que, a continuación, se detallan: 
+ 
+DECLARO 
+A) Que me comprometo a la ejecución del contrato referido aplicando una BAJA al presupuesto 
+neto de licitación de ….….%. 
+ 
+Por lo tanto, me comprometo a la ejecución del referido contrato por el siguiente importe: 
+…………………….€, IVA excluido, más …………………… de IVA, lo que hace un total 
+de ……………………, IVA incluido. 
+ 
+B) Que ostento el Reconocimiento como Entidad Colaboradora en Igualdad otorgado por 
+Emakunde, o galardón equivalente de otra Administración Pública: (marcar) 
+ 
+ SÍ      NO  
+ 
+C) Que conozco el Pliego de Cláusulas Administrativas Particulares, el Pliego de Prescripciones 
+Técnicas y demás documentación que ha de regir el presente contrato, que expresamente 
+asumo y acato en su totalidad. 
+ 
+D) Que la empresa a la que represento, cumple con todos los requisitos y obligaciones exigidos 
+por la normativa vigente. 
+ 
+ 
+En................................., a.................. de........................................de 202… 
+ 
+ 
+Firma 
+ 
+PROTECCIÓN DE DATOS 
+El Ayuntamiento de Leioa trata datos en el ámbito de la gestión de contratación y personal de entidades 
+proveedoras con objeto de control del correcto desarrollo y ejecución de la contratación de acuerdo con la Ley 
+9/2017 de Contratos del Sector Público. Los datos personales podrán ser comunicados a órganos judiciales y 
+tribunales, Administraciones Públicas con competencia en la materia y al DOUE. La persona interesada tiene 
+derecho de acceso, rectificación, supresión de sus datos, y la limitación u oposición a su tratamiento mediante 
+el envío de una comunicación a la dirección del Ayuntamiento o al correo electrónico alkatetza@leioa.eus, así 
+como ampliar información en el portal de transparencia en www.leioa.eus. 
+
+--- P36 ---
+ 
+36 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ANEXO II: MODELO DE DECLARACIÓN DE EMPRESAS VINCULADAS. 
+ 
+D/Dª. ………….., mayor de edad, con domicilio en………….. C/ o Plaza ……………, con D.N.I. 
+……………….., actuando en su propio nombre y derecho o en representación de 
+……………………, en su calidad de ………………………; en relación a la proposición 
+presentada para la contratación de los suministros_______, declara bajo su responsabilidad: 
+ 
+(Indíquese lo que proceda):  
+ 
+• Que son empresas vinculadas con la empresa oferente las incluidas en la relación adjunta, sin 
+que exista ninguna otra empresa en la que concurran los requisitos señalados en el citado 
+precepto.  
+ 
+Nombre o razón social…………………………..NIF/CIF……………………….. 
+ 
+1.- 
+ 
+2.- 
+ 
+3.- 
+ 
+• Que la empresa oferente no tiene empresas vinculadas.  
+ 
+ 
+Lugar, fecha y firma de la licitadora. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PROTECCIÓN DE DATOS 
+El Ayuntamiento de Leioa trata datos en el ámbito de la gestión de contratación y personal de entidades 
+proveedoras con objeto de control del correcto desarrollo y ejecución de la contratación de acuerdo con la Ley 
+9/2017 de Contratos del Sector Público. Los datos personales podrán ser comunicados a órganos judiciales y 
+tribunales, Administraciones Públicas con competencia en la materia y al DOUE. La persona interesada tiene 
+derecho de acceso, rectificación, supresión de sus datos, y la limitación u oposición a su tratamiento mediante 
+el envío de una comunicación a la dirección del Ayuntamiento o al correo electrónico alkatetza@leioa.eus, así 
+como ampliar información en el portal de transparencia en www.leioa.eus. 
+ 
+
+--- P37 ---
+ 
+37 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ANEXO III. MODELO DE DECLARACIÓN CUMPLIMIENTO OBLIGACIONES 
+LABORALES, SOCIALES, PARA LA IGUALDAD EFECTIVA ENTRE MUJERES Y 
+HOMBRES, DE PROTECCION DEL MEDIO AMBIENTE, PROTECCION DE 
+DATOS Y PROPIEDAD INTELECTUAL 
+D/Dª………………………………………………… DNI ………………………… en nombre 
+propio o de la persona física/jurídica a la que 
+representa…………………………………………………., con NIF………………….., 
+manifiesta lo siguiente: 
+ 
+1. Datos identificativos: Que, en esta licitación los datos para practicar, con carácter preferente 
+por correo electrónico, toda clase de requerimientos, comunicaciones y notificaciones con los efectos 
+jurídicos establecidos por Ley, son los siguientes: 
+ 
+(En el caso de las Uniones Temporales de Empresas, se cumplimentará una única dirección). 
+Dirección de correo electrónico (este e-mail será el mismo que el que se señales en el exterior de los 
+archivos): 
+Domicilio: 
+Teléfono: 
+Fax: 
+Persona de contacto: 
+ 
+2. Cumplimiento de normativa. - Que, la oferta ha sido elaborada teniendo en cuenta la 
+normativa de aplicación en materia de igualdad entre la mujer y el hombre y la normativa de aplicación 
+en materia medioambiental, social o laboral establecida en el Derecho de la Unión Europea, el 
+medioambiental, social y laboral que vinculen al Estado, garantizando los derechos laborales de 
+aplicación a los trabajadores que participen en la ejecución del contrato.  
+La contratista asume la obligación de respetar los derechos laborales básicos a lo largo de toda la 
+cadena de producción y el cumplimiento de las convenciones fundamentales de la Organización 
+Internacional de Trabajo, y en especial las siguientes. 
+ Las Convenciones 29 y 105, relativas a la supresión del trabajo forzado. 
+ Las Convenciones 87 y 98, relativas a la libertad sindical, de asociación y negociación 
+colectiva. 
+ La Convención 100, relativa a la igualdad de remuneración entre la mano de obra masculina 
+y la mano de obra femenina por un trabajo de igual valor. 
+ La Convención 111, contra la discriminación en el acceso a empleo y las condiciones 
+laborales por razones de raza, color, sexo, religión, opinión pública, extracción nacional u origen 
+social 
+ La Convención 138, relativa a la abolición de la explotación y el trabajo infantil. 
+ La Convención 182, relativa a la prohibición de las peores formas de trabajo infantil y de la 
+acción inmediata para su eliminación.  
+ 
+3. Obligación legal de emplear personas con discapacidad. Que, de resultar adjudicataria del 
+contrato y durante la vigencia del mismo, asume la obligación de tener empleadas personas 
+trabajadoras con discapacidad en un 2 por 100, al menos, de la plantilla de la empresa, si ésta alcanzara 
+un número de 50 o más trabajadores/as, de conformidad con el artículo 42 del Texto Refundido de 
+la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por 
+Real Decreto Legislativo 1/2013, de 29 de noviembre, o la de adoptar las medidas alternativas 
+establecidas en el Real Decreto 364/2005 de 8 de abril. Asimismo, se compromete a acreditar el 
+cumplimiento de la referida obligación ante la persona responsable del contrato, cuando ésta se lo 
+
+--- P38 ---
+ 
+38 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+requiera, en cualquier momento durante la vigencia del contrato o, en todo caso, antes de la remisión 
+de la última factura. 
+ 
+4. Obligación legal de promover la igualdad de mujeres y hombres. Que, de resultar 
+adjudicataria y durante la vigencia del contrato, asume la obligación de promover la igualdad de 
+mujeres y hombres, conforme a lo dispuesto en el Decreto Legislativo 1/2023, de 16 de marzo, por 
+el que se aprueba el texto refundido de la Ley para la Igualdad de Mujeres y Hombres y Vidas Libres 
+de Violencia Machista contra las Mujeres del País Vasco y declara que emplea a ……….. 
+trabajadores/as (indicar el número total de trabajadores/as de la plantilla de la empresa a 
+fecha fin de presentación de ofertas). Asimismo, se compromete a acreditar la disposición de un 
+Plan de Igualdad, que deberán inscribir en el Registro laboral correspondiente, si tuviera la obligación 
+legal (50 o más trabajadores/as) o convencional de tenerlo, lo cual se acreditará ante los servicios 
+técnicos, con carácter previo a la adjudicación del contrato, junto a la documentación a la que se 
+refiere el artículo 150 de la Ley 9/2017 de 8 de noviembre, de Contratos del Sector Público. 
+ 
+5. Convenio colectivo y salario. 
+SÍ / NO tiene convenio colectivo de aplicación (marcar la opción correcta)   
+ 
+Que, en su caso, el convenio colectivo que será de aplicación a los trabajadores y trabajadoras que 
+realicen la actividad objeto del contrato, en el caso de resultar adjudicataria es: 
+Denominación del Convenio  
+Publicado en el Boletín Oficial de:  
+Fecha de publicación:  
+ 
+Que se compromete, a lo largo de toda la ejecución del contrato, abonar el salario recogido en el 
+convenio colectivo de aplicación según la categoría profesional que le corresponda a la persona 
+trabajadora, sin que en ningún caso el salario a abonar pueda ser inferior a aquel. 
+ 
+6. Que, de conformidad con lo previsto en el artículo 202 de la Ley de Contratos del Sector Público, 
+se compromete a cumplir las CONDICIONES ESPECIALES DE EJECUCIÓN indicadas en el 
+presente PLIEGO DE CLÁUSULAS ADMINISTRATIVAS, así como los que, en su caso, se 
+recojan en el Pliego de Prescripciones Técnicas Particulares.  
+ 
+ 
+Y para que así conste y surta los efectos oportunos, lo declara en  
+ 
+Lugar, fecha y firma 
+ 
+ 
+PROTECCIÓN DE DATOS 
+El Ayuntamiento de Leioa trata datos en el ámbito de la gestión de contratación y personal de entidades 
+proveedoras con objeto de control del correcto desarrollo y ejecución de la contratación de acuerdo con la Ley 
+9/2017 de Contratos del Sector Público. Los datos personales podrán ser comunicados a órganos judiciales y 
+tribunales, Administraciones Públicas con competencia en la materia y al DOUE. La persona interesada tiene 
+derecho de acceso, rectificación, supresión de sus datos, y la limitación u oposición a su tratamiento mediante 
+el envío de una comunicación a la dirección del Ayuntamiento o al correo electrónico alkatetza@leioa.eus, así 
+como ampliar información en el portal de transparencia en www.leioa.eus. 
+ 
+ 
+
+--- P39 ---
+ 
+39 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ANEXO IV. INTEROPERABILIDAD 
+ 
+ 
+D/Dª………………………………………………… DNI ………………………… en nombre 
+propio o de la persona física/jurídica a la que 
+representa………………………………………………….., con NIF…………………..:, 
+ 
+ 
+DECLARA: 
+ 
+ 
+A.- Certificados y/o informes de hallarse al corriente en el cumplimiento de las obligaciones 
+Tributarias y de Seguridad Social impuestas por las disposiciones vigentes.  
+ 
+El Servicio de Contratación del Ayuntamiento de Leioa, a través de las Plataformas de Intermediación 
+de datos disponibles, recabará los certificados de hallarse al corriente en el cumplimiento de las 
+obligaciones tributarias (art. 13 del RGLCAP) y con la Seguridad social (art. 14 del RGLCAP). 
+Si por causas técnicas la interoperabilidad no fuera posible el Servicio de Contratación podrá requerir 
+la presentación de dichos documentos. 
+ 
+El fundamento para la intermediación de datos entre las Administraciones Públicas se concreta en el 
+artículo 6 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 
+2016 relativo a la protección de las personas físicas y en el artículo 28 de la Ley 39/2015, de 1 de 
+octubre, donde se reconoce el derecho de la ciudadanía a no aportar los documentos que ya se 
+encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra 
+Administración, así como la demás legislación aplicable. Es por ello por lo que se dejarán de solicitar 
+documentos o certificados que contengan datos que puedan ser interoperables.  
+ 
+Existe el deber de las Administraciones de colaborar, tal y como indica el Artículo 155 de la Ley 
+40/2015 en el entorno de la Intercambio de datos, debiendo facilitar los datos relativos de la 
+ciudadanía que obren en poder de éstas. 
+ 
+*** En el caso de que la empresa licitadora sea una unión temporal de empresas, se requieren los certificados y 
+declaraciones responsables relativos a cada empresa participante en la misma. 
+*** Cuando la empresa no esté obligada a presentar las declaraciones o documentos a que se refieren los artículos 13 y 
+14 del RGLCAP, se acreditará esta circunstancia mediante la presente declaración responsable. 
+ No estoy obligado a presentar las declaraciones o documentos a que se refiere el artículo 
+13 del RGLCAP (marcar) 
+ No estoy obligado a presentar las declaraciones o documentos a que se refiere el artículo 
+14 del RGLCAP (marcar) 
+ 
+ 
+B.- Cuando se ejerzan actividades sujetas al Impuesto sobre Actividades Económicas 
+ 
+En aquellos casos en los que las empresas licitadoras hayan otorgado su consentimiento expreso para 
+que esta administración acceda a sus datos relativos al Impuesto sobre Actividades Económicas, el 
+órgano gestor del Servicio de Contratación, mediante las plataformas de intermediación de datos 
+disponibles, recabará los certificados a emitir por las Haciendas correspondientes. 
+
+--- P40 ---
+ 
+40 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ 
+Si por causas técnicas, la interoperabilidad no fuera posible, el Servicio de Contratación podrá requerir 
+la presentación de los documentos. 
+ 
+AUTORIZO al Ayuntamiento de Leioa (a través del órgano gestor del Servicio de Contratación) 
+para recabar, por medios electrónicos en este procedimiento, los certificados relativos al Impuesto 
+sobre Actividades Económicas a emitir por las Haciendas correspondientes. 
+ 
+ SI /   NO (marcar opción) 
+ 
+ 
+ 
+ 
+ 
+ 
+En.................................., a.......... de.................... de 20… 
+ 
+ 
+Firma: 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PROTECCIÓN DE DATOS 
+El Ayuntamiento de Leioa trata datos en el ámbito de la gestión de contratación y personal de entidades 
+proveedoras con objeto de control del correcto desarrollo y ejecución de la contratación de acuerdo con la Ley 
+9/2017 de Contratos del Sector Público. Los datos personales podrán ser comunicados a órganos judiciales y 
+tribunales, Administraciones Públicas con competencia en la materia y al DOUE. La persona interesada tiene 
+derecho de acceso, rectificación, supresión de sus datos, y la limitación u oposición a su tratamiento mediante 
+el envío de una comunicación a la dirección del Ayuntamiento o al correo electrónico alkatetza@leioa.eus, así 
+como ampliar información en el portal de transparencia en www.leioa.net. 
+  
+
+--- P41 ---
+ 
+41 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ANEXO V: MODELO DE DECLARACIÓN RESPONSABLE EN CASO DE 
+SUBCONTRATACIÓN 
+ 
+D/Dª……………………………………………………………., con (DNI/Pasaporte /Tarjeta de 
+residencia) ….………………………., como representante legal de la empresa 
+……………………………… ………………………… …………………… …………… ……, 
+con NIF ………………………………….., a efectos de la participación 
+en………………………………………………………………… 
+ 
+DECLARO BAJO MI RESPONSABILIDAD 
+1.- Que la empresa a la que represento se compromete, a que, en caso de subcontratar alguna parte 
+del contrato, contara con las siguientes empresas (nombre o perfil empresarial) y por los porcentajes 
+(%) que se indican a continuación, a efectos de lo indicado en el artículo 215 de la LCSP: 
+ 
+- Parte del contrato que tengan previsto subcontratar: 
+- …… % 
+-  Nombre o perfil empresarial:  
+ 
+2.- Que la empresa a la que represento, no tiene intención de subcontratar ninguna parte del contrato. 
+     ☐ (marcar) 
+ 
+Y que todas ellas cumplen con las condiciones de solvencia profesional o técnica necesarias para la 
+realización del contrato. 
+En …………………. a… de…………………….. de…….. 
+(Firma): 
+ 
+ 
+PROTECCIÓN DE DATOS 
+El Ayuntamiento de Leioa trata datos en el ámbito de la gestión de contratación y personal de entidades 
+proveedoras con objeto de control del correcto desarrollo y ejecución de la contratación de acuerdo con la Ley 
+9/2017 de Contratos del Sector Público. Los datos personales podrán ser comunicados a órganos judiciales y 
+tribunales, Administraciones Públicas con competencia en la materia y al DOUE. La persona interesada tiene 
+derecho de acceso, rectificación, supresión de sus datos, y la limitación u oposición a su tratamiento mediante 
+el envío de una comunicación a la dirección del Ayuntamiento o al correo electrónico alkatetza@leioa.eus, así 
+como ampliar información en el portal de transparencia en www.leioa.net 
+   
+
+--- P42 ---
+ 
+42 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ANEXO VI: MODELO DE DECLARACIÓN RESPONSABLE DONDE EL LICITADOR 
+SE COMPROMETE A APORTAR LOS MEDIOS TÉCNICOS Y/O MATERIALES  
+ 
+D/Dª……………………………………………………………., con (DNI/Pasaporte /Tarjeta de 
+residencia) ….………………………., como representante legal de la empresa 
+……………………………… ………………………… …………………… …………… ……, 
+con NIF ………………………………….., a efectos de la participación 
+en………………………………………………………………… 
+DECLARO BAJO MI RESPONSABILIDAD 
+1.- Que la empresa a que represento se compromete, a aportar los medios técnicos y/o materiales, 
+exigidos en el PPT. 
+ 
+En …………………. a… de…………………….. de…….. 
+(Firma): 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PROTECCIÓN DE DATOS 
+El Ayuntamiento de Leioa trata datos en el ámbito de la gestión de contratación y personal de entidades 
+proveedoras con objeto de control del correcto desarrollo y ejecución de la contratación de acuerdo con la Ley 
+9/2017 de Contratos del Sector Público. Los datos personales podrán ser comunicados a órganos judiciales y 
+tribunales, Administraciones Públicas con competencia en la materia y al DOUE. La persona interesada tiene 
+derecho de acceso, rectificación, supresión de sus datos, y la limitación u oposición a su tratamiento mediante 
+el envío de una comunicación a la dirección del Ayuntamiento o al correo electrónico alkatetza@leioa.eus, así 
+como ampliar información en el portal de transparencia en www.leioa.net. 
+  
+
+--- P43 ---
+ 
+43 
+AREA DE CONTRATACIÓN / KONTRATAZIO ARLOA  94 400 80 25/26/66   Fax: 94 464 9058   e-mail: erosketak@leioa.eus 
+ 
+ANEXO VII: MODELO DE DECLARACIÓN RESPONSABLE DE ESTAR INSCRITOS 
+EN EL ROLECE O REGISTRO OFICIAL DE LA CORRESPONDIENTE 
+COMUNIDAD AUTONOMA O DECLARACIÓN RESPONSABLE DE HABER 
+PRESENTADO SOLICITUD DE INSCRIPCIÓN 
+ 
+D/Dª……………………………………………………………., con (DNI/Pasaporte /Tarjeta de 
+residencia) ….………………………., como representante legal de la empresa 
+……………………………… ………………………… …………………… …………… ……, 
+con NIF ………………………………….., a efectos de la participación 
+en………………………………………………………………… 
+ 
+DECLARO BAJO MI RESPONSABILIDAD 
+ Que la empresa a la que represento está inscrita en el ROLECE o REGISTRO OFICIAL DE LA 
+CORRESPONDIENTE COMUNIDAD AUTONOMA, tal y como señala el artículo 159.4 de la 
+LCSP a fecha fin de presentación de ofertas. 
+ Que la empresa a la que represento ha aportado la documentación preceptiva para la solicitud de 
+inscripción en el ROLECE O REGISTRO OFICIAL DE LA CORRESPONDIENTE 
+COMUNIDAD AUTONOMA, sin haber recibido requerimiento de subsanación, tal y como señala 
+el artículo 159.4 de la LCSP  
+La acreditación de haber presentado la solicitud de inscripción, se realizará con la aportación del 
+Acuse de recibo de la solicitud de inscripción en el ROLECE o Registro Oficial de la 
+correspondiente Comunidad Autónoma. 
+ 
+ 
+ 
+En…………………. a… de…………………….. de…….. 
+(Firma): 
+ 
+ 
+PROTECCIÓN DE DATOS 
+El Ayuntamiento de Leioa trata datos en el ámbito de la gestión de contratación y personal de entidades 
+proveedoras con objeto de control del correcto desarrollo y ejecución de la contratación de acuerdo con la Ley 
+9/2017 de Contratos del Sector Público. Los datos personales podrán ser comunicados a órganos judiciales y 
+tribunales, Administraciones Públicas con competencia en la materia y al DOUE. La persona interesada tiene 
+derecho de acceso, rectificación, supresión de sus datos, y la limitación u oposición a su tratamiento mediante 
+el envío de una comunicación a la dirección del Ayuntamiento o al correo electrónico alkatetza@leioa.eus, así 
+como ampliar información en el portal de transparencia en www.leioa.net   
+
+--- P44 ---

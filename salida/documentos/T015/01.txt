@@ -1,0 +1,899 @@
+--- P1 ---
+ 
+Página 1 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+ Responsable del contrato Directora Contratación en funciones 
+ 
+PLIEGO DE CLÁUSULAS ADMINISTRATIVAS PARTICULARES 
+El modelo de pliego de cláusulas administrativas ha sido aprobado por el Consejo de Administración de 
+Calvià 2000, S.A en fecha 23 de noviembre de 2023. 
+CONTRATO MIXTO DE SUMINISTRO Y SERVICIO 
+PROCEDIMIENTO DE ADJUDICACIÓN:  
+☐ABIERTO     ☒ ABIERTO SIMPLIFICADO    ☐ ABIERTO SIMPLIFICADO ABREVIADO 
+TRAMITACIÓN:  ☒ORDINARIA  ☐ URGENTE  
+CONTRATO SUJETO A REGULACIÓN ARMONIZADA:       SI ☐        NO ☒ 
+LICITACIÓN ELECTRÓNICA:       SI ☒        NO ☐ 
+DESCRIPCIÓN DEL CONTRATO       
+ÓRGANO DE CONTRATACIÓN:      GERENCIA CALVIÀ 2000, S.A 
+ÁREA O DEPARTAMENTO:   ORGANIZACIÓN Y SISTEMAS                                                 
+RESPONSABLE DEL CONTRATO: JULIO LOZANO 
+OBJETO DEL CONTRATO: 
+CONTRATO MIXTO DE SUMINISTRO E N MODALIDAD SAAS DE LA APLICACIÓN  DE GESTION 
+DE RECURSOS HUMANOS Y NÓMINAS A3INNUVA Y SERVICIO DE MANTENIMIENTO  
+ 
+CPV (vocabulario común de contratos) 
+CPV PRINCIPAL. Descripción: 
+48450000-7 Paquetes de software de contabilización del tiempo o recursos humanos 
+CPV OTROS. Descripción: 
+48000000-8 Paquetes de software y sistemas de información 
+48900000-7 Paquetes de software y sistemas informáticos diversos 
+ 
+Descripción de los lotes: 
+CPV OTROS. Descripción: 
+- CPA (clasificación de productos por actividades) 
+Nomenclatura principal              Nomenclatura complementaria (si procede)        
+    
+ 
+          
+          
+Número de expediente:2026-065 
+Contrato reservado:    ☐SI    ☒ NO       LOTES: 
+Prestación carácter Intelectual:   ☐SI    ☒ NO 
+Necesidades administrativas para satisfacer: 
+La empresa Calvià 2000 se encarga de la recogida de residuos, l a limpieza viaria, el mantenimiento 
+de las redes de saneamiento, estaciones de impulsión y tratamiento de aguas residuales, estaciones 
+de regeneración y red de distribución de estas, en el municipio de Calvià. Desde el año 2018, la gestión 
+de los procesos de nómina, seguros sociales, IRPF, contratos de trabajo, presentaciones telemáticas, 
+etc. se están realizando con la aplicación de gestión A3EQUIPO,  de la empresa Wolters Kluwer, 
+instalada en la intranet de Calvià 2000. Dado que el soporte de actualizaciones para dicha modalidad 
+tecnológica llega a su fin, es necesario migrar a la aplicación  A3INNUVA en la modalidad de 
+suscripción con las mismas prestaciones de las que se dispone actualmente. 
+Perfil de contratante:  Perfil contratante Calvià 2000 
+
+--- P2 ---
+ 
+Página 2 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+CUADRO DE CARACTERÍSTICAS DEL CONTRATO 
+A. PRESUPUESTO BASE DE LICITACIÓN (Art. 102 LCSP) 
+Precio total: 
+Importe IVA excluido:  
+IVA:  
+Total:  
+A.1. Precio por un tanto alzado 
+Importe IVA excluido:   
+IVA:   
+Total:  
+A.2. Otros sistemas de determinación del precio (especificar el que sea aplicable) 
+Por los precios máximos unitarios indicados en modelo 
+de oferta económica anexado como plantilla en la 
+herramienta de presentación electrónica de ofertas. 
+60.450,00 € 
+Presupuesto máximo / indicativo para la 
+duración inicial (IVA excluido)  
+  
+IVA: 12.694,50 € IVA: 
+Total: 73.144,50 Total: 
+A.3. Lotes 
+Precio por un tanto alzado 
+Importe IVA excluido Lote 1:  
+Importe IVA excluido Lote 2:  
+IVA Lote 1: 
+IVA Lote 2:  
+Total Lote 1:  
+Total Lote 2:  
+Otros sistemas de determinación del precio (especificáis el que sea aplicable) 
+Presupuesto de gasto máximo / indicativo de cada lote 
+(IVA excluido): 
+Lote 1: 
+Lote 2: 
+Presupuesto máximo / indicativo de la 
+totalidad de los lotes para la duración inicial 
+(IVA excluido): 
+ 
+IVA Lote 1: 
+IVA Lote 2: 
+IVA de la totalidad de los lotes: 
+ 
+Total Lote 1: 
+Total Lote 2: 
+Importe de la totalidad de los lotes: 
+Método de cálculo aplicado presupuesto base de licitación: 
+El presupuesto base de licitación se ha calculado de acuerdo: 
+☐Con los consumos reales de licitaciones anteriores  
+☒Tendencias del mercado  
+☐Situación actual. 
+☐Otros: 
+A.4. Desglose de costes utilizados para la determinación del presupuesto base de licitación: 
+Coste directos: 100 % 
+
+--- P3 ---
+ 
+Página 3 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+A.5. Valor estimado 
+Valor estimado del contrato (IVA excluido): 
+60.450,00 € 
+Valor estimado de los lotes: 
+ 
+Método de cálculo aplicado valor estimado del contrato: 
+El valor estimado del contrato se ha calculado de acuerdo con el previsto en el art. 101 de la LCSP. 
+60.450,00 €(Contrato inicial 3 años)  
+B. CONSIGNACIÓN PRESUPUESTARIA Y ANUALIDADES 
+B.1. Distribución por anualidades  
+Año Total (IVA no incluido)  Partida presupuestaria 
+2027 22.150,00 € 2 
+2028 19.150,00 € 2 
+2029 19.150,00 € 2 
+B.2. Lotes 
+Año Lotes Total (IVA no inclui do) Partida presupuestaria 
+ Lote 1   
+ Lote 2   
+B.3 Financiación conjunta: 
+ 
+C. LOTES (art. 99 LCSP) 
+División del contrato en lotes 
+☐SI.  
+☒NO 
+Limitaciones 
+Limitación del número de lotes por los cuales un licitador puede presentar oferta: 
+☐SI Número máximo de lotes por los cuales un licitador puede presentar oferta: 
+☐NO 
+ 
+Limitación del número de lotes que pueden adjudicarse a un licitador: 
+☐SI   Número de lotes que como máximo pueden adjudicarse a un licitador: 
+☐NO 
+Criterios objetivos a aplicar para determinar los lotes que serán adjudicados: 
+Oferta integradora 
+Adjudicación a una oferta integradora: 
+☐SI Combinación o combinaciones que se admiten: 
+☐NO 
+D. DURACIÓN DEL CONTRATO. PLAZO DE EJECUCIÓN. PRÓRROGA 
+Duración del contrato: Será de 3 años desde la formalización del contrato. 
+
+--- P4 ---
+ 
+Página 4 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+Plazo de ejecución total: 
+Plazos de ejecución parciales: Según lo especificado en el PPT 
+Fecha de inicio del suministro: Según lo especificado en PPT 
+Admisión de prórroga del contrato 
+☐SI 
+☒NO 
+DURACIÓN DE LA PRÓRROGA:  
+☐Semestral   ☐ Anual  ☐ Bienal  ☐ Otros:_________ 
+CON UN MÁXIMO DE    ______   PRÓRROGAS 
+PRÓRROGA OBLIGATORIA PARA EL CONTRATISTA: 
+☐SI 
+☐NO 
+Condiciones en las cuales la prórroga se llevará a cabo: 
+La prórroga del contrato deberá instarse previamente a agotar el importe correspondiente al precio o 
+bien, previamente a la finalización del periodo de vigencia. 
+Se comunicará de forma fehaciente al adjudicatario con una antelación mínima de XX meses. 
+E. PLAZO DE GARANTÍA 
+1 mes desde la finalización del contrato. 
+F. SOLVENCIA. HABILITACIÓN 
+F.0. OBLIGACIÓN DE ACREDITAR SOLVENCIA  
+☒SI 
+☐NO. En el caso de procedimiento abierto simplificado abreviado se exime a los licitadores de la 
+acreditación de la solvencia económica y técnica o profesional,  pero deberá disponer de lo 
+especificado en los pliegos. 
+F.1. MEDIOS DE ACREDITACIÓN DE LA SOLVENCIA ECONÓMICA Y FINANCIERA (ART. 87 LCSP): 
+Criterios de selección y requisitos mínimos: 
+Los licitadores deberán disponer, y estar en disposición de acr editar documentalmente, un volumen 
+anual de negocio como mínimo de una vez y media el valor anual del valor estimado del contrato, esto 
+es 90.675,00 €. Este valor no excede de 1,5 veces el valor tota l del valor estimado del contrato, 
+conforme a lo indicado en el artículo 87.1 de la Ley de Contratos del Sector Público. Este valor deberá 
+corresponder a alguno de los tres últimos ejercicios concluidos. 
+La documentación a presentar para acreditar el cumplimiento de este apartado será: 
+- Si el empresario está inscrito en el RM: CUENTAS ANUALES aprobadas y depositadas en el RM. 
+- Si el empresario no está inscrito en el RM: CUENTAS ANUALES d epositadas en el Registro que 
+corresponda 
+- Si se trata de un empresario individual: MODELO 347 VOLUMEN DE OPERACIONES 
+F.2. MEDIOS DE ACREDITACIÓN DE LA SOLVENCIA TÉCNICA (ART. 89, 93 Y 94 LCSP): 
+Criterios de selección y requisitos mínimos: 
+ ☒ Relación de los principales suministros realizados de igual o similar naturaleza que los que 
+constituyen el objeto del contrato en el curso de como máximo, los tres últimos años, en la que se 
+indique el importe, la fecha y el destinatario, público o priva do de los mismos y cuyo importe anual 
+acumulado en el año de mayor ejecución sea igual o superior al 70 por ciento de la anualidad media 
+del contrato.  
+
+--- P5 ---
+ 
+Página 5 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+ ☐ Los suministros efectuados se acreditarán mediante certificados expedidos o visados por el 
+órgano competente. 
+ ☐ Indicación del personal técnico o unidades técnicas, integradas o no en la empresa, de los que se 
+disponga para la ejecución del contrato, especialmente los encargados del control de calidad.  
+ ☐ Descripción de las instalaciones técnicas, de las medidas empl eadas para garantizar la calidad y 
+de los medios de estudio e investigación de la empresa. 
+ ☐ Control efectuado por la entidad del sector público contratante o, en su nombre, por un organismo 
+oficial competente del Estado en el cual el empresario está est ablecido, siempre que medie acuerdo 
+de dicho organismo, cuando los productos a suministrar sean complejos o cuando, excepcionalmente, 
+deban responder a un fin particular. Este control versará sobre  la capacidad de producción del 
+empresario y, si fuera necesario, sobre los medios de estudio e investigación con que cuenta, así como 
+sobre las medidas empleadas para controlar la calidad 
+☐ Muestras, descripciones y fotografías de los productos a sumin istrar, cuya autenticidad pueda 
+certificarse a petición de la entidad del sector público contratante. 
+☐ Certificados expedidos por los institutos o servicio oficiales  encargados del control de calidad, de 
+competencia reconocida, que acre diten la conformidad de product os perfectamente detallada 
+mediante referencias a determinadas especificaciones o normas. 
+ 
+☒ Otros: 
+Estar en posesión de los siguientes certificados: 
+ISO 9001, de gestión de la calidad, aplicable al departamento de atención al cliente 
+ISO 14001, de gestión medioambiental 
+ 
+En los contratos no sujetos a regulación armonizada, cuando el contratista sea una empresa de nueva 
+creación, entendiendo por tal aquella que tenga una antigüedad inferior a cinco años, su solvencia 
+técnica se acreditará, a criterio de CALVIÀ 2000, por uno o varios de los medios a que se refieren las 
+letras b) a g) del artículo 89.1, sin que en ningún caso sea aplicable lo establecido en la letra a), relativo 
+a la ejecución de un número determinado de suministros 
+F.3. MEDIOS DE ACREDITACIÓN DE LA SOLVENCIA EN CASO DE OFERTA INTEGRADORA (ART. 
+99.5 LCSP): 
+ 
+F.4. CONCRECIÓN DE LAS CONDICIONES DE SOLVENCIA:  
+Además de la solvencia indicada, se exige la adscripción a la e jecución del contrato, como mínimo, de 
+los medios personales y/o materiales siguientes: 
+El equipo de trabajo propuesto por el licitador y los recursos técnicos y funcionales que estime el 
+posible licitador para la ejecución del contrato. Se acreditará mediante declaración responsable con la 
+indicación del personal técnico o unidades técnicas, así como los perfiles, roles profesionales y CV de 
+los mismos. 
+Las personas que intervengan en la demostración práctica de los  criterios de adjudicación deberán 
+formar parte del equipo previsto para la ejecución del contrato. 
+El especialista de formación tendrá 5 años de experiencia mínima 
+Especificación de los nombres y la cualificación profesional de l personal responsable de ejecutar la 
+prestación (art. 76.1 LCSP) 
+☒SI 
+☐NO 
+Compromiso de dedicar o adscribir a la ejecución del contrato l os medios personales o materiales 
+
+--- P6 ---
+ 
+Página 6 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+indicados (art. 76.2 LCSP) 
+☒SI 
+☐NO 
+Carácter de obligaciones esenciales a los efectos previstos en el art. 211.1 f): 
+☒SI 
+☐NO 
+F.5. HABILITACIÓN EMPRESARIAL O PROFESIONAL EXIGIDA: 
+Partner Gold de Wolters Kluwer para la solución A3INNUVA 
+G. REVISIÓN DE PRECIOS  
+☒No es procedente 
+☐Sí que es procedente. Fórmula:  
+H. GARANTÍAS 
+H.1. GARANTÍA PROVISIONAL: MÁXIMO 3 % DEL PRESUPUESTO BASE DE L ICITACIÓN (IVA 
+excluido)  
+☐Importe: 
+☒No es procedente 
+H.2. GARANTÍA DEFINITIVA: 5 % DEL  I M P O R T E  F I N A L  O F R E C I D O  ( o  d e l presupuesto base de 
+licitación cuando la cuantía del contrato se determina en función de precios unitarios; o del precio máximo 
+fijado, en el caso de los contratos con precios provisionales) (IVA excluido) 
+Exención 
+☐SI. Motivos:  
+Forma de prestar la garantía: 
+☒En cualquier de las formas reguladas en el artículo 108.1 de la LCSP   
+☐Mediante retención de precio (art. 108.2 LCSP). Forma y condiciones de la retención: 
+H.3. GARANTÍA COMPLEMENTARIA: MÁXIMO 5 % DEL IMPORTE FINAL OFRECIDO (IVA excluido)  
+☐SI 
+☒NO  
+Porcentaje:  
+I. PRESENTACIÓN DE PROPOSICIONES 
+Forma de presentación (cláusula 12.1) 
+☒Licitación electrónica  
+☐Licitación electrónica parcial. Sobre que se tiene que presentar por medios no electrónicos: 
+☐Licitación no electrónica 
+Fecha límite de presentación 
+Procedimiento abierto / abierto simplificado: 
+☐Si están sujetos a regulación armonizada, 30 días naturales a c ontar desde la fecha de envío al 
+DOUE.  
+☒Si NO están sujetos a regulación armonizada, 15 días naturales a contar desde el día siguiente en 
+que aparezca publicado en el perfil del contratante 
+
+--- P7 ---
+ 
+Página 7 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+Procedimiento abierto simplificado abreviado: 
+☐10 días hábiles a contar desde el día siguiente en que aparezca publicado en el perfil del contratante 
+☐5 días hábiles a contar desde el día siguiente en que aparezca publicado en el perfil del contratante, 
+cuando se trate de compras corrientes de bienes disponibles en el mercado 
+Hora límite: 23:59 h 
+Lugar de presentación en caso de licitación no electrónica o licitación electrónica parcial 
+Lugar: c/Illes Balears, 25 07180 Calvià 
+Dirección a la cual se puede anunciar la remisión por correo de la oferta: 
+- Fax: 971 69 92 12 
+- Dirección electrónica: contratacion@calvia2000.es 
+Plazo para solicitar información adicional sobre los pliegos y otra documentación (cláusula 12.4) 
+Hasta dos días hábiles antes de la finalización del plazo de pr esentación de ofertas indicado en la 
+Plataforma de Contratación del Sector Público. 
+J. ADMISIBILIDAD DE VARIANTES 
+☐SI 
+☒NO 
+Requisitos mínimos, modalidades y características de las variantes que se aceptan: 
+K. PARÁMETROS OBJETIVOS PARA IDENTIFICAR OFERTAS ANORMALMENTE BAJAS (art. 149 
+LCSP) 
+Los indicados reglamentariamente 
+L. CUESTIONES RELATIVAS A LA ADJUDICACIÓN 
+Plazo máximo para efectuar la adjudicación (cláusula 21.3) 
+ 
+Compensación en caso de decisión de no adjudicar el contrato o de desistimiento (cláusula 21.5) 
+ 
+M. CONDICIONES ESPECIALES DE EJECUCIÓN DEL CONTRATO (art. 202 LCSP) 
+Condiciones especiales de ejecución del contrato de carácter social: 
+Carácter de obligación esencial a los efectos previstos en el art. 211.1.f): 
+☐SI 
+☐NO 
+Carácter de infracción grave a los efectos establecidos en el a rtículo 71.2.c) de la LCSP en caso de 
+incumplimiento (cláusula 27.5): 
+☐SI 
+☐NO 
+ 
+Condiciones especiales de ejecución del contrato de carácter medioambiental: 
+. Se establece la condición de que los informes y evaluaciones, así como toda la documentación objeto 
+del presente contrato, se presentará en formato electrónico (PD F), de forma que permita realizar 
+búsquedas en el documento. El fin medioambiental es apoyar la iniciativa verde de “papel cero” 
+Carácter de obligación esencial a los efectos previstos en el artículo 211.1 f): 
+
+--- P8 ---
+ 
+Página 8 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+☐SI 
+☒NO 
+Carácter de infracción grave a los efectos establecidos en el a rtículo 71.2 c) de la LCSP en caso de 
+incumplimiento (cláusula 27.5): 
+☐SI 
+☒NO 
+ 
+Condición especial de ejecución del contrato en materia de protección de datos de carácter personal: 
+En el supuesto de que, de conformidad con la letra W.3 del cuad ro de características del contrato, su 
+ejecución implique el tratamiento de datos personales por el co ntratista, será condición especial de 
+ejecución la obligación de cumplimiento por el contratista de l a normativa nacional y de la Unión 
+Europea sobre protección de datos. 
+Carácter de obligación esencial a los efectos previstos en el artículo 211.1 f): 
+☒SI 
+☐NO 
+Carácter de infracción grave a los efectos establecidos en el a rtículo 71.2.c) de la LCSP en caso de 
+incumplimiento (cláusula 27.5): 
+☒SI 
+☐NO 
+ 
+Otras condiciones especiales de ejecución: 
+N. GASTOS DE ANÁLISIS, PRUEBAS Y ENSAYOS 
+ 
+O. PAGO DEL PRECIO (art. 198 LCSP) 
+Pago del precio 
+De acuerdo con los arts. 319 y 198.4 LCSP, CALVIÀ 2000 aprobará , o en su caso rechazará los 
+documentos de conformidad, en el plazo máximo de treinta días ( 30) siguientes a la ENTREGA 
+EFECTIVA de la prestación contractual. 
+CALVIÀ 2000 abonará el precio comprometido por medio de contrat o, en el plazo máximo de treinta 
+días (30) siguientes a la fecha de APROBACIÓN de los documentos  de conformidad con los bienes 
+entregados o los servicios prest ados. El contratista deberá pre sentar la factura mensualmente en el 
+registro de CALVIÀ 2000, en la dirección de correo electrónico facturas@calvia2000.es, en el plazo de 
+treinta (30) días desde la fecha de ENTREGA EFECTIVA de las mercancías. 
+La factura se dirigirá a CALVIÀ 2000, SA, titular del CIF número A07251895. 
+P. SUBCONTRATACIÓN (art. 215 LCSP) 
+Condiciones de la subcontratación 
+☐No se permite. 
+☒Se permite en las condiciones siguientes: Se permite en las con diciones establecidas en el art. 215 
+de la LCSP. El licitador deberá indicar en la oferta la parte del contrato que tenga previsto subcontratar 
+de acuerdo al artículo antes indicado, mediante la presentación  del DOCUMENTO DECLARACIÓN 
+RELATIVA A LA SUBCONTRATACIÓN d isponible en el apartado de docu mentos del Perfil del 
+contratante de CALVIÀ 2000) 
+☐Se exige la subcontratación con empresas especializadas de dete rminadas partes del contrato con 
+habilitación profesional o clasificación exigidas según se detalla a continuación: 
+
+--- P9 ---
+ 
+Página 9 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+ 
+En todo caso, se exige, que después de la adjudicación del cont rato y, a más tardar, cuando se inicie 
+la ejecución de este, el contratista comunique por escrito al ó rgano de contratación la intención de 
+celebrar los subcontratos, señalando la parte de la prestación que se pretende subcontratar y el número 
+de identificación fiscal, nombre o razón social, domicilio fisc al, datos de contacto y representante o 
+representantes legales del subcontratista, justificando suficientemente la aptitud de este para ejecutarla 
+por referencia a los elementos técnicos y humanos de que dispon e y a su experiencia, y acreditando 
+que el mismo no se encuentra incurso en ningún supuesto de prohibición de contratar de acuerdo con 
+el artículo 71 de la LCSP, todo esto en los términos del artículo 215.2.b) de la LCSP. 
+ 
+No se prevé la realización de pagos directos a subcontratistas. 
+ 
+☐Tareas críticas que no pueden ser objeto de subcontratación: 
+Q. LUGAR DE ENTREGA 
+ 
+R. PENALIDADES ESPECÍFICAS PARA ESTE CONTRATO 
+En caso de incumplimiento, y en función de la gravedad, el órgano de contratación podrá optar bien por 
+resolver el contrato por incumplimiento culpable (art. 211.f "in fine" LCSP 9/2017), bien por continuar la 
+ejecución del mismo con imposición de una penalidad que dicho ó rgano ha de estimar teniendo en 
+cuenta su gravedad, de acuerdo con las previsiones contenidas e n el artículo 192 LCSP 9/2017. Las 
+penalidades serán proporcionales a la gravedad del incumplimiento y las cuantías de cada una de ellas 
+no serán superiores al 10% del precio del contrato IVA excluido , ni el total de las mismas superará el 
+50% del precio del contrato. 
+En caso de incumplimiento de plazos parciales: 
+En caso de incumplimiento del plazo total: 
+En caso de incumplimiento parcial de la ejecución del objeto del contrato: 
+En caso de incumplimiento de las obligaciones previstas en el a rtículo 217.1 de la LCSP en relación 
+con la comprobación de pagos a los subcontratistas: 
+Otros: 
+ Incumplimiento de los Acuerdos de Nivel de Servicio - ANS: 
+Conforme al apartado 6 del PPT y al artículo 192 de la LCSP, el incumplimiento de los tiempos máximos 
+de respuesta/resolución o de la disponibilidad mínima exigida dará lugar a las siguientes penalidades: 
+ 
+ Incidencia Crítica incumplida: 150,00 € por incidencia.  
+ Incidencia Alta incumplida: 75,00 € por incidencia.  
+ Incidencia Media incumplida: 35,00 € por incidencia.  
+ Incidencia Baja incumplida: 15,00 € por incidencia.  
+ Disponibilidad mensual inferior al 99,9%: 150,00 € por mes incumplido. 
+Disponibilidad mensual inferior al 99,5%: 300,00 € por mes incumplido.  
+Dichos importes se verán increm entados en un 50% en caso de que el incumplimiento se 
+realice en la segunda quincena del mes. 
+ 
+En caso de que en una misma incidencia se incumplan tanto el ti empo de respuesta como el de 
+resolución, se aplicará una única penalidad por dicha incidenci a, salvo que el retraso en la resolución 
+se prolongue de forma injustificada más allá del doble del plaz o máximo establecido, en cuyo caso 
+podrá devengarse una nueva penalidad. Las penalidades se deducirán de la facturación o de la garantía 
+definitiva. 
+
+--- P10 ---
+ 
+Página 10 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+Para el cálculo de las penalidades de este apartado, el 100% de cumplimiento contractual se computará 
+sobre la base de prestar el servicio durante todas las horas laborables del mes del incumplimiento 
+S. MODIFICACIÓN DEL CONTRATO (Art. 204 LCSP) 
+Se prevé en las condiciones siguientes: 
+Alcance y límites de la modificación: 
+T. RESOLUCIÓN DEL CONTRATO (Art. 211 LCSP) 
+Causas de resolución 
+Incumplimiento de las siguientes obligaciones, que se califican  como esenciales a efectos del art. 
+211.1.f), además de las señaladas en la letra M: 
+☐Incumplimiento o cumplimiento defectuoso de la prestación que afecte características que se hayan 
+tenido en cuenta para definir los criterios de adjudicación (art. 122.3 LCSP) 
+☐Incumplimientos previstos en el artículo 215.3 de la LCSP en relación con la subcontratación 
+☐Otros: 
+Causas/plazos especiales (art. 306 LCSP) 
+ 
+U. PLAZO ESPECIAL DE RECEPCIÓN (art. 210.2 LCSP) 
+ 
+V. EXPRESIÓN DE LA FORMA DE EJE RCER LA VIGILANCIA Y EXAMEN EN L A FASE DE 
+ELABORACIÓN DEL OBJETO DEL SUMINISTRO (en los casos de suministro por precio unitario y 
+de fabricación)  
+ 
+W. INFORMACIÓN DE CARÁCTER CONFIDENCIAL. PROTECCIÓN DE DATOS DE  CARÁCTER 
+PERSONAL 
+W.1. INFORMACIÓN DE CARÁCTER CONFIDENCIAL 
+ 
+W.2. PROTECCIÓN DE DATOS DE CAR ÁCTER PERSONAL FACILITADAS DURAN TE EL 
+PROCEDIMIENTO DE CONTRATACIÓN Y La EJECUCIÓN DEL CONTRATO (cláusula 35.1) 
+Responsable del tratamiento 
+Calvià 2000 S.A., titular del C.I.F. A07251895, con domicilio social en calle Illes Balears, 25 – Polígono 
+de Son Bugadelles, Santa Ponça, Calvià, 07180 Illes Balears 
+Ejercicio de derechos y reclamaciones 
+Podrá ejercitar, en los casos y forma previstos en la legislaci ón vigente, los derechos de acceso, 
+rectificación, supresión, limitación del tratamiento, oposición y portabilidad en el Servicio de Atención 
+al Cliente de Calvià 2000 S.A. sito en calle Illes Balears, 25 – Polígono de Son Bugadelles, Santa 
+Ponça, Calvià, 07180 Illes Balears 
+Delegación de protección de datos 
+Los datos de contacto del delegado de protección de datos de Ca lvià 2000 S.A. son: 
+dpd@calvia2000.es 
+
+--- P11 ---
+ 
+Página 11 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+W.3. TRATAMIENTO DE DATOS PERSONALES (cláusula 35.2) 
+La ejecución del contrato implica tratamiento de datos personales: 
+☒SI 
+☐NO 
+Finalidad del tratamiento: Gestión de recursos humanos 
+X. DOCUMENTO EUROPEO ÚNICO DE CONTRATACIÓN (DEUC) (cláusula 14.1.1 b) 
+Información que se tiene que rellenar  
+ 
+Lugar en el cual se puede obtener el DEUC: 
+https://visor.registrodelicitadores.gob.es/espd-web/filter?lang=es 
+Y. OBSERVACIONES/ OTRA DOCUMENTACIÓN 
+Y.1 En materia de seguros:  
+ 
+  ☒ El adjudicatario deberá cumplir con los anexos del presente documento: 
+.  REQUISITOS DEL SEGURO 
+. PROCEDIMIENTO QUE REGULARÁ LA FORMA DE ACTUAR EN CASO DE DAÑOS A 
+TERCEROS 
+ 
+Y.2 Otros: 
+ 
+
+--- P12 ---
+ 
+Página 12 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+CUADRO DE CRITERIOS DE ADJUDICACIÓN DEL CONTRATO 
+A. CRITERIOS DE ADJUDICACIÓN 
+Los criterios que sirven de base para la adjudicación del contrato, por orden decreciente de importancia 
+con arreglo a la ponderación siguiente, son: 
+Criterio Ponderación 
+Valoración económica  
+Valoración criterios sujetos a juicios de valor 
+80 % 
+20 % 
+B. FORMA DE EVALUAR LAS PROPOSICIONES  
+Las fórmulas para la valoración de las proposiciones o la maner a en que se valoran respecto a los 
+criterios de adjudicación es la siguiente: 
+1.  Valoración económica (Hasta 80 puntos) 
+(OfM / OfP) x PUN 
+ 
+PUN: Puntos que se reparten por el criterio PRECIO 
+OfM: Importe de la Oferta MENOR valida       
+OfP: Importe de la Oferta del Licitante. 
+ 
+2. Criterios evaluables mediante juicios de valor (hasta 20 puntos). 
+Demostración práctica de la capacidad técnica y funcional del equipo 
+El licitador deberá realizar una demostración práctica destinad a a evaluar el grado de conocimiento 
+funcional de la aplicación ofertada por parte del equipo de sop orte que atenderá a la entidad 
+contratante, así como su capacidad para diagnosticar y resolver  incidencias relacionadas con la 
+gestión de nóminas. 
+La demostración deberá realizarse sobre la aplicación A3INNUVA,  utilizando un entorno de pruebas 
+y datos ficticios, y deberá permitir comprobar la capacidad del  equipo para abordar situaciones 
+representativas de la operativa habitual del departamento de Recursos Humanos. 
+Las personas que intervengan en la demostración práctica deberá n formar parte del equipo de la 
+empresa licitadora serán los perfiles comprometidos para la eje cución del contrato, adjuntados en el 
+sobre mixto. 
+La demostración práctica será grabada en su totalidad en soporte audiovisual y se incorporará como 
+documento electrónico al expediente de contratación, garantizando la transparencia del procedimiento 
+y el principio de igualdad de trato. La participación en la pru eba implica el conocimiento de dicha 
+grabación 
+2.1 Conocimiento funcional de la aplicación. Hasta 4 puntos. (2 0 %): Se valorará la capacidad 
+para localizar y utilizar correctamente las funcionalidades nec esarias para resolver los supuestos 
+planteados, especialmente las relativas a altas y modificaciones de personas trabajadoras, conceptos 
+retributivos, cálculo y regularización de nóminas, incidencias laborales, cotización, tributación y 
+rectificación de errores. Se valorará el manejo efectivo demostrado durante la prueba, y no la mera 
+descripción verbal de las funcio nalidades disponibles. Utilizac ión de herramientas de inteligencia 
+artificial para la gestión de consultas. 
+Excelente — 100 % de los puntos (4,0 puntos): Cumplimiento sobresaliente. Localiza y 
+ejecuta con total agilidad, precisión y autonomía todas las funcionalidades requeridas en 
+los supuestos. 
+Buena — 75 % de los puntos (3,0 puntos): Cumplimiento sólido. Resuelve los supuestos 
+operando correctamente en la aplicación. aunque presente vacilaciones leves puntuales de 
+nave
+gación. 
+
+--- P13 ---
+ 
+Página 13 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+Suficiente — 50 % de los puntos (2,0 puntos): Cumplimiento básico. Ejecuta las 
+operaciones rutinarias y los mínimos exigidos (altas básicas, cálculo ordinario), pero 
+muestra falta de agilidad o dificultades en procesos avanzados. 
+Insuficiente — 25 % de los puntos (1,0 punto): Cumplimiento deficiente. Presenta 
+bloqueos operativos, procesos incompletos o errores graves de ejecución y cálculo, o 
+tiende a describir verbalmente cómo funciona el programa en lugar de demostrar un 
+manejo real sobre la aplicación. 
+No realizada o inadecuada — 0 % de los puntos (0,0 puntos): No ejecuta los supuestos 
+en la aplicación o se limita exclusivamente a una exposición verbal sin manejo práctico 
+efectivo, haciendo técnicamente inviable la resolución de la prueba. 
+2.2 Diagnóstico y resolución de incidencias. Hasta 5 puntos (25  %): Se valorará la metodología 
+seguida para: 
+ identificar el origen de la incidencia; 
+ efectuar las comprobaciones necesarias; 
+ determinar las consecuencias del error; 
+ ejecutar o proponer la solución técnicamente adecuada; y 
+ comprobar posteriormente que la incidencia ha quedado correcta mente resuelta. 
+En este apartado se valorará la capacidad técnica para resolver el problema concreto, sin valorar 
+los procedimientos organizativos de registro, asignación o esca lado, que serán objeto del apartado 
+2.4 
+2.3. Conocimiento de la normativa laboral, fiscal y de Seguridad Social aplicada a la gestión de 
+nóminas. Hasta 3 puntos (15 %):  
+Capacidad para identificar las implicaciones de las situaciones planteadas, explicar su tratamiento en 
+la aplicación y determinar cuándo resulta necesaria la intervención de un especialista. 
+Excelente — 100 % de los puntos (3,00 puntos): Cumplimiento sobresaliente. Identifica 
+con total precisión todas las implicaciones laborales, fiscales (IRPF) y de Seguridad Social 
+de los supuestos planteados 
+Buena — 75 % de los puntos (2,25 puntos): Cumplimiento sólido. Reconoce 
+correctamente las implicaciones normativas principales y explica adecuadamente su 
+traslado a la aplicación y los supuestos de derivación a un especialista, aunque presente 
+imprecisiones muy menores 
+Suficiente — 50 % de los puntos (1,50 puntos): Cumplimiento básico. Identifica los 
+aspectos normativos elementales y ofrece explicaciones genéricas sobre su tratamiento en 
+el programa, pero muestra dudas en situaciones complejas o criterios poco definidos para 
+determinar cuándo escalar el caso 
+Insuficiente — 25 % de los puntos (0,75 puntos): Cumplimiento deficiente. Presenta 
+errores conceptuales relevantes en materia laboral, fiscal o de Seguridad Social, no logra 
+relacionar la norma con su configuración en la aplicación o muestra incoherencias graves 
+al valorar la necesidad de intervención especializada 
+No realizada o inadecuada — 0 %:  No responde, desconoce la normativa aplicable o 
+plantea interpretaciones y tratamientos técnicamente inviables o contrarios a derecho 
+2.4 Organización del soporte, priorización y escalado de incidencias. Hasta 5 puntos (25 %): 
+Se valorará la metodología propuesta y demostrada para gestionar una incidencia desde su recepción 
+hasta su cierre, incluyendo: 
+ registro y trazabilidad; 
+ clasificación 
+
+--- P14 ---
+ 
+Página 14 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+ determinación de prioridad; 
+ asignación al nivel de so porte correspondiente; 
+ identificación de incidencias críticas que puedan comprometer el cálculo, cierre o pago de las 
+nóminas; 
+ coordinación con niveles técnicos o especialistas; y 
+ seguimiento hasta la resolución y cierre. 
+Se prestará especial atención a la respuesta prevista ante inci dencias que puedan comprometer el 
+cierre mensual de nómina, pago de salarios o cumplimiento de obligaciones con la Seguridad 
+Social o la Administración tributaria. 
+2.5. Comunicación y atención al usuario. Hasta 3 puntos (15 %):  claridad de las explicaciones, 
+capacidad para identificar las necesidades del usuario y adecua ción de las instrucciones facilitadas 
+para la resolución de los problemas. 
+Excelente — 100 % (3,00 puntos): Diagnóstico certero y resolución técnica impecable; explica 
+y justifica las actuaciones con total claridad, adaptando las i nstrucciones a la necesidad del 
+usuario y priorizando eficazmente las incidencias críticas. 
+Buena — 75 % (2,25 puntos): Resolución técnicamente correcta y buen manejo de la aplicación; 
+explicaciones claras y soluciones adecuadas, con imprecisiones muy menores de detalle que no 
+afectan a la operatividad. 
+Suficiente — 50 % (1,50 puntos): Resuelve los supuestos básicos cumpliendo los mínimos, 
+pero con diagnósticos genéricos, explicaciones poco estructuradas o escaso detalle operativo en 
+las instrucciones al usuario. 
+Insuficiente — 25 % (0,75 puntos): Errores técnicos o de diagnóstico relevantes, explicaciones 
+confusas que no responden a la necesidad del usuario o falta de  criterio ante situaciones 
+prioritarias. 
+No realizada o inadecuada — 0 % (0,00 puntos): No resuelve los supuestos o plantea 
+soluciones técnicamente erróneas e inviables. 
+ 
+La demostración incluirá la resolución razonada de supuestos pr ácticos planteados por la entidad 
+contratante. Estos supuestos serán comunes a los licitadores y estarán relacionados con incidencias 
+habituales de la gestión de nóminas, errores de cálculo y situaciones que requieran una intervención 
+prioritaria del equipo de soporte. 
+La valoración se realizará atendiendo a la corrección técnica d e las respuestas, el conocimiento 
+demostrado de la aplicación, la metodología de diagnóstico, la adecuación de las soluciones 
+propuestas y la capacidad para explicar y justificar las actuaciones realizadas. 
+ 
+ 
+ 
+  
+
+--- P15 ---
+ 
+Página 15 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+C. DOCUMENTACIÓN RELATIVA A LOS CRITERIOS DE ADJUDICACIÓN  
+La documentación relativa a los criterios de adjudicación que s e tiene que presentar es la siguiente (se 
+indica también el sobre en el cual se tiene que incluir):  
+Documentación Sobre núm. 
+DOCUMENTACIÓN GENERAL 
+- Declaración responsable anexada como plantilla en la herramien ta de 
+presentación de ofertas o disponible en el apartado de documentos del 
+perfil del contratante 
+o 
+En caso de no presentar el documento anterior. Documento Europe o 
+Único de Contratación (DEUC). Publicado en la Plataforma de 
+contratos del Sector Público. 
+Indicación del personal técnico  o unidades técnicas, integradas  o no 
+en la empresa, de los que se disponga para la ejecución del con trato, 
+especialmente los encargados del control de calidad.  
+ 
+- Declaración responsable indicando el personal técnico o unidad es 
+técnicas, integradas o no en la empresa, de los que se disponga  para 
+la ejecución del contrato, especialmente los encargados del control de 
+calidad. Se acreditará mediante declaración responsable con la 
+indicación del personal técnico o unidades técnicas, así como l os 
+perfiles, roles profesionales y C.V. de los mismos. 
+Las personas que intervengan en la demostración práctica de los  
+criterios de adjudicación deberán formar parte del equipo previsto para 
+la ejecución del contrato. 
+ 
+En caso de pertenecer a un grupo de empresas y optar por la presentación del 
+DEUC deberán aportar un documento adicional en el que se declar e la 
+pertenencia al grupo, indicando el nombre del mismo e indicando  s i  o t r a s  
+empresas del mismo grupo concurren a la licitación o no, incluy endo en caso 
+afirmativo el nombre de las mismas. 
+Sobre mixto 
+documentación 
+administrativa y 
+criterios sujetos a 
+juicio de valor 
+PROPOSICIÓN RELATIVA A CRITERIOS EVALUABLES MEDIANTE JUICIO 
+DE VALOR: 
+La documentación que se presente en este sobre no puede incluir ningún 
+dato que pueda dar información respecto a los criterios evaluab les 
+mediante fórmula que se han incluido en el sobre de criterios 
+cuantificables automáticamente y que se valorarán posteriorment e. La 
+infracción de este mandato dará lugar a la exclusión del licitador. 
+- Se agendará de mutuo acuerdo en la semana siguiente a la apertura del 
+sobre mixto fecha para la demostración de la capacitación del equipo de 
+soporte. 
+PROPOSICIÓN RELATIVA A PRECIO O EVALUABLE MEDIANTE FÓRMULA 
+MATEMÁTICA  
+Modelo de oferta, anexado como plantilla en la herramienta de p resentación 
+electrónica de ofertas. 
+Sobre criterios 
+cuantificables 
+automáticamente 
+D. PROCEDIMIENTO CON FASES 
+FASE CRITERIO DE ADJUDICACIÓN UMBRAL MÍNIMO 
+   
+
+--- P16 ---
+ 
+Página 16 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+FASE CRITERIO DE ADJUDICACIÓN UMBRAL MÍNIMO 
+   
+   
+E. ORGANISMO TÉCNICO ESPECIALIZADO  
+ 
+G. CRITERIOS DE DESEMPATE  
+ 
+LAS CLÁUSULAS ADMINISTRATIVAS GENERALES APROBADAS POR EL CONSEJ O DE 
+ADMINISTRACIÓN DE CALVIÀ 2000, S.A  EN FECHA 23 DE NOVIEMBRE DE 2023 ESTÁN 
+PUBLICADAS EN EL PERFIL DEL CONTRATANTE DE CALVIÀ 2000, S.A. 
+  
+
+--- P17 ---
+ 
+Página 17 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+ 
+I.ANEXO 
+1. REǪUISITOS DE SEGUROS 
+ 
+Los siguientes requisitos serán aplicables a todas las modalidades de seguro exigidas. 
+ 
+Toda póliza de seguro presentada será contratada con asegurador as o agencias de suscripción con 
+autorización administrativa para operar en España. No se admitirán pólizas de entidades 
+autorizadas a operar en España que estén sujetas a una legislac ión o jurisdicción que no sea 
+la española (Por ejemplo, si el tomador es Gran Riesgo). Por la misma razón  no se admitirá la 
+cobertura de pólizas Máster emitidas en el extranjero que compl ementen o suplan cualquier 
+insuficiencia de la póliza presentada. 
+ 
+Se admitirán las franquicias, límites o sublímites y las exclus iones habituales para la modalidad de 
+seguro requerido. No obstante, en ningún caso se admitirá que una franquicia, límite o sublímite, 
+vacíe de contenido la cobertura mínima exigida en el pliego. Ejemplo: una franquicia que supere 
+la cobertura mínima requerida. 
+ 
+Todo seguro contratado estará en vigor al inicio de los trabajos y mantendrá la vigencia de su cobertura 
+hasta la finalización de estos y, como mínimo, un año durante su plazo de garantía. En caso de retraso 
+en la emisión, será posible presentar una proposición de seguro o carta de garantía que, en todo caso, 
+se contratará antes del inicio de los trabajos, presentándose p osteriormente la póliza completa 
+(Condiciones Particulares, Generales y Especiales, en su caso). 
+ 
+Si el ADJUDICATARIO cambia de asegurador durante la ejecución d el contrato, deberá presentar la 
+documentación completa sustitutiva que deberá reunir, como míni mo, los requisitos de la aprobada 
+para la firma del contrato. 
+De acuerdo con lo anterior, el contratista viene obligado a presentar, según el caso: 
+ 
+● PÓLIZA DE SEGURO COMPLETA : esto incluye las condiciones particulares, generales y 
+especiales. En el caso de contar con una póliza MASTER se aplica el mismo criterio anterior, 
+debiendo presentar la documentación completa. 
+● O PROPOSICIÓN DE SEGURO COMPLETA, O CARTA DE GARANTÍA: esto incluye, 
+modelo de condiciones particulares, generales y especiales que deberán ser idénticas, en su 
+contenido, a las pólizas finales a presentar al contratar. 
+No se admitirán certificados de cobertura ni pólizas emitidas por corredores. 
+ 
+En el caso de concurrir en UTE, cada empresa integrante deberá c u m p l i r  c o n  l o s  r e q u i s i t o s  
+anteriormente expuestos, presentando cada empresa su póliza com pleta conforme a los criterios 
+manifestados en el pliego, incluyendo expresamente una cláusula de participación en UTE emitida por 
+cada aseguradora. También podrá presentarse una única póliza emitida a favor de la UTE. Todas las 
+pólizas de todos los participantes deberán cumplir con lo exigido, en todos sus puntos, en el pliego. 
+ 
+Las sumas aseguradas y sublímites requeridos tienen condición d e mínimos por siniestro y 
+periodo de seguro y no suponen, en ningún caso, un límite a la responsabilidad del 
+ADJUDICATARIO en caso de siniestro. 
+ 
+  
+
+--- P18 ---
+ 
+Página 18 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+ 
+2. REQUISITOS ESPECÍFICOS EN RESPONSABILIDAD CIVIL 
+La documentación presentada deberá reflejar que la actividad o el riesgo a cubrir que conste en cada 
+póliza se ajusta a lo indicado en el Pliego de Prescripciones Técnicas en lo que al “Objeto del Contrato” 
+se refiere. 
+En caso de subcontratación de personas físicas, estas deberán tener la condición de aseguradas bajo 
+la póliza presentada, por consiguiente, la obligación del asegurador permanecerá independientemente 
+de que exista una relación laboral o mercantil con la persona causante. 
+ 
+ 
+ 
+ 
+  
+
+
+--- P19 ---
+ 
+Página 19 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+II.ANEXO 
+3. PROCEDIMIENTO ǪUE REGULA LA ACTUACIÓN EN CASO DE DAÑOS A TERCEROS 
+ 
+Se establece el siguiente procedimiento que regula la forma de actuar en caso de daños a terceros: 
+1) Comunicación de reclamaciones o posibles reclamaciones al adjud icatario 
+El ADJUDICATARIO deberá efectuar la oportuna declaración de siniestro a su aseguradora, como mínimo, en 
+los siguientes casos y dentro de los plazos legalmente establecidos: 
+- Cuando tenga conocimiento de algún suceso producido en el marco  de la ejecución del contrato que 
+sea susceptible de haber causado un daño y/o perjuicio a un tercero. 
+- Cuando reciba una reclamación de un tercero por daños y/o perju icios causados en el marco de la 
+ejecución del contrato. Se entiende por reclamación la puesta e n conocimiento del interés en reclamar por 
+cualquier medio escrito o telemático, aunque no sea fehaciente. 
+El ADJUDICATARIO deberá comunicar por escrito a CALVIÀ 2000 S.A. en el plazo máximo de tres (3) 
+días hábiles desde su conocimiento cualquier suceso o reclamaci ón recibida según lo descrito 
+anteriormente en esta cláusula, así como las reclamaciones que en ejercicio de la Acción Directa hayan 
+podido efectuar terceros contra su aseguradora y de las que haya sido puesto en antecedentes.  
+Junto a la comunicación a CALVIÀ 2000 S.A., el ADJUDICATARIO fa cilitará los siguientes datos 
+relativos al caso: 
+a) Fecha y lugar del suceso o siniestro. 
+b) Descripción del suceso (circunstancias, concurrencia de terceros, etc). 
+c) Nombre y apellidos del perjudicado o reclamante. 
+d) Relación de daños y/o perjuicios causados. Especialmente la existencia de lesionados o fallecidos. 
+e) Nombre de la entidad aseguradora y número de expediente de sini estro abierto por dicha entidad, 
+cuando la cobertura del riesgo se encuentre incluida en la póli za de seguro de responsabilidad civil suscrita 
+obligatoriamente por el ADJUDICATARIO. 
+ 
+2) Reclamaciones de terceros recibidas por CALVIÀ 2000 S.A. 
+Cuando las reclamaciones por los siniestros referidos en el punto 1 anterior sean cursadas ante CALVIÀ 2000 
+S.A., ésta comunicará dichas reclamaciones al ADJUDICATARIO, quien deberá remitir a CALVIÀ 2000 
+S.A., en el plazo máximo de tres (3) días hábiles desde la rece pción de dicha comunicación, el acuse 
+de recibo de esta. 
+Junto a la remisión del acuse de recibo se deberá aportar el no mbre de la entidad aseguradora y el 
+número de expediente de siniestro abierto por dicha entidad, cuando la cobertura del riesgo se encuentre 
+incluida en la póliza de seguro de responsabilidad civil suscri ta obligatoriamente por el 
+ADJUDICATARIO. 
+En caso de que CALVIÀ 2000 S.A. tenga la condición de asegurado  adicional en la póliza de seguro de 
+Responsabilidad Civil del ADJUDICA DITARIO, podrá  tener interloc ución directa con la entidad 
+aseguradora de éste a efectos de gestión de siniestros en los q ue tenga interés. 
+ 
+3) Información sobre la tramitación de los expedientes 
+El ADJUDICATARIO estará obligado a facilitar por escrito, y en el plazo máximo de tres (3) días hábiles 
+desde su solicitud, la información puntual sobre el estado de l as reclamaciones extrajudiciales 
+por daños y perjuicios causados a terceros como consecuencia de  las obras, siempre que a tal 
+efecto sea requerido por CALVIÀ 2000 S.A. Asimismo, deberá el ADJUDICATA RIO notificar por escrito a 
+CALVIÀ 2000 S.A. los acuerdos que el ADJUDICATARIO o la empresa aseguradora adopte ante las 
+reclamaciones por res ponsabilidad civil, indicando los motivos que los hayan sustentado, dentro de los 
+tres 
+(3) días hábiles siguientes a su adopción. 
+ 
+4) Información sobre los procedimientos judiciales 
+El adjudicatario deberá informar por escrito, en un plazo de tres (3) días hábiles desde su conocimiento, sobre 
+la existencia de cualquier procedimiento judicial incoado con m otivo de un siniestro producido a consecuencia 
+de la ejecución del contrato, dirigiendo un escrito a CALVIÀ 2000 S.A. en el que conste el número de 
+procedimiento y una copia de la reclamación judicial cursada.  
+5) Franquicias, descubiertos y excesos sobre la suma asegurada. 
+El importe de las franquicias y cualquier importe no cubierto p or el asegurador será enteramente a cargo 
+del ADJUDICATARIO, incluso en el caso de ser o no codemandado junto con CALVIÀ 2000. También lo 
+será cualquier cuantía en exceso de la suma asegurada o sublímites determinados en la póliza presentada. 
+CALVIÀ 2000 manifiesta que la suma asegurada requerida tiene el  carácter de mínimo, siendo 
+
+--- P20 ---
+ 
+Página 20 de 20 
+c/ Illes Balears, 25 ꞏ Polígono de Son Bugadelles ꞏ 07180 Santa Ponça ꞏ Calvià ꞏ Illes Balears ꞏ Tel. 971 699 200 ꞏ buzon@calvia2000.es 
+Inscripción R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 
+responsabilidad del ADJUDICATARIO valorar el riesgo que genera en el conjunto de su actividad y adecuar 
+su cobertura a esta. 
+ 
+ 

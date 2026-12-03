@@ -1,0 +1,1046 @@
+--- P1 ---
+ 
+0 
+ 
+INFORMACIÓN GENERAL 
+ 
+Órgano de contratación de la Universidad de Sevilla:  
+ 
+Rectorado de la Universidad de Sevilla  
+Dirección: calle San Fernando, 4 – 41004 Sevilla  
+CIF: Q4118001I  
+ 
+Órgano administrativo con competencias en materia de contabilidad pública:  
+ 
+Área de Gestión Económica de la Universidad de Sevilla  
+Dirección: calle San Fernando, 4 – 41004 Sevilla  
+ 
+Dependencia que tramita el expediente:  
+ 
+Área de Contratación y Patrimonio - Servicio de Contratación  
+Dirección: c/ San Fernando, 4 - 41004 Sevilla  
+Ubicación: Edificio antigua Fábrica Tabacos (escalera Biblioteca General 1ª planta izq.)  
+Datos de contacto: Tfno.: 954551040 - Correo-e: contratacion@us.es  
+Horario de atención al público: de 9 a 14 horas de lunes a viernes  
+ 
+Registro General de la Universidad de Sevilla  
+ 
+Registro General – Rectorado    Registro General Auxiliar - Pabellón de Brasil  
+c/ San Fernando, 4 - 41004 Sevilla   Paseo de las Delicias, s/n - 41012 Sevilla  
+Tfno.: 954551045    Tfno.: 954481265 -  
+Correo-e: registro@us.es    Correo-e: registropb1@us.es  
+ 
+Destinatario de las facturas, registro administrativo de presentación y consulta del estado 
+de tramitación de facturas:  
+ 
+En el Anexo I se indican los datos que deben figurar en las facturas: destinatario y códigos DIR3. 
+El punto general de entradas de facturas electrónicas se realiza a través de FACe.  
+La c onsulta del estado de tramitación de las facturas por proveedores se realiza a través del 
+enlace: https://sevius.us.es/sorolla/proveedores.php 
+ 
+NOTIFICACIONES  
+ 
+La Universidad de Sevilla como medio preferente de comunicación con las empresas licitadoras 
+utilizará la Plataforma de Contratación del Sector Público.  
+Acceso a la plataforma: https://contrataciondelestado.es  
+Los licitadores deberán darse de alta en esta plataforma, siguiendo las instrucciones que en ella 
+se indican, y, aportar a la Universidad la dirección de correo que hayan utilizado en el alta, en las 
+licitaciones a las que se presenten.  Tenga en cuenta que las notificaciones efectuadas a 
+través de este medio son efectivas desde la fecha en la que se envían D.A- 15ª LCSP 
+GUIAS DE AYUDA 
+En el apartado Información/guías de la Plataforma de Contratación del Sector Público 
+  
+
+--- P2 ---
+ 
+1 
+ 
+ 
+PLIEGO DE CLAUSULAS ADMINISTRATIVAS PARTICULARES PARA LA CONTRATACIÓN 
+DE SUMINISTROS MEDIANTE PROCEDIMIENTO ABIERTO 
+ 
+ 
+I. CLÁUSULAS GENERALES DEL CONTRATO 
+ 
+ 
+1. Régimen jurídico del contrato  
+ 
+El contrato a que se refiere el presente pliego es de naturaleza administrativa y se regirá por la 
+Ley 9/2017, de 8 de noviembre, de contratos del sector público , (en adelante LCSP), el Real 
+Decreto 817/2009, de 8 de mayo, por el que se desarrolla parcialmente la Ley 30/2007, de 
+Contratos del Sector Público, el Reglamento general de la Ley de Contratos de las 
+Administraciones Públicas, aprobado por el Real Decreto 1098/2001, de 12 de octubre (en 
+adelante RGLCAP), el  Real Decreto 773/2015, de 28 de agosto, por el que se modifican 
+determinados preceptos del Reglamento General de la Ley de Contratos de las Administraciones 
+Públicas, aprobado por el Real Decreto 1098/2001, de 12 de octubre  en cuanto no se opongan a 
+la LCSP; supletoriamente se aplicarán las restante normas de derecho administrativo y, en su 
+defecto las normas de derecho privado. 
+ 
+También serán de aplicación Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario , el 
+Decreto Legislativo 1/2013 texto refundido de la Ley Andaluza de Universidades y el Estatuto de 
+la Universidad de Sevilla. 
+ 
+El presente Pliego de Cláusulas Administrativas Particulares, el pliego de prescripciones técnicas 
+y demás documentos anexos, revestirán carácter contractual. Los contratos se ajustarán al 
+contenido del presente pliego, cuyas cláusulas se considerarán parte integrante de los 
+respectivos contratos.  
+ 
+El desconocimiento del contrato en cualquiera de sus términos, de los documentos anexos que 
+forman parte del mismo, o de las instrucciones, pliegos o normas de toda índole aprobadas por 
+la Administración, que puedan ser de aplicación en la ejecución de lo pactado, no eximirá al 
+contratista de la obligación de su cumplimiento.  
+ 
+En caso de discordancia entre el presente pliego y cualquiera del resto de los documentos 
+contractuales, prevalecerá el Pliego de Cláusulas Administrativas Particulares, en el que se 
+contienen los derechos y obligaciones que asumirán las partes del contrato.  
+ 
+2. Objeto del contrato  
+ 
+El contrato a que se refiere el presente pliego tiene por objeto el suministro que se especifica en 
+el Anexo I de características del contrato, y que se describe  de forma expresa en el Pliego de 
+Prescripciones Técnicas. El suministro incluye la distribución, montaje, instalación y puesta en 
+marcha, en caso de ser necesario, de los bienes objeto de la contratación. 
+  
+
+--- P3 ---
+ 
+2 
+ 
+ 
+3. Valor estimado del contrato, pr esupuesto base de licitación, precio del contrato  y 
+existencia de crédito. 
+ 
+3.1. Valor estimado del contrato: 
+El valor estimado del contrato es el que figura en el Anexo I PCAP,  y se ha determinado d e 
+conformidad con lo dispuesto por el artículo 101 LCSP, cuyo detalle figura en dicho Anexo I 
+PCAP. 
+ 
+En el caso de existir lotes, el valor estimado en cada uno de ellos se indica en el mencionado 
+Anexo. 
+ 
+3.2. Presupuesto base de licitación. 
+Por presupuesto base de licitación se entenderá el límite máximo de gasto que en virtud del 
+contrato puede comprometer el órgano de contratación, incluido el Impuesto sobre el Valor 
+Añadido, salvo disposición en contrario. 
+ 
+El presupuesto base de licitación del contrato será el que figure en el Anexo I PCAP, en el que 
+se indicará como partida independiente, el importe del Impuesto sobre el Valor Añadido que 
+deba soportar la Administración. 
+ 
+3.3. Precio del contrato. 
+El precio del contrato será el que resulte de la adjudicación del mismo e incluirá, como partida 
+independiente el Impuesto sobre el Valor Añadido. En el precio del contrato se considerarán 
+incluidos los demás tributos, tasas y cánones de cualquier índole, que sean de aplicación, así 
+como todos los gastos que se originen para el adjudicatario como consecuencia del 
+cumplimiento de las obligaciones contempladas en el presente pliego. 
+ 
+A los efectos de los suministros que el empresario se obligue a entregar una pluralidad de 
+bienes, de forma sucesiva, sin que la cuantía total se defina con exactitud al tiempo de 
+celebrarse el contrato, por estar subordinadas las entregas a las necesidades del adquirente, el 
+límite máximo de gasto del contrato para la Universidad de Sevilla se fija en la cuantía fijada en 
+el Anexo I.  
+Cuando razones técnicas o económicas debidamente justificadas en el expediente lo aconsejen, 
+se especificará en el Anexo I que el pago del precio total de los bienes a suministrar consistirá 
+parte en dinero y parte en la entrega de otros bienes de la misma clase, sin que en ningún caso 
+pueda superar el 50% de dicho precio total. En este caso se incluirá la relación de los citados 
+bienes. 
+ 
+El precio del contrato podrá ser objeto de revisión, siempre y cuando se recoja esta posibilidad y 
+condiciones de la misma en el Anexo I, de conformidad con lo regulado en los artículos 103 y ss 
+LCSP. 
+ 
+3.4. Existencia de crédito 
+ 
+Existe el crédito preciso para atender las obligaciones económicas que se deriven para la 
+Universidad del cumplimiento de este contrato con cargo al crédito presupuestario y anualidad/es 
+que figuran en el Anexo I. En el supuesto de que el presupuesto se financie con Fondos 
+Europeos, constará en el Anexo I el tipo de fondo y el porcentaje de cofinanciación. 
+
+--- P4 ---
+ 
+3 
+ 
+ 
+4. Plazo de ejecución  
+El plazo de ejecución del contrato, así como los plazos parciales que en su caso pudieran 
+establecerse, serán los fijados en el Anexo I y comenzará a contar a partir del día siguiente de la 
+firma del contrato, o en la fecha que expresamente se especifique. 
+Los contratos tendrán un plazo máximo de duración de cinco años, incluyendo las posibles 
+prórrogas. 
+5. Modificación del contrato. 
+Sin perjuicio de los supuestos previstos en la LCAP respecto a la sucesión en la persona del 
+contratista, cesión del contrato, revisión de precios y ampliación del plazo de ejecución, los 
+contratos administrativos solo podrán ser modificados por razones de interés público  de acuerdo 
+con las reglas generales de modificación de los contratos. 
+ 
+6. Capacidad y solvencia del para contratar  
+ 
+6.1. Aptitud y capacidad  
+ 
+Están facultados para contratar las personas naturales o jurídicas, españolas o extranjeras, que 
+tengan plena capacidad de obrar, no esté incursas en alguna de las prohibiciones de contratar 
+que señala el art. 71 LCSP, y acrediten su solvencia económica y financiera y técnica, conforme 
+a lo establecido en los artículos 74, 75, 87 y 89 LCSP.  
+ 
+Los empresarios deberán contar con la habilitación empresarial o profesional que, en su caso, 
+sea exigible para la realización de la actividad o prestación que constituya el objeto del contrato.  
+Las personas jurídicas solo podrán ser adjudicatarias de contratos cuyas prestaciones estén 
+comprendidas dentro de los fines, objeto o ámbito de actividad que, a tenor de sus estatutos o 
+reglas fundacionales, les sean propios.  
+ 
+Para las empresas no comunitarias, comunitarias y uniones de empresarios, se estará a lo 
+dispuesto en los artículos 67 a 69 LCSP, respectivamente.  
+ 
+Los empresarios que concurran agrupados en uniones temporales quedarán obligados 
+solidariamente y deberán nombrar un representante o apoderado único de la unión con poderes 
+bastantes para ejercitar los derechos y cumplir las obligaciones que del contrato se deriven hasta 
+la extinción del mismo  sin perjuicio de la existencia de poderes mancomunados que puedan 
+otorgar para cobros y pagos de cuantía significativa.  
+ 
+A efectos de la licitación, los empresarios que deseen concurrir integrados en una unión temporal 
+deberán indicar los nombres y circunstancias de los que la constituyan y la participación de cada 
+uno, así como que asumen el compromiso de constituirse formalmente en unión temporal en 
+caso de ser adjudicatarios del contrato.  
+ 
+No podrán concurrir a las licitaciones empresas que hubieran participado en la elaboración de las 
+especificaciones técnicas o de los documentos preparatorios del contrato, por sí o mediante 
+unión temporal de empresarios, siempre que dicha participación pueda provocar restricciones a 
+la libre concurrencia o suponer un trato privilegiado con respecto al resto de las empresas 
+licitadoras.  
+ 
+
+--- P5 ---
+ 
+4 
+ 
+6.2. Solvencia  
+ 
+a) Para celebrar contratos, los empresarios deberán acreditar estar en posesión de las 
+condiciones mínimas de solvencia económica y financiera y técnica que se determinen de entre 
+los previstos en los artículos 87 y 89 LCSP.  
+ 
+b) Podrá exigirse a las personas jurídicas que especifiquen, en la oferta o en la solicitud de 
+participación, los nombres y la cualificación profesional del personal responsable de ejecutar la 
+prestación.  
+ 
+c) Requisitos de solvencia técnica complementaria. La Universidad podrá exigir la presentación 
+de certificados expedidos por organismos independientes que acrediten que el empresario 
+cumple determinadas normas de garantía de la calidad, o de gestión medioambiental, conforme 
+a lo dispuesto en los artículos 93 y 94 LCSP. 
+ 
+7. Perfil de contratante  
+ 
+La Universidad de Sevilla a través de su perfil de contratante alojado en la Plataforma de 
+Contratación del Sector Público, difundirá la información relativa a su actividad contractual, así 
+como cualquier otra información útil de tipo general, como puntos de contacto y medios de 
+comunicación que pueden utilizarse para relacionarse con el órgano de contratación.  
+ 
+En todo caso, en el perfil de contratante se publicará: 
+• La memoria justificativa del contrato 
+• El documento de aprobación del expediente. 
+• El objeto detallado del contrato, su duración, el presupuesto base de licitación y el 
+importe de adjudicación, incluido el Impuesto sobre el Valor Añadido. 
+• Los anuncios de información previa, de convocatoria de las licitaciones, de adjudicación 
+y de formalización de los contratos, los anuncios de modificación y su justificación. 
+• Los medios a través de los que, en su caso, se ha publicitado el contrato y los enlaces a 
+esas publicaciones. 
+• El número e identidad de los licitadores participantes en el procedimiento, así como 
+todas las actas de la mesa de contratación relativas al procedimiento de adjudicación  
+• El informe de valoración de los criterios de adjudicación cuantificables mediante un juicio 
+de valor de cada una de las ofertas. 
+• Los informes sobre las ofertas incursas en presunción de anormalidad, en su caso. 
+• La resolución de adjudicación del contrato. 
+ 
+Igualmente serán objeto de publicación en el perfil de contratante la decisión de no adjudicar o 
+celebrar el contrato, el desistimiento del procedimiento de adjudicación, la declaración de 
+desierto, así como la interposición de recursos y la eventual suspensión de los contratos con 
+motivo de la interposición de recursos. 
+ 
+El acceso público al perfil de contratante de la Universidad de Sevilla se efectuará a través de su 
+página web, indicada en el Anexo I.  
+ 
+  
+
+--- P6 ---
+ 
+5 
+ 
+ 
+II. ADJUDICACIÓN Y FORMALIZACIÓN DEL CONTRATO 
+ 
+8. Procedimiento  
+ 
+El contrato se adjudicará por el procedimiento abierto conforme a los artículos 156 a 159 LCSP. 
+ 
+La Universidad anunciará la licitación del contrato en su perfil de contratante . Cuando esté sujeto 
+a regulación armonizada la licitación deberá publicarse, además, en el Diario Oficial de la Unión 
+Europea. 
+ 
+La Universidad y los empresarios se someterán a la obligación de confidencialidad de la 
+información a que se refiere el art. 133 LCSP.  
+ 
+9 Presentación de las proposiciones. 
+9.1. Lugar y forma de presentación  
+ 
+El lugar y la forma de presentación de las proposiciones se indicarán en el anuncio de licitación y 
+en el Anexo I del PCAP. 
+ 
+Cada licitador no podrá presentar más de una proposición (sin perjuicio de la posible admisión de 
+variantes, en cuyo caso se indicará en el Anexo I a este PCAP), ni suscribir ninguna propuesta 
+en unión temporal con otros si lo ha hecho individualmente o figurar en más de una unión 
+temporal. La infracción de estas normas dará lugar a la no admisión de todas las propuestas por 
+él suscritas.  
+ 
+La presentación de la proposición supone la aceptación incondicionada por el empresario del 
+contenido de la totalidad de las cláusulas o condiciones de este pliego, y demás documentación 
+que rige la licitación, sin salvedad o reserva alguna.  
+ 
+En el supuesto excepcional de que la licitación sea manual y las proposiciones se envíen por 
+correo, el empresario deberá justificar la fecha de imposición del envío en las Oficinas de 
+Correos y anunciará la remisión de su oferta a la Universidad, en el mismo día al correo 
+electrónico que se indican en el anuncio de licitación. Sin la concurrencia de ambos requisitos no 
+será admitida la proposición si es recibida por la Universidad con posterioridad a la fecha y hora 
+de la terminación del plazo señalado en el anuncio. Transcurridos, no obstante, diez días 
+naturales siguientes a la indicada fecha sin haberse recibido la proposición, ésta no será 
+admitida en ningún caso.  
+ 
+Forma de presentación  
+ 
+a) Los licitadores deberán presentar tres sobres/archivos, con las características y contenido que 
+se especifique en el Anexo II al PCAP.  
+ 
+b) Cuando se indique en el Anexo I que se utilizarán como criterios de adjudicación únicamente 
+criterios evaluables de forma automática, se presentarán solo dos sobres/archivos. 
+ 
+
+--- P7 ---
+ 
+6 
+ 
+Toda la documentación de las proposiciones presentas deberá venir en castellano. La 
+documentación redactada en otra lengua deberá acompañarse de la correspondiente traducción 
+oficial al castellano. 
+ 
+Los bienes que integran esta contratación podrán se ofertados en su totalidad o, por lotes , 
+conforme a las disposiciones del Anexo I. En caso de licitación manual  deberá especificarse 
+claramente por los licitadores en el exterior de cada sobre , los lotes a los que concurren ; en la 
+licitación electrónica, la herramienta de preparación de ofertas se encuentra preparada para ello. 
+En todo caso, cuando la contratación esté prevista por lotes, las ofertas contendrán el precio 
+ofertado por cada lote.  
+ 
+Queda prohibida la utilización del logotipo y/ o escudo de la Universidad de Sevilla en los 
+documentos que se utilicen para la presentación de las ofertas.  
+ 
+SOBRE/ARCHIVO 1: Documentación acreditativa de los requisitos previos  
+En este sobre/archivo se incluirá la documentación que se indica en el Anexo II.  
+ 
+SOBRE/ARCHIVO 2: Documentación relativa a los criterios de adjudicación valorados mediante 
+un juicio de valor  
+En este sobre/archivo se incluirá la documentación que se indica en el Anexo II.  
+ 
+En el caso de que se presenten mejoras, en el Anexo III se establecerá sobre qué elementos y 
+en qué condiciones queda autorizada la presentación de las mismas sin repercusión económica. 
+Estas mejoras, en el supuesto de ser aceptadas por la Universidad, formarán parte del contrato y 
+se recogerán expresamente en el mismo.  
+ 
+SOBRE/ARCHIVO 3: Documentación relativa a los criterios de adjudicación valorados mediante 
+la aplicación de fórmulas  
+En este sobre/archivo se incluirá la documentación que se indica en el Anexo III.  
+La proposición, debidamente firmada y fechada, deberá ajustarse al modelo que se acompaña 
+como Modelo C.  
+En la proposición económica deberá indicarse, como partida independiente, el importe del 
+Impuesto sobre el Valor Añadido que deba ser repercutido.  
+En la proposición económica se entenderán incluidos a todos los efectos los demás tributos, 
+tasas y cánones de cualquier índole que sean de aplicación, así como todos los gastos que se 
+originen para el adjudicatario, como consecuencia del cumplimiento de las obligaciones 
+contempladas en el presente pliego.  
+ 
+Cada licitador solamente podrá presentar una proposición económica.  
+ 
+Cuando el pago del precio total de los bienes a suministrar, consista parte en dinero y parte en la 
+entrega de otros bienes de la misma clase, la valoración de éstos deberá consignarse 
+expresamente por los licitadores en sus ofertas.  
+ 
+En caso de discordancia entre la cantidad consignada en cifras y la consignada en letras, 
+prevalecerá la consignada en letras.  
+ 
+
+--- P8 ---
+ 
+7 
+ 
+No se aceptarán aquellas proposiciones que tengan omisiones, errores o tachaduras que 
+impidan conocer claramente todo aquello que la Universidad estime fundamental para la oferta, o 
+las que excluyan la aplicación de algunas de las condiciones establecidas en la licitación.  
+ 
+10. Selección del contratista  
+ 
+10.1. Recepción de documentación  
+Terminado el plazo de recepción de proposiciones, la persona secretaria  de la Mesa de 
+Contratación recibirá las proposiciones para su custodia hasta el momento fijado para su 
+apertura. 
+ 
+10.2. Mesa de Contratación  
+En los procedimientos abiertos y abierto simplificado el Órgano de Contratación de la  
+Universidad de Sevilla estará asistido por la Mesa de Contratación, cuya composición se 
+encuentra publicada en el perfil de contratante de la Universidad de Sevilla ubicada en la 
+Plataforma de Contratación del Sector Público, que ejercerá las funciones establecidas en el 
+artículo 326 de la LCSP. 
+ 
+10.3. Calificación de la documentación acreditativa de los requisitos previos 
+La Mesa de contratación, se reunirá para calificar previamente los documentos presentados en 
+tiempo y forma.  
+ 
+A tal efecto, por la presidencia se ordenará la apertura del Sobre/Archivo nº 1 que contiene la 
+documentación acreditativa de los requisitos previos.  
+ 
+Si la Mesa observase defectos u omisiones subsanables en la documentación presentada, lo 
+comunicará a los interesados , verbalmente en caso de acto público,  o por medios electrónicos, 
+informáticos o telemáticos en el resto de los casos , concediéndose un plazo no superior a tres 
+días hábiles para que los licitadores los corrijan o subsanen ante la propia Mesa de contratación, 
+bajo apercibimiento de exclusión definitiva del licitador si en el plazo concedido no procede a la 
+subsanación de la documentación. 
+ 
+En el caso de que no sea preceptiva la intervención de la Mesa de Contratación, la calificación 
+se llevará a cabo por el propio Órgano de Contratación. 
+ 
+10.4. Valoración de los criterios de adjudicación cuya ponderación dependa de un juicio de valor  
+Una vez adoptado el acuerdo sobre admisión definitiva de los licitadores se reunirá la Mesa de 
+contratación en un plazo no superior a veinte días a contar desde el día siguiente al de 
+finalización del plazo de presentación de ofertas, procediendo a la apertura del Sobre nº 2 de los 
+licitadores admitidos.  
+ 
+A continuación, la Mesa de contratación entregará a la Comisión Técnica, en caso de que 
+hubiese sido designada, la documentación del citado sobre, a fin de que por ésta se realice la 
+valoración de los criterios de adjudicación cuya ponderación dependa de un juicio de valor, 
+
+--- P9 ---
+ 
+8 
+ 
+establecidos en el Anexo III, donde también se expresará, en su caso, el umbral mínimo de 
+puntuación exigido al licitador para continuar en el proceso selectivo.  
+ 
+La valoración de los criterios cuya cuantificación dependa de un juicio de valor corresponderá, en 
+los casos en que proceda por tener atribuida una ponderación mayor que la correspondiente a 
+los criterios evaluables de forma automática, bien a un comité formado por expertos bien a un 
+organismo técnico especializado.  
+ 
+Cuando la evaluación deba efectuarse por un comité formado por expertos, éstos deberán ser 
+como mínimo tres. Siempre que sea posible, los miembros del citado comité habrán de ser 
+personal de la Universidad de Sevilla. En ningún caso podrán estar integrados en el Centro que 
+proponga la celebración del contrato. Todos los miembros del comité contarán con la 
+cualificación profesional adecuada en razón de la materia sobre la que verse la valoración.  
+ 
+Los miembros del comité de expertos o del organismo técnico especializado se identificarán en 
+el Anexo I y su designación se publicará en el perfil de contratante con carácter previo a la 
+apertura del Sobre nº 1.  
+ 
+El orden de prioridad de los criterios de adjudicación y su ponderación se fijarán en el Anexo III.  
+ 
+Una vez realizado el estudio de las distintas ofertas según los criterios indicados, por la Comisión 
+Técnica se elaborará un informe en el que se expresará la valoración y evaluación obtenida por 
+los licitadores en cada uno de los criterios cuya cuantificación dependa de un juicio de valor 
+contenidos en el Anexo III y clasificará las proposiciones presentadas por orden decreciente. 
+Este informe, junto con la documentación, se elevará a la Mesa de contratación.  
+ 
+10.5 Apertura de Sobre/Archivo 3 de elementos de la oferta que se valoraran mediante la mera 
+aplicación de fórmulas 
+ 
+La apertura de las proposiciones deberá efectuarse en el plazo máximo de 20 días naturales 
+contados desde la fecha de finalización del plazo para presentar las mismas. El plazo se 
+entenderá cumplido cuando se haya abierto el primero de los sobres o archivos electrónicos que 
+componen la proposición. 
+Con anterioridad al acto de apertura de las proposiciones contenidas en el Sobre/Archivo 3, 
+deberá haber sido entregado el informe sobre los criterios cuya cuantificación dependa de un 
+juicio de valor al secretario de la Mesa de contratación.  
+ 
+La Mesa de contratación, en el día y hora señalado en el perfil de contratante de la Universidad, 
+procederá en acto público a manifestar el resultado de la calificación de los documentos 
+presentados, con expresión de las proposiciones admitidas, de las rechazadas y causa o causas 
+de inadmisión de estas últimas, dándose a conocer la puntuación asignada a los criterios 
+dependientes de un juicio de valor. La puntuación podrá hacerse pública con anterioridad a la 
+celebración de la Mesa en el perfil de contratante.  
+ 
+Cuando un licitador no alcance los umbrales mínimos de puntuación que se hayan exigido, en su 
+caso, en el Anexo III, no podrá continuar en el procedimiento de contratación.  
+ 
+
+--- P10 ---
+ 
+9 
+ 
+A continuación se realizará la apertura del Sobre nº 3 de aquellas empresas que continúen en el 
+procedimiento. La apertura de la oferta económica se realizará en acto público, salvo cuando se 
+prevea que en la licitación puedan emplearse medios electrónicos. 
+ 
+10.6. Clasificación de las ofertas y propuesta de adjudicación  
+ 
+La Mesa de Contratación o, en su defecto, el órgano de contratación clasificará, por orden 
+decreciente, las proposiciones presentadas y que no hayan sido declaradas desproporcionadas 
+o anormales. Para realizar dicha clasificación, atenderá a los criterios de adjudicación señalados 
+en el Anexo III pudiendo solicitar para ello cuantos informes técnicos estime pertinentes. Cuando 
+el único criterio a considerar sea el precio, se entenderá que la oferta económicamente más 
+ventajosa es la que incorpora el precio más bajo.  
+ 
+El empate entre varias ofertas tras la aplicación de los criterios de adjudicación del contrato se 
+resolverá mediante la aplicación de los criterios que se mencionan en el artículo 147 LCSP, 
+referidos al momento de finalizar el plazo de presentación de ofertas: 
+ 
+La documentación acreditativa de los criterios de desempate será aportada por los 
+licitadores en el momento en que se produzca el empate, y no con carácter previo 
+ 
+En el caso de que no se hubiese previsto de manera expresa el orden de prelación de criterios 
+de desempate en una licitación en concreto y se produzca un empate entre dos o más 
+proposiciones desde el punto de vista de los criterios que sirven de base para la adjudicación, 
+éste se resolverá mediante la aplicación de los siguientes criterios: 
+ 
+En primer lugar,  menor porcentaje de contratos temporales en la plantilla de cada una de las 
+empresas. 
+En segundo lugar, proposiciones presentadas por las empresas que, al vencimiento del plazo de 
+presentación de ofertas, incluyan medidas de carácter social y laboral que favorezcan la igualdad 
+de oportunidades entre mujeres y hombres. 
+En tercer lugar, proposiciones de empresas de inserción que cumplan con los requisitos 
+establecidos en la normativa vigente para tener esta consideración. 
+ 
+Si aún persistiera la igualdad entre las proposiciones, o si ninguna de las empresas tuviera 
+preferencia de adjudicación conforme al párrafo anterior, resultará adjudicataria aquélla que 
+obtenga una mayor puntuación en el criterio de adjudicación que tenga mayor peso en la 
+ponderación de los mismos. Y en el caso de que continuara la igualdad, por el orden de 
+importancia que se le haya atribuido a cada criterio.  
+ 
+La Universidad requerirá al licitador o licitadores que hayan presentado la oferta 
+económicamente más ventajosa para que, dentro del plazo de diez días hábiles, a contar desde 
+el siguiente a aquél en que hubiera recibido el requerimiento, presente la documentación que se 
+relaciona en el Modelo correspondiente.  
+ 
+De no cumplimentarse adecuadamente el requerimiento en el plazo señalado, se entenderá que 
+el licitador ha retirado su oferta, procediéndose a exigirle el importe del 3 por ciento del 
+presupuesto base de licitación, IVA excluido, en concepto de penalidad, que se hará efectivo en 
+primer lugar contra la garantía provisional, si se hubiera constituido, sin perjuicio de que La 
+
+--- P11 ---
+ 
+10 
+ 
+Universidad pueda iniciar por este motivo, el procedimiento para declarar la prohibición de 
+contratar. 
+ 
+En el supuesto señalado en el párrafo anterior, se procederá a recabar la misma documentación 
+al licitador siguiente, por el orden en que hayan quedado clasificadas las ofertas. 
+ 
+El requerimiento se efectuará a la dirección electrónica que el licitador haya designado al 
+presentar su proposición.  
+ 
+11. Adjudicación del contrato  
+ 
+La Universidad adjudicará el contrato dentro de los cinco días hábiles siguientes a la recepción 
+de la documentación requerida.  
+ 
+No podrá declararse desierta una licitación cuando exista alguna oferta o proposición que sea 
+admisible de acuerdo con los criterios que figuren en el pliego.  
+ 
+Si como consecuencia del contenido de la resolución de un recurso especial en materia de 
+contratación fuera preciso que el órgano de contratación acordase la adjudicación del contrato a 
+otro licitador, se concederá a este un plazo de diez días hábiles para que cumplimente los 
+trámites que resulten oportunos. 
+ 
+La resolución de adjudicación deberá ser motivada y se notificará a los candidatos y licitadores, 
+debiendo ser publicada en el perfil de contratante en el plazo de 15 días. 
+ 
+La notificación y la publicidad a que se refiere el apartado anterior deberán contener la 
+información necesaria que permita a los interesados en el procedimiento de adjudicación 
+interponer recurso suficientemente fundado contra la decisión de adjudicación, y entre ella en 
+todo caso deberá figurar la siguiente: 
+a) En relación con los candidatos descartados, la exposición resumida de las razones por las que 
+se haya desestimado su candidatura. 
+b) Con respecto a los licitadores excluidos del procedimiento de adjudicación, los motivos por los 
+que no se haya admitido su oferta, incluidos, los motivos de la decisión de no equivalencia o de 
+la decisión de que los suministros no se ajustan a los requisitos de rendimiento o a las 
+exigencias funcionales; y un desglose de las valoraciones asignadas a los distintos licitadores, 
+incluyendo al adjudicatario. 
+c) En todo caso, el nombre del adjudicatario, las características y ventajas de la proposición del 
+adjudicatario determinantes de que haya sido seleccionada la oferta de este con preferencia 
+respecto de las que hayan presentado los restantes licitadores cuy as ofertas hayan sido 
+admitida. 
+ 
+En la notificación se indicará el plazo en que debe procederse a la formalización del contrato. 
+ 
+La notificación se realizará por medios electrónicos  a la dirección electrónica que los licitadores 
+hubieran designado al presentar sus proposiciones. 
+ 
+En el caso en que el órgano de contratación desista del procedimiento de adjudicación o decida 
+no adjudicar o celebrar un contrato para el que se haya efectuado la correspondiente 
+
+--- P12 ---
+ 
+11 
+ 
+convocatoria, lo notificará a los candidatos o licitadores, informando también a la Comisión 
+Europea de esta decisión cuando el contrato haya sido anunciado en el «Diario Oficial de la 
+Unión Europea». 
+La decisión de no adjudicar o celebrar el contrato o el desistimiento del procedimiento podrá 
+acordarse por el órgano de contratación antes de la formalización. 
+ 
+Adjudicado el contrato y transcurridos dos meses desde la notificación de la resolución de 
+adjudicación sin que se haya interpuesto recurso, la documentación que acompaña a las 
+proposiciones quedará a disposición de los interesados. Si éstos no retiran su documentación 
+dentro del mes siguiente a la finalización del citado plazo, la Universidad no estará obligada a 
+seguirla custodiando.  
+ 
+12. Formalización del contrato. Publicidad. 
+ 
+El contrato deberá formalizarse en documento administrativo que se ajuste con exactitud a las 
+condiciones de la licitación, constituyendo dicho documento título suficiente para acceder a 
+cualquier registro público. No obstante, el contratista podrá solicitar que se eleve a escritura 
+pública, corriendo de su cargo los correspondientes gastos.  
+ 
+Si es susceptible de recurso especial en materia de contratación, la formalización del contrato no 
+podrá efectuarse antes de que transcurran quince días hábiles desde que se remita la 
+notificación de la adjudicación a los licitadores y candidatos. En los restantes casos, la 
+formalización del contrato deberá efectuarse no más tarde de los quince días hábiles siguientes 
+a aquel en que se realice la notificación de la adjudicación a los licitadores y candidatos 
+ 
+La Universidad requerirá al adjudicatario para que formalice el contrato en plazo no superior a 
+cinco días a contar desde el siguiente a aquel en que hubiera recibido el requerimiento, una vez 
+transcurrido el plazo previsto en el párrafo anterior sin que se hubiera interpuesto recurso que 
+lleve aparejada la suspensión de la formalización del contrato. 
+ 
+La formalización de los contratos deberá publicarse, junto con el correspondiente contrato, en un 
+plazo no superior a quince días tras su perfeccionamiento en el perfil de contratante. Cuando el 
+contrato esté sujeto a regulación armonizada, el anuncio de formalización deberá publicarse, 
+además, en el «Diario Oficial de la Unión Europea». 
+ 
+En los supuestos en que sea de aplicación el apartado 6º del artículo 159 LCSP, l a formalización 
+del contrato podrá efectuarse mediante la firma de aceptación por el contratista de la resolución 
+de adjudicación. 
+ 
+III. EJECUCIÓN DEL CONTRATO 
+ 
+13. Responsable del contrato.  
+ 
+La Universidad designará un responsable del contrato al que corresponderá , con independencia 
+de las funciones de la unidad encargada del seguimiento y ejecución ordinaria del contrato que 
+figure en los pliegos,  supervisar su ejecución y adoptar las decisiones y dictar las instrucciones 
+necesarias con el fin de asegurar la correcta realización de la prestación pactada.  
+ 
+
+--- P13 ---
+ 
+12 
+ 
+La Universidad ejercerá sus facultades de dictar las instrucciones oportunas para el adecuado 
+cumplimiento de lo convenido quedando constancia de las mismas de modo fehaciente.  
+  
+
+--- P14 ---
+ 
+13 
+ 
+ 
+14 Ejecución de los contratos y recepción del suministro. 
+El lugar de la entrega o ejecución será el establecido en el Anexo I.  
+ 
+La Universidad de Sevilla, en virtud del contrato adjudicado y durante el plazo de ejecución del 
+mismo, podrá obtener los suministros especificados y previstos en el Pliego de Prescripciones 
+Técnicas y en el presente Pliego a los precios señalados en las proposiciones de los licitadores, 
+según los modelos y marcas que se oferten.  
+ 
+A este respecto, el empresario podrá proponer a la Universidad, siempre por escrito, la 
+sustitución de alguno de los bienes contratados por otros que reúnan mejores cualidades o, en 
+general, cualquier otra mejora de las condiciones pactadas, siempre que no constituyan 
+prestaciones distintas del objeto del contrato. El empresario no tendrá derecho a compensación 
+de ninguna clase, sino únicamente al abono del precio estipulado en el contrato.  
+ 
+Cuando el suministro consista en la entrega de una pluralidad de bienes de forma sucesiva y por 
+precio unitario, la cuantía de los mismos estará subordinada a las necesidades de la 
+Universidad, sin que exista obligación de adquirir una cantidad mínima de unidades.  
+ 
+Si vigente el contrato, dejara de fabricarse algún artículo/producto de los ofertados por el 
+adjudicatario, éste propondrá a la Universidad de Sevilla la sustitución singular de aquél bien 
+que, de similares características, venga a reemplazarlo. 
+ 
+El acto formal de recepción se realizará tras el examen del material entregado conforme a la 
+oferta dentro del mes siguiente de haberse producido la entrega del objeto del contrato, pudiendo 
+someterlos a las pruebas, comprobaciones y análisis que la Universidad considere oportunas de 
+acuerdo con su naturaleza, estableciéndose la correspondiente acta de recepción que podrá ser 
+negativa o positiva. Será positiva cuando el objeto de recepción cumpla todos los requisitos 
+técnicos solicitados, siendo negativa en caso contrario. Si los bienes no se hallan en estado de 
+ser recibidos se hará constar así en el acta de recepción y se darán las instrucciones precisas y 
+plazo al contratista para que subsane los defectos observados o proceda a un nuevo suministro 
+de conformidad con lo pactado. En el caso de que los defectos no sean reparados, la 
+Universidad podrá acordar la resolución del contrato. 
+ 
+Se entenderá que el bien ha sido entregado cuando haya sido puesto en poder y posesión de la 
+Universidad. En el momento de la entrega, por el personal del servicio que corresponda, se 
+firmará el oportuno recibí o acuse de recibo sin que ello implique conformidad alguna, sino sólo 
+la constatación del hecho material de recepción de los artículos.  
+ 
+Si los bienes suministrados han de ser objeto de una posterior instalación por el mismo 
+empresario, de acuerdo con lo convenido en el contrato, la entrega no se entenderá realizada 
+hasta que no se hayan terminado de conformidad las obras accesorias correspondientes, con 
+arreglo a las características establecidas.  
+ 
+Los gastos originados por el transporte de los bienes y cualesquiera otros necesarios para la 
+efectividad de la entrega, serán de la exclusiva cuenta del adjudicatario.  
+ 
+
+--- P15 ---
+ 
+14 
+ 
+Cualquiera que sea el tipo de suministro, la ejecución del contrato se realizará a riesgo y ventura 
+del contratista y el adjudicatario no tendrá derecho a indemnización alguna por causas de 
+pérdidas, averías o perjuicios ocasionados en los bienes antes de su entrega a la Universidad, 
+salvo que ésta hubiera incurrido en mora al recibirlos.  
+ 
+Plazo de ejecución 
+El plazo de ejecución del contrato, así como los plazos parciales que en su caso pudieran 
+establecerse, serán los fijados en el Anexo I y comenzará a contar a partir del día siguiente de la 
+firma del contrato, o en la fecha que expresamente se especifique. 
+ 
+15. Plazo de garantía y responsabilidades  
+El plazo de garantía será el fijado en el del Anexo I. Los ofertantes podrán ampliar este plazo que 
+comenzará a contarse desde la fecha de entrega conforme del suministro.  
+ 
+La garantía responderá de los siguientes conceptos:  
+a) De la obligación de formalizar el contrato en plazo 
+b) De las penalidades impuestas al contratista conforme al artículo 192 LCSP.  
+c) De la correcta ejecución de las prestaciones contempladas en el contrato incluidas las mejoras 
+que ofertadas por el contratista hayan sido aceptadas por el órgano de contratación, de  los 
+gastos originados a la Administración por la demora del contratista en el cumplimiento de sus 
+obligaciones, y de los daños y perjuicios ocasionados a la misma con motivo de la ejecución del 
+contrato o por su incumplimiento, cuando no proceda su resolución. 
+d) De la incautación que puede decretarse en los casos de resolución del contrato, de a cuerdo 
+con lo que en él o en la LCSP esté establecido.  
+e) Además, responderá de la inexistencia de vicios o defectos de los bienes suministrados 
+durante el plazo de garantía que se haya previsto en el contrato.  
+ 
+Si durante el plazo de garantía se acreditara la existencia de vicios o defectos en el suministro, 
+tendrá derecho la Universidad a reclamar al empresario la reposición de los bienes inadecuados 
+o la reparación de los mismos si fuera suficiente a juicio de la Universidad.  
+ 
+Si la Universidad estimase durante el plazo de garantía que los bienes no son aptos para el fin 
+pretendido como consecuencia de los vicios o defectos observados en ellos e imputables al 
+contratista y exista la presunción de que la reposición o reparación de dichos bienes no serán 
+bastantes para lograr aquel fin podrá, antes de expirar dicho plazo, rechazar los bienes 
+dejándolos de cuenta del contratista y quedando exenta de la obligación de pago o teniendo 
+derecho, en su caso, a la recuperación del precio satisfecho.  
+ 
+Durante el plazo de garantía tendrá derecho el contratista a conocer y ser oído sobre la 
+aplicación de los bienes suministrados.  
+ 
+Transcurrido el plazo de garantía sin que la Universidad haya formalizado alguno de los reparos 
+anteriormente enumerados, el contratista quedará exento de responsabilidad por razón de los 
+bienes suministrados.  
+Se exceptúan del plazo de garantía aquellos contratos en los que por su naturaleza o 
+características no resulte necesario, lo cual deberá justificarse debidamente en el Anexo I  y en la 
+memoria. 
+ 
+
+--- P16 ---
+ 
+15 
+ 
+Cuando, como consecuencia de una modificación del contrato, experimente variación el precio 
+del mismo, deberá reajustarse la garantía, para que guarde la debida proporción con el nuevo 
+precio modificado, en el plazo de quince días contados desde la fecha en que se notifique al 
+empresario el acuerdo de modificación.  
+ 
+16. Pago del suministro  
+ 
+El adjudicatario tendrá derecho al abono del precio de los suministros efectivamente entregados 
+y formalmente recibidos, con arreglo a las condiciones establecidas en el contrato y en los 
+Pliegos, y en las condiciones que se señalan en el artículo 198 LCSP. 
+ 
+El pago del precio se realizará de una sola vez o parcialmente, expidiéndose por el contratista 
+las facturas correspondientes, previa comprobación de cantidades y calidades y recepción de 
+conformidad.  
+En aplicación de la Ley 25/2013, de 27 de diciembre, de impulso de la factura electrónica y 
+creación del registro contable de facturas en el Sector Público, el adjudicatario entregará las 
+facturas en el registro y con la codificación que se le indique en el Anexo I. 
+ 
+17. Otras obligaciones del contratista  
+ 
+El adjudicatario está obligado al cumplimiento de las disposiciones vigentes establecidas en el 
+derecho de la Unión Europea, el derecho nacional, los convenios colectivos o por las 
+disposiciones de derecho internacional medioambiental, social y laboral que vinculen al Estado  
+español en materia medioambiental, laboral, de seguridad social y de seguridad y salud laboral, 
+con respecto al personal que emplee en la fabricación, entrega, instalación o montaje del 
+suministro objeto del contrato. 
+ 
+Si así se prevé en el Anexo I, de conformidad con lo establecido en el art 24 de la LPRL y el RD 
+171/2004 de 30 de enero que lo desarrolla, relativo a la coordinación de actividades 
+empresariales, la empresa adjudicataria del presente contrato, con carácter previo al comienzo 
+de la actividad, estará obligada a aportar ante el Servicio de Prevención de la Universidad de 
+Sevilla el Anexo que se acompañe, así como la documentación en él relacionada.  
+ 
+El empresario para utilizar materiales, suministros, procedimientos y equipos en la ejecución del 
+objeto del contrato, deberá obtener las cesiones, permisos y autorizaciones necesarias de los 
+titulares de las patentes, modelos y marcas de fabricación y abonar las indemnizaciones que 
+pudieran corresponder por tales conceptos.  
+ 
+Los empresarios serán responsables de toda reclamación relativa a la propiedad comercial e 
+industrial y deberán indemnizar a la Universidad todos los daños y perjuicios que para la misma 
+puedan derivarse de la interposición de reclamaciones.  
+ 
+Será obligación del adjudicatario la obtención de cuantas licencias o autorizaciones 
+administrativas sean precisas, incluso para la importación, en su caso, de los bienes, correrá 
+siempre a cargo del adjudicatario, quien deberá pedirlas en su propio nombre.  
+ 
+En cualquier caso, el contratista indemnizará a la Universidad de Sevilla de toda cantidad que se 
+viese obligada a pagar por incumplimiento de las obligaciones consignadas en esta cláusula, 
+aunque ello le venga impuesto por resolución judicial o administrativa.  
+
+--- P17 ---
+ 
+16 
+ 
+ 
+Asimismo correrán de su cuenta los gastos de materiales, personal, instalaciones y asistencia 
+técnica en el periodo de garantía.  
+ 
+18. Condiciones especiales de ejecución  del contrato de carácter social, ético, 
+medioambiental o de otro orden. 
+ 
+En el Anexo I PCAP se podrán establecer condiciones especiales de ejecución  de carácter 
+social, ético, medioambiental o de otro orden  en relación con la ejecución del contrato, siempre 
+que estén vinculadas al objeto del contrato, en el sentido del artículo 145 LCSP, no sean directa 
+o indirectamente discriminatorias y sean compatibles con el derecho comunitario. 
+ 
+En todo caso, en el Anexo I PCAP se establecerá al menos una de las condiciones especiales de 
+ejecución de entre las que se relacionan a continuación, que podrán referirse, en especial, a 
+consideraciones económicas, relacionadas con la innovación, de tipo medioambiental o de tipo 
+social. 
+ 
+Tipo medioambiental que persigan: 
+• Reducción de las emisiones de gases de efecto invernadero. 
+• Mantenimiento o mejora de los valores medioambientales que puedan verse afectados 
+por la ejecución del contrato. 
+• Una gestión más sostenible del agua. 
+• El fomento del uso de las energías renovables. 
+• La promoción del reciclado de productos. 
+• El uso de envases reutilizables. 
+• El impulso de la entrega de productos a granel y la producción ecológica. 
+Tipo social o relativas al empleo con alguna de las siguientes finalidades: 
+• Hacer efectivos los derechos reconocidos de las personas con discapacidad. 
+• Contratar un número de personas con discapacidad superior al que exige la legislación 
+nacional. 
+• Promover el empleo de personas con especiales dificultades de inserción en el mercado 
+laboral, a través de Empresas de Inserción 
+• Eliminar las desigualdades entre el hombre y la mujer en dicho mercado, favoreciendo la 
+aplicación de medidas que fomenten la igualdad. 
+• Favorecer la mayor participación de la mujer en el mercado laboral y la conciliación del 
+trabajo y la vida familiar. 
+• Combatir el paro, en particular el juvenil, el que afecta a las mujeres y el de larga 
+duración. 
+• Favorecer la formación en el lugar de trabajo. 
+• Garantizar la seguridad y la protección de la salud en el lugar de trabajo y el 
+cumplimiento de los convenios colectivos sectoriales y territoriales aplicables. 
+• Medidas para prevenir la siniestralidad laboral. 
+
+--- P18 ---
+ 
+17 
+ 
+• Garantizar el respeto a los derechos laborales básicos a lo largo de la cadena de 
+producción mediante la exigencia del cumplimiento de las Convenciones fundamentales 
+de la Organización Internacional del Trabajo. 
+ 
+En el Anexo I PCAP se podrán establecer penalidades, para el caso de incumplimiento de estas 
+condiciones especiales de ejecución, o atribuirles el carácter de obligaciones contractuales 
+esenciales  
+ 
+Todas las condiciones especiales de ejecución que formen parte del contrato serán exigidas 
+igualmente a todos los subcontratistas que participen de la ejecución del mismo. 
+ 
+19. Cesión del contrato 
+ 
+Los derechos y obligaciones dimanantes del contrato podrán ser cedidos por el contratista a un 
+tercero siempre que las cualidades técnicas o personales del cedente no hayan sido razón 
+determinante de la adjudicación del contrato, y de la cesión no resulte una restricción efectiva de 
+la competencia en el mercado, de conformidad con las disposiciones del artículo 214 LCSP. 
+ 
+No podrá autorizarse la cesión a un tercero cuando esta suponga una alteración sustancial de 
+las características del contratista si estas constituyen un elemento esencial del contrato. 
+ 
+Para que los contratistas puedan ceder sus derechos y obligaciones a terceros, deberán 
+cumplimentar los siguientes requisitos: 
+a) Que el órgano de contratación autorice, de forma previa y expresa, la cesión.  
+b) Que el cedente tenga ejecutado al menos un 20 por 100 del importe del contrato  
+No será de aplicación este requisito si la cesión se produce encontrándose el contratista en 
+concurso aunque se haya abierto la fase de liquidación, o ha puesto en conocimiento del juzgado 
+competente para la declaración del concurso que ha iniciado negociaciones para alcanzar un 
+acuerdo de refinanciación, o para obtener adhesiones a una propuesta anticipada de convenio, 
+en los términos previstos en la legislación concursal. 
+c) Que el cesionario tenga capacidad para contratar con la Administración y la solvencia que 
+resulte exigible en función de la fase de ejecución del contrato y no estar incurso en una causa 
+de prohibición de contratar. 
+d) Que la cesión se formalice, entre el adjudicatario y el cesionario, en escritura pública. 
+ 
+El cesionario quedará subrogado en todos los derechos y obligaciones que corresponderían al 
+cedente. 
+ 
+20. Subcontratación. 
+El contratista podrá concertar con terceros la realización parcial de la prestación con sujeción a 
+lo que dispongan los pliegos y el contrato, salvo que conforme a lo establecido en el artículo 215 
+LCSP, la prestación o parte de la misma haya de ser ejecutada directamente por el primero. 
+ 
+La celebración de los subcontratos estará sometida al cumplimiento de los requisitos  
+establecidos por el artículo 215 LCSP: 
+ 
+
+--- P19 ---
+ 
+18 
+ 
+La infracción de las condiciones legalmente establecidas para proceder a la subcontratación, así 
+como la falta de acreditación de la aptitud del subcontratista o de las circunstancias 
+determinantes de la situación de emergencia o de las que hacen urgente la subcontratación, 
+tendrá, en función de la repercusión en la ejecución del contrato, alguna de las siguientes 
+consecuencias: 
+a) La imposición al contratista de una penalidad de hasta un 50 por 100 del importe del 
+subcontrato. 
+b) La resolución d el contrato, siempre y cuando se hubiera constituido expresamente obligación 
+esencial del contrato. 
+ 
+Los subcontratistas quedarán obligados solo ante el contratista principal que asumirá, por tanto, 
+la total responsabilidad de la ejecución del contrato frente a la Administración, con arreglo 
+estricto a los pliegos de cláusulas administrativas particulares o documento descriptivo, y a los 
+términos del contrato. 
+El conocimiento que tenga la Administración de los subcontratos celebrados no alterará la 
+responsabilidad exclusiva del contratista principal. 
+ 
+Los subcontratistas no tendrán acción directa frente a la Universidad por las obligaciones 
+contraídas con ellos por el contratista como consecuencia de la ejecución del contrato principal y 
+de los subcontratos. 
+ 
+21. Penalidades y causas de resolución del contrato.  
+ 
+La empresa adjudicataria está obligada a cumplir el plazo total y los plazos parciales, en su caso, 
+para la prestación del suministro. 
+ 
+La constitución en mora del contratista no precisará intimación previa por parte de la 
+Universidad.  
+ 
+Cuando el contratista, por causas imputables al mismo, hubiese incurrido en demora respecto al 
+cumplimiento del plazo total, la Universidad de Sevilla podrá optar indistintamente por la 
+resolución del contrato o por la imposición de las penalidades  diarias en la proporción de 0,6 0 
+euros por cada 1000 euros del precio del contrato IVA excluido. 
+ 
+Los importes de las penalidades por demora se harán efectivos mediante deducción de los 
+mismos en los documentos de pago al contratista o la garantía responderá de la efectividad de 
+aquéllas, de acuerdo con lo establecido en el artículo 110 LCSP. En caso de que se hagan 
+efectivas sobre la garantía las penalidades o indemnizaciones exigibles al adjudicatario, este 
+deberá reponer o ampliar aquélla, en la cuantía que corresponda, en el plazo de quince días 
+desde la ejecución, incurriendo en caso contrario en causa de resolución.  
+ 
+La aplicación y el pago de estas penalidades no excluyen la indemnización a que la 
+Administración pueda tener derecho por daños y perjuicios ocasionados con motivo del retraso 
+imputable al contratista.  
+ 
+Las causas de resolución del contrato, además de las establecidas en el presente Pliego, serán 
+las previstas en los artículos 211 y 306 LCSP. Para la aplicación de las causas de resolución se 
+estará a lo dispuesto en el artículo 212 LCSP. En cuanto a los efectos de la resolución, se estará 
+a lo previsto en los artículos 213 y 307 del referido texto.  
+
+--- P20 ---
+ 
+19 
+ 
+ 
+22. Prerrogativas de la administración y recursos procedentes  
+ 
+Dentro de los límites y con sujeción a los requisitos señalados en la normativa vigente de 
+contratación administrativa, el órgano de contratación ostenta la prerrogativa de interpretar los 
+contratos administrativos, resolver las dudas que ofrezca su cumplimiento, modificarlos por 
+razones de interés público, acordar su resolución y determinar los efectos de ésta, dentro de los 
+límites y con sujeción a los requisitos y efectos señalados en el LCSP y sus disposiciones de 
+desarrollo.  
+ 
+Los acuerdos que dicte el órgano de contratación, previo informe del Gabinete Jurídico, en el 
+ejercicio de sus prerrogativas de interpretación y resolución, serán inmediatamente ejecutivos y 
+pondrán fin a la vía administrativa, pudiéndose interponer contra los mismos recurso de 
+reposición con carácter potestativo o bien directamente recurso contencioso-administrativo. 
+ 
+Contra los acuerdos de modificación de los contratos, se podrá interponer, según los casos, el 
+siguiente recurso: 
+• Especial en materia de contratación, si su valor estimado es superior a 100.000 euros y 
+la causa de impugnación es el incumplimiento de lo establecido en los artículos 204 y 
+205 LCSP  con carácter potestativo, o bien, directamente  recurso contencioso 
+administrativo. 
+• Recurso de reposición con carácter potestativo o bien directamente  recurso contencioso 
+administrativo en el resto de supuestos. 
+ 
+23. Recurso especial en materia de contratación  
+ 
+De conformidad con lo dispuesto por el artículo 44 LCSP, s erán susceptibles de recurso especial 
+en materia de contratación , cuando el contrato tenga un valor estimado superior a 100.000 
+euros, los actos y decisiones siguientes: 
+ 
+a) Los anuncios de licitación, los pliegos y los documentos contractuales que 
+establezcan las condiciones que deban regir la contratación. 
+b) Los actos de trámite adoptados en el procedimiento de adjudicación, siempre que 
+estos decidan directa o indirectamente sobre la adjudicación, determinen la imposibilidad 
+de continuar el procedimiento o produzcan indefensión o perjuicio irreparable a derechos 
+o intereses legítimos. En todo caso se considerará que concurren las circunstancias 
+anteriores en los actos de la mesa o del órgano de contratación por los que se acuerde 
+la admisión o inadmisión de candidatos o licitadores, o la admisión o exclusión de 
+ofertas, incluidas las ofertas que sean excluidas por resultar anormalmente bajas como 
+consecuencia de la aplicación del artículo 149 LCSP. 
+c) Los acuerdos de adjudicación. 
+d) Las modificaciones basadas en el incumplimiento de lo establecido en los artículos 
+204 y 205 LCSP, por entender que la modificación debió ser objeto de una nueva 
+adjudicación. 
+ 
+Los defectos de tramitación que afecten a actos distintos de los mencionados podrán ser puestos 
+de manifiesto por los interesados al órgano al que corresponda la instrucción del expediente o al 
+órgano de contratación, a efectos de su corrección con arreglo a derecho, y sin perjuicio de que 
+
+--- P21 ---
+ 
+20 
+ 
+las irregularidades que les afecten puedan ser alegadas por los interesados al recurrir el acto de 
+adjudicación. 
+ 
+La tramitación del citado recurso se ajustará a lo dispuesto en el artículo 44 y siguientes LCSP.  
+ 
+El Tribunal Administrativo de Recursos Contractuales de Andalucía tiene atribuida la 
+competencia para el conocimiento de los recursos especiales que se planteen contra los actos 
+de materia contractual que dicten por el órgano de contratación de la Universidad de Sevilla, en 
+virtud del convenio suscrito el 2 de junio de 2022. 
+ 
+https://www.juntadeandalucia.es/organismos/tarc/servicios/procedimientos/detalle/10136.html 
+ 
+Contra la resolución del recurso solo procederá la interposición de recurso contencioso - 
+administrativo conforme a la Ley reguladora de dicha jurisdicción.  
+24. Confidencialidad y Protección de datos de carácter personal. 
+El contratista deberá respetar el carácter confidencial de aquella información a la que tenga 
+acceso con ocasión de la ejecución del contrato a la que se le hubiese dado el referido carácter 
+en los pliegos o en el contrato, o que por su propia naturaleza deba ser tratada como tal. Este 
+deber se mantendrá, con la salvedad referida a los datos de carácter personal a que se refiere el 
+párrafo siguiente, durante un plazo de cinco años desde el conocimiento de esa información, 
+salvo que en el pliego de prescripciones técnicas o el contrato establezcan un plazo mayor que, 
+en todo caso, deberá ser definido y limitado en el tiempo.  
+Si el contrato adjudicado implica el tratamiento de datos de carácter personal se deberá respetar 
+en su integridad el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de 
+abril de 2016 relativo a la protección de las personas físicas en lo que respecta al tratamiento de 
+datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 
+95/46/CE (RGPD), y la Ley Orgánica 3/2018 de 5 de diciembre, de Protección de datos 
+Personales y Garantía de Derechos Digitales ( LOPD y GDD).  
+En el caso que la contratación implique un tratamiento de datos personales por cuenta del 
+contratista, éste tendrá la consideración de Encargado del Tratamiento, y la entidad contratante 
+(Universidad de Sevilla) la consideración de Responsable del Tratamiento, tal como establece la 
+DA 25.2 de LCSP, el RGPD y la LOPD y GDD.  
+La relación entre el Responsable y el Encargado, debe establecerse a través de un contrato o de 
+un acto jurídico similar que los vincule, que conste por escrito, y que ha de cumplir con lo 
+establecido en el RGPD y la LOPDP y GDD, y más concretamente con el contenido del art. 28 
+del RGPD, para ello se deberá suscribir el Acuerdo de confidencialidad que figura como Anexo a 
+este PCAP 
+ 
+Febrero 2025 
+ 
+El presente pliego ha sido informado favorablemente por el Gabinete Jurídico de la Universidad 
+de Sevilla, con fecha 20 de febrero de 2025 
+ 

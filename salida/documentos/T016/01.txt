@@ -1,0 +1,3842 @@
+--- P1 ---
+   Pàgina 1 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ 
+PLEC DE CLÀUSULES ADMINISTRATIVES PARTICULARS 
+ 
+CONTRACTE DE SERVEI d’oficina tècnica especialitzada en la planificació, coordinació i 
+seguiment de projectes web, aplicacions i altres serveis digitals adreçats a la 
+ciutadania, i suport a la definició de solucions tecnològiques en l’àmbit digital , amb 
+mesures de contractació pública sostenible 
+ 
+TRAMITACIÓ ORDINÀRIA  
+ 
+PROCEDIMENT D'ADJUDICACIÓ: OBERT (article 156 LCSP) 
+ 
+ 
+ 
+Codi de contracte 006_26001719 
+Objecte del contracte 
+Servei d’oficina tècnica especialitzada en la planificació, 
+coordinació i seguiment de projectes web, aplicacions i altres 
+serveis digitals adreçats a la ciutadania, i suport a la definició de 
+solucions tecnològiques en l’àmbit digital 
+Codi CPV 
+72220000-3 Serveis de 
+consultoria en sistemes i 
+consultoria tècnic 
+Import PBL 
+(amb IVA) 70.124,10 euros 
+Import PBL 
+(sense IVA) 57.953,80 euros 
+Tipificació del contracte Serveis 
+Òrgan de contractació Gerència de l’ICUB 
+Departament econòmic Projectes estratègics - Sistemes 
+Òrgan destinatari Projectes estratègics - Sistemes 
+ 
+*Aquestes dades han de constar en totes les factures presentades per la contractista 
+ 
+ 
+  
+
+--- P2 ---
+   Pàgina 2 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ÍNDEX 
+1. Objecte i règim jurídic ........................................................................................ 3 
+2. Pressupost base de licitació i valor estimat del contracte ................................... 4 
+3. Durada del contracte .......................................................................................... 7 
+4. Òrgan de contractació i perfil de contractant ...................................................... 7 
+5. Expedient de contractació i procediment d'adjudicació ...................................... 7 
+6. Publicitat de la licitació ...................................................................................... 7 
+7. Requisits de capacitat i solvència de les licitadores ............................................ 8 
+8. Documentació que han de presentar les licitadores ...........................................10 
+9. Termini per a la presentació electrònica de la documentació i de les ofertes .....13 
+10. Criteris de valoració de les ofertes ....................................................................17 
+11. Mesa de contractació .........................................................................................24 
+12. Obertura de les proposicions .............................................................................24 
+13. Adjudicació del contracte i documentació a presentar per l’adjudicació ............24 
+14. Garantia ............................................................................................................27 
+15. Notificació de l’adjudicació i formalització del contracte ...................................27 
+16. Execució del contracte .......................................................................................28 
+17. Abonaments a la contractista ............................................................................28 
+18. Revisió de preus ................................................................................................29 
+19. Responsable del contracte .................................................................................29 
+20. Condicions especials i generals d’execució i obligacions de la contractista  .......30 
+21. Modificació del contracte ...................................................................................34 
+22. Recepció i termini de garantia ...........................................................................34 
+23. Subcontractació .................................................................................................35 
+24. Cessió del contracte ..........................................................................................36 
+25. Demora en les prestacions ................................................................................36 
+26. Responsabilitat en l’execució del contracte .......................................................36 
+27. Resolució del contracte .....................................................................................39 
+28. Recursos legals de les licitadores ......................................................................39 
+29. Transparència, integritat i conflicte d’interessos ...............................................40 
+ANNEX I. Declaració responsable complementària al DEUC .......................................43 
+ANNEX II. Declaració responsable constitució en UTE ...............................................46 
+ANNEX III. Declaració responsable d’empreses pertanyents a un mateix grup 
+empresarial .......................................................................................................47 
+ANNEX IV. Autorització per consultar les dades a l’AEAT i a la TGSS .........................48 
+ANNEX V. Oferta econòmica i criteris de valoració automàtica .................................48 
+ANNEX VI.  Seguretat i sistemes d’informació  ..........................................................51 
+ 
+
+--- P3 ---
+   Pàgina 3 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+1. Objecte i règim jurídic 
+ 
+1.1. OBJECTE DEL CONTRACTE 
+ 
+1.1.1. L’objecte del contracte és l’ execució de les prestacions que es detallen en el Plec de 
+Prescripcions Tècniques (d’ara endavant, PPT). Les prestacions consisteixen en el servei 
+d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment 
+dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per 
+aportar capacitat d’anàlisi i suport tècnic en la definició de solu cions tecnològiques en 
+l’àmbit digital.  
+ 
+El servei inclou la coordinació global dels projectes web desenvolupats en el si de l’ICUB, 
+la implantació de mecanismes estructurats de seguiment i control, així com el suport 
+tècnic en la definició i validació de solucions tecnològiques, sempre en coordinació amb 
+els equips interns de l’Institut i amb els serveis municipals competents.  
+ 
+Així mateix, el contracte comprèn la coordinació específica de projectes de major 
+complexitat o rellevància, així com la gestió i seguiment simultani de diversos projectes 
+web, garantint la seva correcta execució, la coherència tècnica entre ells i la seva  
+alineació amb els criteris tecnològics i de comunicació establerts per l’Ajuntament de 
+Barcelona. 
+ 
+El servei es configura com un suport especialitzat a les funcions pròpies dels equips 
+interns de l’ICUB, sense incloure en cap cas la realització directa de desenvolupaments 
+tecnològics, i amb l’objectiu de reforçar el model de gestió dels projectes digita ls 
+mitjançant l’aportació de capacitat tècnica i de coordinació. 
+ 
+1.1.2. Aquest objecte respon a les necessitats de l’ ICUB i es determinarà i concretarà a partir 
+de les propostes d’execució plantejades en l’oferta seleccionada com a guanyadora 
+conjuntament amb el PPT. 
+ 
+1.1.3. En l’objecte del contracte s’incorporen les mesures de contractació pública sostenible 
+següents: 
+ 
+• Pagament del preu a les empreses subcontractades. 
+• Acreditació de pagament en termini a les empreses subcontractades 
+• Manteniment de les condicions laborals de les persones que executen el contracte 
+durant tot el període contractual. 
+• Comunicació inclusiva. 
+• Recollida de dades desagregades per sexe. 
+• Conciliació corresponsable del temps laboral, familiar i personal. 
+• Accessibilitat universal.  
+ 
+1.1.4. D’acord amb l’article 99.3 de la LCSP, l’objecte del contracte no s’ha dividit en lots  
+amb la motivació que s’ha expressat en l’informe de necessitat que es troba en 
+l’expedient. 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- P4 ---
+   Pàgina 4 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+1.2. RÈGIM JURÍDIC 
+ 
+1.2.1. El contracte es tipifica com a contracte administratiu de serveis  i es subjecta a 
+aquest plec, el PPT i documentació complementària i annexa i a les regulacions de la llei 
+9/2017, de 8 de novembre, de Contractes del Sector Públic (LCSP) i la normativa de 
+desenvolupament. 
+ 
+Atenent el VEC d’aquest contracte es considera sotmès a regulació harmonitzada tot 
+d’acord amb la previsió dels articles 19 i 22 LCSP. 
+ 
+1.2.2. Aquest contracte es regula, si conté mesures de contractació pública sostenible, pels 
+Decret d’alcaldia de 24 d’abril de 2017 sobre la contractació pública sostenible i el Decret 
+d’Alcaldia de 19 de maig de 2016, pel qual es reconeix clàusula essencial dels contractes 
+públics municipals que les empreses licitadores, contractistes o subcontractistes, o 
+empreses filials o empreses interposades no tenen relació econòmica ni financera il·legal 
+amb un país considerat paradís fiscal. 
+ 
+1.2.3. A més de la normativa general indicada en aquest Plec, el present contracte queda 
+subjecte al Reial decret 311/2022, de 3 de maig, pel qual es regula l’Esquema Nacional 
+de Seguretat (ENS). Els plecs de prescripcions administratives i tècniques incorporaran  
+els requisits necessaris per assegurar la conformitat amb l’ENS dels sistemes 
+d’informació que sustenten els serveis objecte d’aquest contracte, incloent, si escau, la 
+presentació de les corresponents declaracions o certificacions de conformitat i l’extensió 
+d’aquestes obligacions a la cadena de subministrament. 
+ 
+ 
+2. Pressupost base de licitació i valor estimat del contracte 
+ 
+2.1. PRESSUPOST BASE DE LICITACIÓ 
+ 
+2.1.1. D’acord amb la previsió de l’article 100 LCSP, el PBL, calculat en base a preus de mercat, 
+és de  70.124,10 euros (IVA inclòs), amb el desglossament següent:  
+ 
+• 57.953,80 euros, pressupost net  
+• 12.170,30 euros en concepte d’IVA al tipus del 21% 
+ 
+2.1.2. La quantia d'aquest contracte es determina en funció de preus unitaris. 
+ 
+Els preus unitaris màxims aplicables al contracte, que els licitadors no podran excedir en 
+les seves ofertes, són els següents:  
+ 
+• Preu hora enginyer sènior / coordinador: 66,44 €  
+• Preu hora enginyer junior: 27,18 €  
+ 
+Els preus unitaris es desglossen de la manera següent:   
+ 
+ 
+ 
+ 
+ 
+
+--- P5 ---
+   Pàgina 5 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Perfil Hores 
+anuals 
+Preu 
+hora 
+net 
+Seguretat 
+Social 
+Despesa 
+tecnològica 
+Despeses 
+generals 
+Benefici 
+industrial 
+Preu 
+hora 
+Enginyer 
+sènior 
+545 44,00 € 14,08 € 2,20 € 3,52 € 2,64 € 66,44 € 
+Enginyer 
+junior 
+800 18,00 € 576 € 0,90 € 1,44 € 1,04 € 27,18 € 
+ 
+ 
+2.1.3. D’acord amb la previsió de la disposició addicional 33a LCSP, la quantia del pressupost 
+base es considera estimativa i té el caràcter de pressupost màxim i limitatiu d'aquest 
+contracte condicionat a la quantitat de serveis que efectivament realitzi l’empresa 
+contractista aplicant els corresponents preus unitaris. 
+ 
+L’Ajuntament no resta obligat a exhaurir el pressupost en atenció a que el preu final es 
+determina en funció de les necessitats de l’Administració i aplicant els preus unitaris 
+corresponents. 
+ 
+2.1.4. Aquest pressupost màxim inclou la totalitat dels costos derivats de l’execució de l'objecte 
+del contracte, amb càrrec al/als pressupost/os i l ’/es aplicació/ns pressupostàr ia/es 
+següent/s: 
+ 
+Any Econòmic Programa Orgànic Import net Tipus 
+IVA 
+Import 
+IVA Import total 
+2027 21601 33011 1623 57.953,80 € 21% 12.170,30€ 70.124,10 € 
+Total    57.953,80 € 21% 12.170,30€ 70.124,10 € 
+ 
+2.1.5. El pressupost del contracte , que s’ha calculat d’acord amb els preus de mercat, es 
+desglossa de la següent forma:  
+ 
+ 
+Costos directes 
+Costos salarials  38.380,00 €  
+Seguretat social (32%)  12.281,60 €  
+Despesa tecnològica  1.919,00 €  
+Total costos directes 52.580,60 €  
+Costos indirectes 
+Despeses generals d’estructura (8%)  3.070,40 €  
+Total costos (directes + indirectes) 55.651,00 € 
+Benefici industrial 
+Benefici industrial (6%)  2.302,80 € 
+Total (CD + CI + BI) 57.953,80 € 
+ 
+ 
+L’estimació dels costos salarials s’ha calculat prenent com a referència el Conveni 
+sectorial de XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de 
+la información y estudios de mercado y de la opinión pública, publicat en al BOE el 1 6 
+d’abril de 2025 i de la revisió salarial realitzada el 2026, publicada al BOE el 24 d’abril 
+de 2026.  
+ 
+
+--- P6 ---
+   Pàgina 6 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+En el sector de la consultoria TIC i amb personal amb experiència com la que es precisa 
+en el present contracte, els preus de mercat solen ser superiors als preus de conveni. 
+Per aquest motiu, per l’establiment del preu de licitació s’ha pres com a referent la 
+següent font d’informació:   
+ 
+Font: Guía del Mercado Laboral 202. Hays Recruiting Experts Worlwide.   
+ 
+Específicament, s’ha establert un valor representatiu dels referenciats per les següents 
+categories professionals.  
+  
+Els costos salarials s’han calculat a partir d’una plantilla de persones treballadores que 
+ha d’executar el contracte amb les categories professionals i nombre de persones 
+següents, segons s’especifica en les Clàusules 4.1, 4.2 i 4.3 del PPT: 
+   
+  
+Categoria professional Retribució salarial Nº persones 
+Enginyer sènior  36.209,80 €  1  
+Enginyer junior  21.744,00 €  1  
+ 
+Inclou els costos de la Seguretat Social (32% sobre el salari brut)   
+ 
+ 
+2.1.6. Atès que el contracte es tramita en exercici anterior al de l'inici de l'execució, se'n sotmet 
+l'adjudicació a la condició suspensiva d'existència de crèdit adequat i suficient per finançar 
+les obligacions derivades d'aquest contracte a l'exercici corresponent. 
+ 
+ 
+2.2. VALOR ESTIMAT DEL CONTRACTE  
+ 
+El VEC és de 278.178,24 euros (IVA exclòs). Aquesta xifra inclou l’import total que pot 
+ser retribuït a la contractista, incloent-hi possibles pròrrogues, tot d’acord la previsió de 
+l’article 101 LCSP. 
+ 
+Any VEC prestació VEC pròrrogues 
+VE 
+modificacions 
+previstes 
+(20%) 
+TOTAL VEC 
+2027     57.953,80 € - 11.590,76 €  69.544,56 €  
+2028 -  57.953,80 € 11.590,76 €  69.544,56 €  
+2029 - 57.953,80 € 11.590,76 €  69.544,56 €  
+2030 -  57.953,80 € 11.590,76 €  69.544,56 €  
+TOTAL 57.953,80 €  173.861,40 € 46.363,04 €  278.178,24 €  
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- P7 ---
+   Pàgina 7 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+3. Durada del contracte 
+ 
+3.1. La durada del contracte serà d ’1 any comptador a partir del dia 1 de gener de 2027 o del 
+dia indicat a l’acta d’inici, si és posterior. 
+ 
+Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals. 
+ 
+3.2. La durada del contracte es podrà prorrogar per acord de l’òrgan de contractació. La o les 
+pròrrogues podran ser de fins a 3 anys. Atenent la previsió de l’article 29.2 LCSP, la 
+pròrroga serà obligatòria per a l’empresa si l’avís de pròrroga es comunica com a mínim 
+amb dos mesos d’anticipació a la data de finalització del contracte o de la pròrroga 
+corresponent. 
+ 
+3.3. Pot prorrogar-se el contracte fins a 9 mesos quan al venciment no s’hagi formalitzat el nou 
+contracte que garanteixi la continuïtat de la prestació que ha d’efectuar la contractista per 
+incidències resultants d’esdeveniments imprevisibles per a l’òrgan de contractació i 
+produïdes en el procediment d’adjudicació i hi hagi raons d’interès públic per no interrompre 
+la prestació, sempre que l’anunci de licitació del nou contracte s’hagi publicat amb una 
+antelació mínima de tres mesos respecte de la data de finalització del contracte originari 
+ 
+ 
+4. Òrgan de contractació i perfil de contractant 
+ 
+4.1. L’òrgan de contractació és la Gerència de l’Institut de Cultura de Barcelona , per delegació 
+de la Presidència de l’ICUB de data 13 de desembre de 2024, i la persona interlocutora per 
+aquest contracte és el Sr . Manel Carrere  Navarro, cap del departament de Sistemes i 
+Recursos Externs de l’ICUB, amb adreça electrònica mcarrere@bcn.cat 
+ 
+4.2. El perfil de contractant es troba allotjat en la Plataforma de Serveis de Contractació Pública 
+de la Generalitat de Catalunya: 
+https://contractaciopublica.cat/ca/perfils-contractant/detall/BCNAjt?categoria=0 
+ 
+ 
+5. Expedient de contractació i procediment d'adjudicació 
+ 
+5.1. L'expedient de contractació és objecte de tramitació ordinària. 
+ 
+5.2. El procediment d’adjudicació és el procediment obert previst a l’article 15 6 de la LCSP 
+amb diversos criteris d’adjudicació. 
+ 
+ 
+6. Publicitat de la licitació 
+ 
+Es remetrà anunci de la licitació a l’Oficina de Publicacions de la Unió Europea als efectes 
+de la publicació en el Diari Oficial de la Unió Europea (DOUE)  i es publicarà anunci en el 
+perfil de contractant. 
+ 
+En  cas de discrepàncies entre la data i hora límit per presentar ofertes indicat a  l'anunci 
+de licitació publicat al DOUE i l'anunci publicat al perfil de contractant,  prevaldrà el que 
+indiqui el DOUE. 
+
+--- P8 ---
+   Pàgina 8 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+7. Requisits de capacitat i solvència de les licitadores 
+ 
+7.1. Estan capacitades per contractar les persones físiques o jurídiques, espanyoles o 
+estrangeres, que tenen plena capacitat d'obrar i que no es troben en cap dels supòsits 
+d'incapacitat o prohibicions de contractar determinats a la legislació vigent, tot d'ac ord 
+amb les previsions dels articles 65 i 71 LCSP.  
+ 
+7.2. L’incompliment per les licitadores de les regles de conducta definides en la Clàusula 30 
+d’aquest plec pot derivar en causa de prohibició de contractar quan concorren els requisits 
+de l’article 71 LCSP. 
+ 
+7.3. D’acord amb la previsió dels articles 65 i 66 LCSP, l'activitat de les licitadores que siguin 
+persones jurídiques ha de tenir relació amb l'objecte del contracte, segons resulti dels 
+seus respectius estatuts o regles fundacionals. 
+ 
+7.4. Les licitadores han de disposar d'una organització amb elements suficients per a la deguda 
+execució del contracte. 
+ 
+7.5. Per acreditar la seva capacitat d’obrar, les empreses licitadores espanyoles hauran 
+d’aportar la documentació establerta a l’article 84.1 LCSP o estar inscrites al Registre 
+Electrònic d’Empreses Licitadores i Classificades (d’ara endavant, RELIC) de la Generalitat 
+de Catalunya, en un registre oficial de licitadores de qualsevol Comunitat Autònoma, o en 
+el Registre Oficial de Licitadors i Empreses Classificades del Sector públic (d’ara endavant, 
+ROLECE). 
+ 
+D’acord amb l’article 84.2 LCSP, p er acreditar la seva capacitat d’obrar, les empreses 
+licitadores no espanyoles que siguin nacionals d’Estats membres de la Unió Europea o 
+d’Estats signataris de l’Acord sobre l’Espai Econòmic Europeu  (Islàndia, Liechtenstein i 
+Noruega) han de presentar una declaració jurada o un certificat en els termes que 
+s’estableixen reglamentàriament. La resta de les empreses licitadores estrangeres han 
+d’acreditar la seva capacitat d’obrar amb un informe de la Missió Diplomàtica d’Espanya 
+en l’Est at corresponen o de l’Oficina Consultar de l’àmbit territorial del domicili de 
+l’empresa, tal com estableix l’article 84.3 LCSP.  
+ 
+7.6. Mesura social. No operar il·legalment en paradisos fiscals . En aplicació del Decret 
+d’Alcaldia de 19 de maig de 2016, les empreses licitadores, contractistes o 
+subcontractistes o empreses filials o empreses interposades que participin en l’execució 
+d’aquest contracte públic, no poden realitzar operacions financeres  en paradisos fiscals -
+segons la llista de països elaborada per les Institucions Europees o avalada per aquestes 
+o, en el seu defecte, per l'Estat espanyol-, o fora d'ells, que siguin considerades delictives, 
+en els termes legalment establerts com ara delictes de blanqueig de capitals, frau fiscal o 
+contra la Hisenda Pública. 
+ 
+7.7. Aquest contracte pot ésser adjudicat a una UTE constituïda temporalment a aquest efecte. 
+Les UTE han d’acreditar la solvència exigida en aquest plec conforme a les prescripcions 
+legals i reglamentàries vigents, tal com estableix l’article 69 LCSP. 
+ 
+7.8. D’acord amb l’article 92 LCSP, en relació amb els articles 87 a 90 LCSP, les empreses 
+licitadores que comptin amb classificació empresarial en el grup i/o subgrup que es 
+correspon amb les pre stacions objecte del contracte  poden acreditar la seva solvència 
+indistintament mitjançant la seva classificació o bé acreditant el compliment dels requisits 
+específics recollits en el present plec. 
+
+--- P9 ---
+   Pàgina 9 de 59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ 
+7.9. Per acreditar la solvència mitjançant la classificació empresarial es requereix disposar de 
+la classificació adequada.  
+ 
+7.10. Per acreditar la solvència sense l’aportació de la referida classificació empresarial es 
+requereix acreditar el compliment dels requisits mínims següents:  
+ 
+7.10.1. SOLVÈNCIA ECONÒMICA I FINANCERA 
+ 
+D’acord amb la previsió de l’article 87.1.a) LCSP, el volum anual de negocis en l’àmbit 
+d’aquest contracte referit al millor exercici dels tres últims exercicis disponibles en funció 
+de les dates de constitució o d’inici d’activitats de l’empresari i de presentació de les 
+ofertes ha de ser d’import igual o superior a 417.267,36 euros. Quan la data de 
+constitució de l’empresa o d’inici d’activitat sigui inferior a un any comptat fins a la data 
+final de presentació de proposicions el requeriment s’entendrà proporcional al període.  
+ 
+7.10.2. SOLVÈNCIA TÈCNICA O PROFESSIONAL 
+ 
+D’acord amb l’article 90.1.a) LCSP, l’import anual, sense incloure els impostos, executat 
+durant l’any de superior execució en el decurs dels últims tres anys en serveis o treballs 
+de naturalesa igual o similar que els que constitueixen l’objecte d’aquest co ntracte ha 
+de ser com a mínim de 333.813,89 euros. 
+ 
+El criteri de correspondència entre els serveis executats per la licitadora i els que 
+constitueixen l’objecte del contracte és la pertinença al mateix subgrup  de classificació 
+CPV 72220000-3 - Serveis de consultoria en sistemes i consultoria tècnica, o en serveis 
+de naturalesa equivalent . S’entendran com a serveis de naturalesa equivalent aquells 
+que tinguin com a objecte principal la prestació de serveis d’oficina tècnica, consultoria 
+tecnològica, governança TIC, coordinació o direcció de projectes digitals, anàlisi i 
+definició de requeriments, suport a la definició de solucions tecnològiques, planificació i 
+supervisió de programes de transformació digital o altres serveis de consultoria i 
+coordinació tècnica vinculats a projectes tecnològics. 
+ 
+7.10.3. D’acord amb l’article 90.1.b) LCSP , el personal tècnic, integrat o no en l’empresa, 
+participant en el contracte, especialment les persones encarregades del control de 
+qualitat, han de tenir els títols o acreditacions acadèmics o professionals següents:  
+ 
+• Perfil d’enginyer sènior / coordinador: 
+o Titulació universitària oficial en l’àmbit de l’enginyeria, informàtica, 
+telecomunicacions o disciplines equivalents relacionades amb les enginyeries 
+vinculades a tecnologies de la informació i la comunicació.  
+o 5 anys d’experiència laboral en l’àmbit de la informàtica  
+o Formació acreditable en sistemes de gestió de continguts Drupal (versió 10 o 
+superior), amb una durada mínima de 40 hores de forma individual o agregada.  
+o Experiència acreditada en la gestió i coordinació de projectes digitals o 
+tecnològics.  
+o Experiència en entorns de treball amb múltiples agents (equips interns, proveïdors 
+externs i administració pública)  
+ 
+ 
+ 
+ 
+
+--- P10 ---
+   Pàgina 10 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+• Perfil d’enginyer júnior: 
+o Titulació universitària oficial en l’àmbit de l’enginyeria, informàtica, 
+telecomunicacions o disciplines equivalents relacionades amb les tecnologies de la 
+informació i la comunicació.  
+o 2 anys d’experiència laboral en l’àmbit de la informàtica.  
+o Formació acreditable en sistemes de gestió de continguts Drupal (versió 10 o 
+superior), amb una durada mínima de 40 hores.  
+o Coneixements en entorns de desenvolupament i gestió de projectes digital  
+ 
+7.10.4. D’acord amb la previsió de l’article 90.1.i) LCSP,  l’empresa licitadora ha d’informar a 
+quines empreses pretén subcontractar parts de l’objecte del contracte. Ha de comunicar 
+el nom o denominació social de les empreses, el NIF i la part de l’objecte del contracte 
+que realitzaria cada empresa subcontract ada així com la estimació del percentatge del 
+preu total del contracte que executarà cadascuna. 
+ 
+7.11. No poden concórrer a la present licitació les persones físiques o jurídiques que ha n 
+participat en l'elaboració de les especificacions tècniques del contracte o han assessorat 
+o participat en la preparació del procediment de contractació quan aquesta participació 
+pot provocar restriccions a la lliure concurrència, frau en la competència o suposar un 
+tractament de privilegi en relació amb la resta de les licitadores. 
+ 
+7.12. Les condicions establertes en aquesta clàusula han de declarar-se pels mitjans establerts 
+a la Clàusula següent. 
+ 
+ 
+8. Documentació que han de presentar les licitadores 
+ 
+8.1. La documentació es presentarà en tres sobres en format electrònic (A, B i C) a través 
+del portal de contractació electrònica de l'Ajuntament de Barcelona. 
+ 
+8.2. Les licitadores poden indicar en el sobre electrònic quina informació de la proposició té 
+caràcter confidencial  perquè forma part de la seva estratègia empresarial o bé perquè 
+conté secrets tècnics, industrials, comercials o patents, sense que, en cap cas, puguin ser 
+considerats com a tal l'oferta econòmica ni els documents que contemplen la resta de la 
+proposició. L’òrgan de contractació garantirà la confidencialitat de la informació 
+expressament així designada sempre que s’ajusti a les condiciones establertes  a l’article 
+133 LCSP. 
+ 
+En cas que sigui necessari donar publicitat a aquesta informació, si la mesa ho considera 
+necessari podrà indicar a l’òrgan de contractació la necessitat de  requerir a la licitadora 
+que justifiqui el caràcter confidencial  que afecta als seus secrets tècnics o comercials i 
+quina és la raó per la que pot resultar afectada la seva estratègia empresarial. 
+ 
+8.3. D’acord amb el Reglament General de Protecció de Dades, facilitem la informació bàsica 
+sobre el tractament de les dades personals  de les licitadores . Podeu trobar tota la 
+informació del tractament 0547 que s’aplica a procediments en matèria de Gestió 
+d'adjudicacions a tercers, a l’enllaç: 
+https://seuelectronica.ajuntament.barcelona.cat/ca/proteccio-de-
+dades?tractament=0547.  
+ 
+
+--- P11 ---
+   Pàgina 11 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Responsable del Tractament:  Ajuntament de Barcelona, pl. Sant Jaume, 1, 08002 , 
+Barcelona.  
+ 
+Delegat de Protecció de Dades:  podeu contactar-hi per correu postal, dirigint -vos a av. 
+Diagonal, 220, planta 4, 08018, Barcelona, o mitjançant l’enllaç: 
+https://seuelectronica.ajuntament.barcelona.cat/ca/proteccio-de-dades/contacteu-amb-
+delegat-proteccio-dades. 
+ 
+Finalitat: Coordinar la contractació administrativa així com publicar en el web de 
+transparència les adjudicacions de contractes públics dels districtes, gerències i els ens 
+dependents de l’Ajuntament de Barcelona. 
+ 
+Legitimació: Missió d’interès públic. 
+Drets de les persones: si no esteu satisfets/etes amb el tractament de les dades, podeu 
+presentar una reclamació davant  de l'Autoritat Catalana de Protecció de Dades (c/ 
+Rosselló, 214, 08008, Barcelona). Podeu exercir els drets d'accés, rectificació, supressió, 
+oposició i limitació sobre les vostres dades, mitjançant l’enllaç: 
+https://seuelectronica.ajuntament.barcelona.cat/ca/proteccio-de-dades/quins-drets-
+tinc-sobre-meves-dades. 
+ 
+Podeu trobar tota la informació de la política de privacitat i protecció de dades a:  
+https://seuelectronica.ajuntament.barcelona.cat/ca/proteccio-de-dades. 
+ 
+8.4. Cadascun dels sobres electrònics presentats per les licitadores únicament ha d’incloure la 
+documentació per a la qual estan destinats. Quan dins d’un sobre s’inclogui informació que 
+permeti el coneixement anticipat d’una part de l’oferta, infringint així e l secret de la 
+mateixa i afectant l’objectivitat de la valoració i el tractament igualitari de les licitadores,  
+s’exclourà de la licitació. 
+ 
+8.4.1. SOBRE ELECTRÒNIC A 
+ 
+El Sobre A ha de contenir: 
+ 
+1) El Document Europeu Únic de Contractació (DEUC). 
+ 
+Les empreses licitadores han de presentar el Document europeu únic de 
+contractació (DEUC), el qual s’adjunta com a annex a aquest plec i es pot generar 
+a través d’aquesta eina. 
+ 
+També es pot fer servir el formulari normalitzat en català del DEUC. 
+https://contractacio.gencat.cat/web/.content/contractar/licitacio/deuc.pdf 
+ 
+En la part IV del DEUC “Criteris de selecció”, s’ha de contestar exclusivament si es 
+compleixen o no tots els criteris de selecció, d’acreditació de la solvència econòmica 
+i tècnica necessaris, emplenant la casella “sí” o “no”. NO S’HAN D’EMPLENAR ELS 
+DIFERENTS APARTATS D’INFORMACIÓ DELS CRITERIS DE SELECCIÓ.  
+ 
+A més, les licitadores han d’indicar en el DEUC  la informació relativa a la persona 
+o persones habilitades per representar-les en aquesta licitació. 
+ 
+
+--- P12 ---
+   Pàgina 12 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Quan les empreses concorrin a la licitació de manera conjunta  (UTE), cadascuna 
+de les empreses ha de presentar un DEUC separat en el qual figuri, si s’escau, la 
+informació requerida en les parts II a V del formulari.  
+ 
+Quan les empreses recorren a capacitats d’altres empreses per acr editar la 
+solvència econòmica o tècnica, de conformitat amb els articles 75 i 140.1.c) LCSP, 
+han d’indicar aquesta circumstància en el DEUC (en la part II, secció C) i presentar 
+un altre DEUC separat per cadascuna de les empreses a la capacitat de les quals 
+recorren. 
+ 
+Quan les licitadores preveuen subcontractar, segons l’obligació d’informació de la 
+subcontractació prevista en la Clàusula 7, han d’indicar aquesta circumstància en 
+el DEUC i presentar un DEUC separat per cadascuna de les persones físiques o 
+jurídiques que tinguin intenció de subcontractar (emplenant les parts II a V). 
+ 
+Quan no acrediti la seva solvència amb mitjans externs, però el poder adjudicador 
+ho requereixi expressament, el licitador que pretengui subcontractar ha de facilitar 
+la informació requerida en les seccions A i B de la part II i la part III  del DEUC per 
+a cada subcontractista, o cadascuna de les categories de subcontractistes. 
+ 
+2) Declaració responsable complementària al DEUC (annex I). 
+Les licitadores han de complimentar i presentar les declaracions responsables 
+següents: 
+• Declaració responsable de no estar incursa en prohibicions de contractar (art. 
+71 LCSP). 
+• Declaració responsable de compliment de la normativa de prevenció de riscos 
+laborals. 
+• Declaració responsable de compliment de la normativa d’igualtat entre homes 
+i dones. 
+• Declaració responsable d’estar inscrita en el RELIC, en un registre oficial de 
+licitadores de qualsevol Comunitat Autònoma, en el ROLECE  o en una llista 
+oficial d’operadors econòmics d’un Estat membre de la Unió Europea d’accés 
+gratuït.  
+• Declaració responsable en relació amb els paradisos fiscals. 
+• Declaració responsable de compliment amb la Declaració Universal dels Drets 
+Humans. 
+• Declaració de la part de la proposició que és confidencial. 
+• Declaració de garanties de mesures tècniques pel tractament de dades 
+personals i el compromís amb la ubicació dels servidors. 
+• Declaració de submissió a la jurisdicció dels jutjats i tribunals espanyols. 
+ 
+3) Declaració responsable constitució en UTE (annex II). 
+ 
+Les licitadores que, en cas de resultar adjudicatàries, es constituiran en UTE, han 
+d’aportar el compromís de constituir -se formalment en UTE en cas de resultar 
+adjudicatàries del contracte. 
+ 
+4) Declaració responsable d’empreses pertanyents a un mateix grup empresarial  
+(annex III). 
+
+--- P13 ---
+   Pàgina 13 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ 
+La licitadora que concorri a un a licitació en la qual  també liciti una empresa del 
+mateix grup empresarial ha de presentar aquesta declaració. 
+ 
+5) Autorització per consultar les dades a l’AEAT i a la TGSS (annex IV). 
+ 
+ 
+L’ICUB pot demanar a les licitadores que presentin la totalitat o una part de la 
+documentació justificativa del compliment dels requisits previs quan resulti necessari per 
+al bon desenvolupament del procediment. No obstant això, l’empresa licitadora que 
+estigui inscrita en el RELI C de la Generalitat de Catalunya, en un registre d’empreses 
+licitadores d’una altra Comunitat Autònoma, en el  ROLECE o en una llista oficial 
+d’operadors econòmics d’un Estat membre de la Unió Europea d’accés gratuït, no està 
+obligada a presentar els documents justificatius o altra prova documental de les dades 
+inscrites en aquests registres. 
+ 
+ 
+8.4.2. SOBRE ELECTRÒNIC B 
+ 
+El Sobre B ha de contenir: 
+ 
+1) La documentació per a la ponderació dels criteris d’adjudicació avaluables en base 
+a judicis de valor  segons s’indica en  la Clàusula 10 “Criteris de valoració de les 
+ofertes” 
+ 
+ 
+8.4.3. SOBRE ELECTRÒNIC C 
+ 
+El Sobre C ha de contenir: 
+ 
+1) L’oferta econòmica (annex V). 
+ 
+L’oferta econòmica desglossarà els costos directes i indirectes precisant el benefici 
+industrial i les despeses generals i s’imputarà l’IVA amb partida independent.  
+ 
+2) La documentació per a la ponderació dels criteris avaluables de forma automàtica 
+segons s’indica en la Clàusula 10 “Criteris de valoració de les ofertes” (annex V). 
+ 
+Aquesta documentació ha d’anar signada per l’empresa licitadora o persona que la 
+representi. 
+ 
+ 
+9. Termini per a la presentació electrònica de la 
+documentació i de les ofertes 
+ 
+9.1. De conformitat amb el que estableixen les disposicions addicionals quinzena i setzena de 
+la LCSP, en aquesta licitació serà obligatori l’ús de mitjans electrònics, informàtics o 
+telemàtics per desenvolupar totes les fases del procediment de contractació, incloses les 
+que corresponen realitzar a les empreses licitadores, entre d’altres la presentació de les 
+ofertes. Les ofertes que no es presentin per mitjans electrònics, en la forma que determina 
+aquest plec, seran excloses. 
+
+--- P14 ---
+   Pàgina 14 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ 
+9.2. La presentació de les ofertes presumeix l’acceptació incondicionada per la licitadora del 
+contingut de la totalitat dels plecs, sense excepció. 
+ 
+9.3. En cas de discrepància entre la informació indicada al portal de contractació electrònica 
+per la licitadora i la documentació presentada per aquesta, degudament sig nada, 
+prevaldrà aquesta última. 
+ 
+En  cas de discrepàncies entre la data i hora límit per presentar ofertes indicat a  l'anunci 
+de licitació publicat al DOUE i l'anunci publicat al perfil de contractant,  prevaldrà la 
+indicada en el DOUE. 
+ 
+9.4. Cada licitadora pot presentar només una única oferta. Les proposicions es poden presentar 
+en qualsevol de les llengües cooficials a Catalunya.  
+ 
+9.5. Les empreses interessades podran requerir informació addicional sobre els plecs en les 
+condicions establertes a l’article 138.3 LCSP. Les respostes emeses respecte aclariments 
+dels plecs i resta de documentació reguladora de la licitació es publicarà de forma agregada 
+sense identificar l’emissor de la consulta en el perfil de contractant. Les respostes tindran 
+caràcter vinculant. 
+ 
+9.6. El termini per a la presentació de la documentació exigida serà de com a mínim de 30 
+dies naturals comptats des de la data d’enviament de l’anunci de licitació a l’Oficina de 
+Publicacions de la Unió Europea  
+ 
+9.7. L’anunci en el perfil de contractant  indica la data final del termini de presentació de 
+proposicions. El límit horari per presentar les ofertes és les 12:00 hores del darrer 
+dia establert com a data final del termini. Un cop finalitzat aquest termini no s’admet 
+cap oferta. 
+ 
+9.8. La presentació de l’oferta es farà exclusivament a través del Portal de contractació 
+electrònica  de l’Ajuntament de Barcelona: 
+https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica 
+ 
+La proposició que arribi per qualsevol altre via serà rebutjada. 
+ 
+9.9. L’empresa interessada en participar en la licitació ha de preparar el seu equip segons 
+s’indica al portal de suport als licitadors https://pixelware.com/servicios-soporte-licitadores/. 
+ 
+En aquest mateix enllaç s’ofereix un servei de suport tècnic i ajuda a les empreses 
+licitadores. 
+  
+Requisits tècnics: Les empreses licitadores hauran de verificar amb l’antelació suficient, 
+abans de la signatura i enviament de les proposicions, els requisits tècnics que han de 
+complir per poder operar de manera correcta amb el Portal.  
+  
+Signatura electrònica:  Les empreses que participin en la licitació hauran de signar 
+mitjançant signatura electrònica reconeguda, vàlidament emesa per un Prestador de 
+Serveis de Certificació que garanteixi la identitat i integritat del document, l’oferta i tots 
+els documents associats a la mateixa, en els que sigui necessària la firma de l’apoderat, 
+de conformitat amb el que estableix la Llei 6/2020, de 11 de novembre, reguladora de 
+
+--- P15 ---
+   Pàgina 15 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+determinats aspectes dels serveis electrònics de confiança i que deroga la anterior 
+Llei  59/2003, de 19 de desembre de signatura electrònica i demés disposicions de 
+contractació pública electrònica si garantia provisional afegir “, a excepció d’aquells documents 
+que acrediten la constitució de la garantia provisional que han de ser documents originals”. 
+  
+Certificat electrònic : Els certificats electrònics acceptats per la plataforma de 
+contractació pública són els emesos per els Prestadors Qualificats inclosos en la llista de 
+confiança europea https://esignature.ec.europa.eu/efda/tl-browser/#/screen/home  i que a més, 
+estan donats d’alta en la plataforma 
+@firma  https://administracionelectronica.gob.es/PAe/aFIrma -Anexo-PSC  
+  
+Gestió d’esmenes, aclariments, requeriments de documentació, formalització de 
+contractes, etc.:  Per a realitzar totes aquelles tasques pròpies d’un procediment de 
+contractació pública diferents de la presentació de proposicions, l es empreses licitadores 
+hauran d’accedir, prèvia alta, a l’accés privat del Portal de Licitació Electrònica de l’ 
+Ajuntament de Barcelona, a través del següent enllaç: https://licitacions.bcn.cat/login  EL 
+FET D’HAVER PRESENTAT OFERTES NO IMPLICA L’ALTA A L’ACCÉS PRIVAT, SINÓ 
+QUE CAL TRAMITAR PARAL·LELAMENT L’ALTA AL MATEIX. 
+  
+Per a resoldre dubtes tècnics una vegada consultada la informació del web, els usuaris 
+poden trucar al telèfon 91 803 66 27 (dl.-dv. 8:00 a 18:00h, excepte festius nacionals) o 
+escriure un correu electrònic a soporte.licitadores@pixelware.com. 
+ 
+9.10. La plataforma no estableix cap límit en el n ombre d’arxius que es poden adjuntar a una 
+oferta. La mida màxima permesa per cada arxiu individual que s’annexi en la proposta 
+electrònica és de 100 MB. El límit màxim global de l’oferta és d‘1GB o 1024 MB. 
+ 
+Els formats admesos per als documents que s’annexin en la presentació d’una proposició 
+són els següents: 
+ 
+Format de text natiu de Microsoft Word: .doc | .docx 
+Format de full de càlcul natiu de Microsoft Excel: .xls | .xlsx.  
+Format de presentació natiu de Microsoft PowerPoint: .ppt |.pptx  
+Format de text estàndard: .rtf . 
+Format de text natiu Star Office: .sxw  
+Format de text natiu de Abiword: .abw  
+Format documental natiu de Adobe Acrobat: .pdf  
+Format gràfic: .jpg  
+Format gràfic natiu de Microsoft Windows: .bmp 
+Format gràfic: .tiff | .tif 
+Format OpentDocument text: .odt  
+Format OpentDocument full de càlcul: .ods  
+Format OpentDocument presentació: .odp  
+Format OpentDocument imagen: .odi  
+Format comprimit natiu de Winzip i suportat por Microsoft Windows: .zip  
+Format de dibuix AutoCAD .dwg 
+ 
+ 
+9.11. La presentació de les proposicions pot realitzar-se durant 24 hores al dia els 7 dies de la 
+setmana; la data i hora de presentació de la proposició són les que consten en el resguard 
+
+--- P16 ---
+   Pàgina 16 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+acreditatiu emès pel Registre Auxiliar del Portal de Contractació de Electrònica i coincideix 
+amb el moment en el que finalitza la recepció de la proposició.  
+ 
+9.12. Quan es prevegin dificultats en la transmissió derivades de la mida dels documents i dades 
+presentades o problemes de connectivitat amb la xarxa, que impedeixin rebre l'oferta 
+dintre del termini establert en aquests plec s, s’acceptarà l’enviament en due s fases. En 
+aquests supòsits la licitadora haurà de remetre abans de la finalització del termini de 
+presentació d’ofertes l’empremta digital (hash), disposant d’un termini de 24 hores per 
+completar l’enviament de l’oferta. Si no es fa aquesta segona remissió en el termini 
+indicat, es considerarà que l'oferta ha estat retirada. 
+ 
+En aquest supòsit, l’empremta digital (hash) degudament signada s’haurà de remetre al 
+correu electrònic serveis_juridicsICUB@bcn.cat, amb la finalitat que es pugui comprovar 
+que aquesta empremta digital coincideix amb la que consta a l'oferta presentada i, per 
+tant, que el contingut de l’oferta no s’ha alterat des del moment de l’enviament per part 
+de la licitadora.  
+ 
+En aquest correu s’haurà d’indicar el codi de contracte, l’objecte del contracte i les dades 
+identificatives de la licitadora. 
+ 
+Una vegada l'oferta ha estat tancada, si es reobre, la seva petjada (hash) actual quedarà 
+invalidada i en tancar-la novament, es generarà una nova petjada (hash), completament 
+diferent; inclús si no es modifica el contingut de l'oferta. Aquesta nova oferta reoberta es 
+considerarà a tots els efectes, com una oferta diferent d'altres tancades anteriorment i 
+per tant, no es considerarà vàlida. Per aquesta raó, si ja s'ha notificat el tancament de 
+l'oferta a l'òrgan de contractació, mitjançant la petjada (hash)  d'aquesta, el següent pas 
+hauria de ser l'enviament de l'oferta dins del termini establert, evitant reobrir l’arxiu.  
+ 
+9.13. És responsabilitat de les empreses licitadores que les ofertes estiguin lliures de virus 
+informàtics o de qualsevol programa o codi nociu. És obligació de les empreses licitadores 
+verificar els arxius mitjançant les eines que resultin adients abans de la seva presentació.  
+ 
+En aquest sentit, si algun document conté virus o elements que impedeixin la seva 
+obertura a través del  Portal de contractació electrònica  de l’Ajuntament de Barcelona, 
+serà responsabilitat de l’empresa licitadora que no es pugui accedir al seu contingut. En 
+el cas que l’oferta presentada produeixi un perjudici als sistemes d’informació de 
+l’Ajuntament de Barcelona, aquest podrà reclamar a l´empresa licitadora pels danys i 
+perjudicis ocasionats quan s’apr eciï una actuació dolosa o d’imprudència/culpa greu per 
+part d’aquesta. 
+ 
+En el cas que els arxius estiguin afectats per virus, estiguin malmesos, en blanc o siguin 
+il·legibles per qualsevol raó, seleccioneu la Mesa de contractació valorarà les 
+conseqüències jurídiques. Quan els documents afectats no siguin essencials per a la 
+valoració de l’oferta, seleccioneu la Mesa de contractació analitzarà les circumstàncies 
+concurrents i podrà acordar la continuació del procediment, deixant constància de l a 
+incidència en l’expedient i valorant l’oferta amb la informació disponible, sense tenir en 
+compte els documents afectats. Quan els documents afectats siguin imprescindibles per 
+a la valoració de l’oferta, seleccioneu la Mesa de contractació podrà acordar motivadament 
+l’exclusió de l’empresa licitadora. 
+ 
+
+--- P17 ---
+   Pàgina 17 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Sense perjudici de l’assenyalat als punts anteriors, en el cas que no es pugui accedir a 
+l’oferta es podrà sol·licitar a l´empresa licitadora una còpia de seguretat dels documents 
+electrònics presentats, en suport físic electrònic, a fi de poder accedir -hi. Aquesta còpia 
+serà vàlida sempre i quan es compleixin els requisits assenyalats als punts anteriors i 
+l’empremta digital (hash) coincideixi amb la de l’oferta presentada. 
+ 
+9.14. La còpia de seguretat dels documents electrònics guardats en suport físic electrònic de 
+l´empresa licitadora no serà admesa en cap cas si els documents de l’oferta contenen 
+virus, atès que això impedeix poder comprovar la coincidència de l’empremta electrònica. 
+ 
+ 
+10. Criteris de valoració de les ofertes 
+ 
+10.1. La selecció de l’oferta més avantatjosa es determinarà tenint en compte la millor relació 
+qualitat-preu amb l’objectiu d’obtenir ofertes de gran qualitat. S’aplicaran els criteris 
+d’adjudicació següents:  
+ 
+B) Criteris d’adjudicació avaluables en base a judicis de valor. 45 punts. 
+ 
+Criteri B1. Proposta metodològica i d’organització del servei. (fins a 15 punts). 
+Criteri B2. Proposta de coordinació i governança del servei. (fins a 15 punts). 
+Criteri B3. Proposta tècnica en definició de solucions digitals. (fins a 15 punts). 
+ 
+C) Criteris d’adjudicació avaluables automàticament. 55 punts. 
+ 
+Criteri C1. Oferta econòmica (fins a 25 punts). 
+Criteri C2. Millora en els mecanismes de seguiment dels projectes (fins a 10 punts). 
+Criteri C3. Millora en la periodicitat i detall del reporting (fins a 10 punts) 
+Criteri C4. Millora en la gestió de riscos i incidències (fins a 10 punts). 
+ 
+ 
+10.2. Es considera necessari atribuir als criteris sotmesos a judici de valor una ponderació 
+superior al 40 % de la puntuació total, d'acord amb el que preveu la Instrucció municipal 
+d'aplicació de la LCSP publicada a la Gaseta Municipal de 16 de març de 2018, pel següent 
+motiu expressat a l’informe de necessitat:  
+ 
+El contracte consisteix principalment en la prestació de serveis intel·lectuals vinculats a la 
+planificació, coordinació, seguiment i suport a la definició de solucions tecnològiques en 
+l'àmbit dels projectes digitals de l'ICUB. 
+ 
+La qualitat de la prestació depèn en gran mesura de factors qualitatius com la metodologia 
+de treball proposada, l'organització del servei, els mecanismes de governança, el model de 
+seguiment dels projectes i l'enfocament tècnic aplicat a la definició de s olucions digitals. 
+Aquests aspectes tenen una incidència directa en la qualitat i eficàcia del servei i, per la 
+seva naturalesa, no poden ser valorats adequadament mitjançant fórmules automàtiques.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- P18 ---
+   Pàgina 18 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+10.3. CRITERIS D’ADJUDICACIÓ AVALUABLES MITJANÇANT JUDICI DE VALOR  
+ 
+Les empreses licitadores hauran de presentar, com a part de la seva oferta, un Pla de treball  
+que descrigui detalladament la proposta per a l’execució del contracte, d’acord amb els 
+requeriments del Plec de Prescripcions Tècniques.  
+  
+El Pla de treball haurà d’acreditar la comprensió del projecte, la qualitat de la solució proposada i 
+la seva viabilitat tècnica i operativa.  
+  
+El Pla de treball haurà de tenir una extensió màxima de 15 pàgines en format PDF. No es valorarà 
+la informació que superi aquesta extensió. 
+   
+L’escala general de valoració, aplicable a tots els criteris de judici de valor i els respectius sub -
+criteris és la següent:    
+ 
+Valoració  Puntuació  
+Excel·lent  100%  
+Molt bona  80%  
+Bona  60%  
+Acceptable  40%  
+Insuficient  0%  
+ 
+ 
+En cadascun dels criteris i subcriteris sotmesos a judici de valor es valoraran la qualitat tècnica, la 
+coherència, el nivell de desenvolupament, la viabilitat i l'adequació de la proposta als requeriments 
+establerts al Plec de Prescripcions Tècniques. 
+  
+La valoració es realitzarà d'acord amb la següent escala: 
+ 
+Excel·lent (100% de la puntuació assignada al subcriteri) : La proposta desenvolupa 
+l'aspecte objecte de valoració de manera exhaustiva, coherent i completament adaptada a les 
+necessitats del contracte. Presenta un elevat nivell de detall, defineix amb precisió les actuacions 
+proposades i acredita una comprensió excel·lent dels requeriments funcionals i tècnics. 
+  
+Molt bona (80% de la puntuació assignada al subcriteri): La proposta desenvolupa l'aspecte 
+objecte de valoració amb un alt nivell de qualitat i detall, si bé presenta algunes mancances menors 
+o aspectes susceptibles de major concreció. 
+  
+Bona (60% de la puntuació assignada al subcriteri) : La proposta desenvolupa 
+adequadament l'aspecte objecte de valoració, descriu correctament les actuacions previstes i 
+garanteix la correcta execució del contracte, encara que sense aportar un grau elevat de detall o 
+aprofundiment.  
+ 
+Acceptable (40% de la puntuació assignada al subcriteri) : La proposta dona resposta als 
+requeriments mínims del PPT, però el seu desenvolupament és bàsic, amb un nivell limitat de 
+detall, concreció o justificació tècnica. 
+  
+Insuficient (0% de la puntuació assignada al subcriteri) : La proposta presenta un 
+desenvolupament manifestament inadequat, genèric o incomplet de l'aspecte objecte de valoració, 
+sense aportar informació suficient per valorar positivament la qualitat de la solució proposada.   
+
+--- P19 ---
+   Pàgina 19 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+El Pla de treball servirà per avaluar els criteris següents:   
+ 
+ 
+10.3.1. CRITERI B1. Proposta metodològica i d’organització del servei. 
+ 
+Puntuació màxima de 15 punts. 
+  
+Aquest criteri es valorarà en relació amb els requeriments definits als següents apartats del Plec 
+de Prescripcions Tècniques:  
+• Apartat 3. Abast del servei (especialment 3.1 a 3.6)  
+• Apartat 4. Organització del servei  
+• Apartat 5. Metodologia de treball (especialment 5.1 a 5.6)  
+ 
+El licitador haurà de descriure de manera detallada la metodologia de treball proposada per a la 
+prestació del servei, incloent els processos de planificació, coordinació i seguiment dels projectes 
+web, així com l’organització operativa de l’equip i la seva interacció amb l’ICUB i la resta d’agents 
+implicats. 
+  
+Així mateix, haurà d’explicitar com aquesta metodologia permet donar resposta a les funcions 
+definides al PPT, especialment pel que fa a la coordinació de projectes, el seguiment operatiu, la 
+gestió de múltiples projectes simultanis i l’adaptació als calendaris dels programes culturals.  
+ 
+Subcriteris: 
+  
+1. Definició de la metodologia de treball (fins a 6 punts)  
+Claredat, concreció i adequació de la metodologia proposada per a la planificació, coordinació 
+i seguiment dels projectes.  
+2. Organització del servei i distribució de tasques (fins a 5 punts)  
+Coherència en la definició de rols, responsabilitats, dedicacions i mecanismes de coordinació 
+interna.  
+3. Adaptació al context ICUB i entorn operatiu (fins a 4 punts)  
+Capacitat d’adaptació al model de prestació del servei i al funcionament de l’ICUB, incloent 
+la coordinació amb proveïdors externs i altres àrees municipals.  
+ 
+ 
+10.3.2. CRITERI B2. Proposta de coordinació i governança del servei. 
+ 
+Puntuació màxima de 15 punts.  
+ 
+Aquest criteri es valorarà en relació amb els requeriments definits als següents apartats del Plec 
+de Prescripcions Tècniques:  
+• Apartat 3. Abast del servei (especialment 3.1, 3.2 i 3.6)  
+• Apartat 5. Metodologia de treball (especialment 5.4)  
+ 
+El licitador haurà de descriure de manera detallada el model de coordinació i governança del servei 
+proposat, incloent els mecanismes d'interlocució amb l'ICUB, els circuits de validació i presa de 
+decisions, la coordinació entre els diferents agents parti cipants i els procediments destinats a 
+garantir una correcta execució dels projectes.  
+ 
+
+--- P20 ---
+   Pàgina 20 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Així mateix, haurà d'explicitar com aquest model facilita la coordinació entre l'ICUB, els proveïdors 
+externs i la resta d'agents implicats, assegurant una assignació clara de responsabilitats, una 
+adequada gestió de les dependències entre projectes i una presa de decisions àgil i ordenada.  
+ 
+Subcriteris:  
+1. Model de governança i presa de decisions (fins a 5 punts)  
+ Claredat, coherència i adequació del model proposat per a la definició de rols, 
+responsabilitats, circuits de validació i presa de decisions.  
+2. Coordinació entre agents i gestió de les relacions de treball (fins a 5 punts)  
+ Adequació dels mecanismes previstos per coordinar la participació dels diferents equips  
+interns, proveïdors externs i resta d'agents implicats en l'execució dels projectes.   
+3. Gestió de dependències i coordinació dels projectes (fins a 5 punts)  
+Adequació dels procediments previstos per garantir l'alineació entre els diferents 
+projectes, la correcta assignació de responsabilitats i la coordinació de les actuacions 
+dels diferents agents participants.  
+ 
+10.3.3. CRITERI B3. Proposta tècnica en definició de solucions digitals. 
+ 
+Puntuació màxima de 15 punts.  
+ 
+Aquest criteri es valorarà en relació amb els requeriments definits als següents apartats del Plec 
+de Prescripcions Tècniques:  
+• Apartat 3. Abast del servei (especialment 3.3 suport en solucions tecnològiques)  
+• Apartat 5. Metodologia de treball (especialment 5.1 gestió de projectes)  
+• Apartat 6. Lliurables del servei (especialment documentació tècnica)  
+ 
+El licitador haurà de descriure de manera detallada l’enfocament proposat per a l’anàlisi de 
+necessitats, la definició de requeriments i la proposta de solucions digitals en el marc dels projectes 
+web de l’ICUB.  
+ 
+Així mateix, haurà d’explicitar els criteris tècnics i metodològics que s’utilitzaran per garantir que 
+les solucions proposades siguin viables, escalables i alineades amb l’ecosistema tecnològic 
+municipal, així com la seva integració en el conjunt de projectes gestionats per l’oficina tècnica.  
+ 
+Subcriteris:  
+ 
+1. Capacitat d’anàlisi de necessitats i definició de requeriments (fins a 5 punts)  
+Claredat i adequació de la metodologia proposada per a la identificació de necessitats, 
+recollida de requeriments i traducció a solucions digitals.  
+2. Criteris tècnics i qualitat de les solucions proposades (fins a 6 punts)  
+Adequació dels criteris tècnics aplicats en la definició de solucions, incloent aspectes 
+d’escalabilitat, mantenibilitat, interoperabilitat i sostenibilitat.  
+3. Integració en l’ecosistema tecnològic i coordinació amb projectes (fins a 4 punts)  
+Capacitat de la proposta per garantir la coherència i integració de les solucions dins 
+l’entorn tecnològic de l’ICUB, així com la seva coordinació amb múltiples projectes 
+simultanis.  
+ 
+10.3.4. Puntuació total dels criteris avaluables mitjançant judici de valor (sobre 
+electrònic B):  45 punts. La documentació justificativa d'aquests criteris avaluables 
+mitjançant judici de valor s'ha d'incloure necessària i únicament en el sobre electrònic 
+B. 
+
+--- P21 ---
+   Pàgina 21 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+10.4. CRITERIS D’ADJUDICACIÓ AVALUABLES AUTOMÀTICAMENT 
+ 
+10.4.1. CRITERI C1. Mesura social. L’oferta econòmica 
+ 
+Puntuació màxima de 25,00 punts. 
+ 
+La puntuació que s’atorga pel preu no supera el 35% de la puntuació total d’acord amb la previsió 
+del Decret d’Alcaldia de 24 d’abril de 2017 de contractació pública sostenible i la Instrucció de 
+l’Ajuntament de Barcelona de 15 de març de 2018, d’aplicació de la LCSP, publicada en la Gaseta 
+del dia 16.  
+S’atorgarà la màxima puntuació per cada preu unitari a l’empresa licitadora que formuli el preu 
+unitari més baix que sigui admissible, és a dir, que no sigui anormalment baix i que no superi el 
+preu unitari màxim i a la resta d’empreses licitadores la distribució de la puntuació es farà aplicant 
+la següent fórmula establerta per Instrucció de la Gerència Municipal  i aprovada per Decret 
+d’Alcaldia de 22 de juny de 2017, publicat en la Gaseta Municipal del dia 29 de juny , i modificada 
+per Decret d’Alcaldia, de 22 de febrer de 2018, publicat en la Gaseta Municipal el dia 5 de març :  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Els punts es repartiran, entre els diferents tipus de serveis que formen part del contracte, segons 
+la taula de puntuació següent:   
+  Punts màxims Preu unitari màxim 
+Preu/hora enginyer sènior/ coordinador  15 punts 66,44 €/h 
+Preu / hora enginyer junior  10 punts 27,18 €/h 
+ 
+S’estableix que els preus unitaris oferts per les empreses licitadores seran d’aplicació durant tota 
+la vigència del contracte, incloses les eventuals pròrrogues, sense que es puguin establir preus 
+diferenciats per al període inicial ni per a les possibles pròrrogues. 
+ 
+ 
+10.4.2. CRITERI C2. Millora en els mecanismes de seguiment dels projectes 
+ 
+Puntuació màxima de 10 punts. 
+ 
+Es valorarà l'assumpció de compromisos addicionals en matèria de mecanismes de seguiment dels 
+projectes, complementaris als requisits mínims establerts a la clàusula 5.3 del PPT.  
+ 
+S'atorgarà la puntuació següent: 
+ 
+• Compromís d’implantar un sistema d’indicadors avançat per al seguiment dels projectes 
+(KPI’s, quadres de comandament o equivalents): 5 punts. 
+• Compromís d’incorporar mecanismes automatitzats de monitorització i actualització de 
+l’estat dels projectes (dashboards, integració amb eines corporatives, etc.): 5 punts. 
+ 
+ 
+Aquestes millores hauran de ser aplicables durant tota l’execució del contracte. 
+
+
+--- P22 ---
+   Pàgina 22 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Forma d’acreditació:   El licitador haurà d’indicar expressament en la seva oferta el compromís 
+d’implantar cadascuna de les millores previstes en aquest criteri durant l’execució del contracte, 
+mitjançant declaració responsable.  
+ 
+ 
+10.4.3. CRITERI C3. Millora en la periodicitat i detall del reporting 
+ 
+Puntuació màxima de 10 punts.  
+ 
+Es valorarà l'assumpció de compromisos addicionals en matèria de periodicitat i detall del 
+reporting, complementaris als requisits mínims establerts a la clàusula 5.3 del PPT.  
+ 
+S'atorgarà la puntuació següent: 
+ 
+• Compromís d’increment de la freqüència d’informes de seguiment (fins a 5 punts):  
+o Compromís de realitzar un informe quinzenal addicional: 3 punts. 
+o Compromís de realitzar un informe setmanal addicional: 5 punts. 
+ 
+• Compromís d’incorporar informes executius estructurats per a direcció (fins a 5 punts): 
+o Compromís de realitzar informes amb anàlisi de riscos, desviacions i mesures 
+correctores: 5 punts. 
+ 
+Aquestes millores hauran de ser aplicables durant tota l’execució del contracte.  
+ 
+ 
+Forma d’acreditació:  El licitador haurà d’indicar en la seva oferta el compromís de millora de la 
+periodicitat dels informes i, si escau, la tipologia d’informe executiu ofert, mitjançant declaració 
+responsable. 
+ 
+ 
+10.4.4. CRITERI C4. Millora en la gestió de riscos i incidències 
+ 
+Puntuació màxima de 10 punts.  
+ 
+Es valorarà l'assumpció de compromisos addicionals en matèria de gestió de riscos i incidències, 
+complementaris als requisits mínims establerts a la clàusula 5.5 del PPT. 
+ 
+S'atorgarà la puntuació següent: 
+ 
+• Compromís de disposar d'un sistema estructurat de classificació i priorització 
+d'incidències durant tota l'execució del contracte: 3 punts. 
+• Compromís de disposar de procediments documentats de resposta i escalat 
+d'incidències durant tota l'execució del contracte: 3 punts. 
+• Compromís de disposar d'un sistema de registre i traçabilitat d'incidències integrat en 
+eines corporatives de gestió durant tota l'execució del contracte: 4 punts. 
+ 
+ 
+Aquestes millores hauran de ser aplicables durant tota l’execució del contracte.  
+ 
+Forma d’acreditació:  El licitador haurà d’indicar expressament en la seva oferta el compromís 
+d’implantació de cadascun dels elements definits,  mitjançant declaració responsable. 
+
+--- P23 ---
+   Pàgina 23 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+10.4.5. Puntuació total dels criteris avaluables automàticament (sobre electrònic C ): 
+55 punts. La documentació justificativa d'aquests criteris avaluables mitjançant judici 
+de valor s'ha d'incloure necessària i únicament en el sobre electrònic C. 
+ 
+10.5. Puntuació de la totalitat dels criteris d’adjudicació (avaluables mitjançant judici 
+de valor i avaluables automàticament) (B+C): 100 punts 
+ 
+10.6. Es defineixen els límits per a la consideració d’ofertes presumptament anormals o 
+desproporcionades aquelles que presentin un diferencial  de 10% per sota de  la mitjana 
+aritmètica de les ofertes presentades i, en cas de tractar -se d’un únic licitador, aquelles 
+que representin un a baixada de preu superior al 20% respecte del pressupost net de 
+licitació. 
+ 
+10.7. D’acord amb la previsió de l’article 149.4 LCSP, es rebutjarà l’oferta si es comprova que 
+és anormalment baixa perquè no compleix les obligacions aplicables en matèria de 
+subcontractació, ambiental, social o laboral establertes en el Dret de la Unió, en el Dret 
+Nacional o per les disposicions de Dret internacional enumerades en l’Annex V LCSP. 
+ 
+A l’efecte de verificar l’adequació de l’oferta als costos salarials, es pot requerir un informe 
+tècnic complementari de l’òrgan de representació de les persones treballadores o d’una 
+organització representativa del sector. 
+ 
+L’oferta serà exclosa si en el tràmit d’audiència de la licitadora que ha presentat una oferta 
+qualificada d’anormalment baixa s’evidencia que els preus unitaris dels salaris de les 
+persones que executaran el contracte considerats en l’oferta són inferiors  al preu de 
+mercat. 
+ 
+10.8. Quan es produeix un empat en la puntuació total entre diverses licitadores es pot/den 
+aplicar el/els següent/s criteri/s de desempat tenint en compte com a data del compliment 
+efectiu del fet de desempat el venciment del termini de presentació d'ofertes:  
+ 
+1. Proposicions presentades per aquelles empreses que, al venciment del termini de 
+presentació d'ofertes, tinguin a la plantilla un percentatge de persones treballadores amb 
+discapacitat superior al que els imposi la normativa. En aquest supòsit, la licitador a que 
+disposi del major percentatge de treballadors fixos amb discapacitat a la seva plantilla. 
+Aquest percentatge s’ha de calcular considerant els 12 mesos anteriors al moment de 
+finalitzar el termini de presentació d'ofertes. 
+ 
+2. La licitadora que disposi del major percentatge de persones treballadores fixos amb 
+discapacitat a la seva plantilla. En aquest supòsit, la licitadora que disposi del major 
+percentatge de treballadors fixos amb discapacitat a la seva plantilla. Aquest perc entatge 
+s’ha de calcular considerant els 12 mesos anteriors al moment de finalitzar el termini de 
+presentació d'ofertes. 
+  
+3. En cas que l'aplicació d’aquests criteris no doni lloc a desempat es dirimirà mitjançant 
+sorteig.  
+ 
+ 
+ 
+ 
+ 
+
+--- P24 ---
+   Pàgina 24 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+11. Mesa de contractació 
+ 
+11.1. D’acord amb l’apartat 2 del punt 11 de la Instrucció municipal d’aplicació de la LCSP 
+publicada en la Gaseta Municipal de 16 de març de 2018 , s’identificarà amb detall el lloc 
+de treball i nom de les persones membres de la Mesa de contractació, o de qualsevol 
+comitè tècnic o ponència o persona física que s’encarregui de la valoració d’ofertes.  
+ 
+11.2. La Mesa de contractació, que assistirà a l’òrgan de contractació en les funcions indicades 
+en el present plec, està constituïda per: 
+ 
+Presidenta: La directora de Recursos, la Sra. Lluïsa Pedrosa Berlanga. 
+ 
+Vocals:  
+ 
+Titulars Substituts 
+1. El cap de Sistemes i Recursos Externs , el 
+Sr. Manel Carrere Navarro 
+El/la tècnic/a del servei que designi. 
+2. El Cap d’Administració econòmica, el Sr. 
+Miguel Ángel Vilches 
+El/la tècnic/a del servei que designi. 
+3. La S ecretària Delegada i C ap del 
+Departament de Serveis J urídics, la Sra. 
+Marta Lafuente.  
+El/la tècnic/a del servei que designi. 
+4. L’assessor jurídic de Serveis Jurídics, el 
+Sr. Abel González 
+El/la tècnic/a del servei que designi. 
+ 
+La President a i la Secret ària de la Mesa de contractació haurà de ser membre de la 
+corporació o personal funcionari. Actuarà com a secretària de la Mesa, la Sra. Marta 
+Lafuente García, Secretària Delegada de l’ICUB. 
+ 
+Les persones que composen la mesa de contractació regiran el seu comportament per les 
+pautes i criteris continguts en el Codi ètic de conducta de l’Ajuntament de Barcelona, tot 
+d’acord amb la previsió de la disposició addicional d’aquest Codi, publicat a l a Gaseta 
+municipal del dia 13 de desembre de 2017 i declararan expressament en la primera reunió 
+que no concorren cap conflicte d’interessos. 
+ 
+ 
+12. Obertura de les proposicions 
+ 
+D’acord amb l’article 157.3 LCSP,  l’obertura de les proposicions s’efectuarà en el termini 
+màxim de 20 dies naturals a partir de la data de finalització del termini de presentació 
+de proposicions. 
+  
+ 
+13. Adjudicació del contracte i documentació a presentar per 
+l’adjudicació 
+ 
+13.1. ADJUDICACIÓ DEL CONTRACTE 
+ 
+13.1.1. D’acord amb la previsió de l’article 158 LCSP , l'adjudicació del contracte s’acordarà en 
+el termini màxim de 2 mesos, a comptar des del dia següent a la finalització del termini 
+
+--- P25 ---
+   Pàgina 25 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+d’apertura de les proposicions. D’acord amb l’article 150.3 LCSP, el termini s’ampliarà 
+15 dies hàbils si es requereix seguir la tramitació especial per valorar l’anormalitat de 
+les ofertes. 
+ 
+13.1.2. D’acord amb l’article 158.4 LCSP, transcorregut el termini anterior sense que s’hagi 
+produït l’adjudicació, les licitadores tenen dret a retirar la seva proposta . 
+ 
+13.1.3. D’acord amb l’article 150.3 LCSP , un cop presentada la documentació requerida en 
+l’apartat següent (13.2), i constituïda, en el seu cas, la garantia definitiva, s'adjudicarà 
+el contracte dins dels 5 dies hàbils següents al de la seva recepció.  
+ 
+ 
+13.2. DOCUMENTACIÓ A PRESENTAR PER L A LICITADORA PROPOSADA COM 
+ADJUDICATÀRIA 
+ 
+13.2.1. Un cop acordada la licitadora que es proposa com adjudicatària i p rèviament a 
+l’adjudicació del contracte, es requerirà a la licitadora que es proposi com adjudicatària 
+la documentació següent: 
+ 
+• Document que acrediti la vàlida constitució de la societat i que, de conformitat amb 
+el seu objecte social, pot presentar-se a la licitació. 
+• Document que acrediti la deguda representació per presentar la proposició del 
+signant de la mateixa. 
+• Document que acrediti la deguda representació per presentar la declaració del 
+signant de la mateixa. 
+• Certificats del compliment de les obligacions tributàries  i amb la Seguretat Social 
+establertes per les disposicions vigents. Es consultarà l’aplicació informàtica 
+municipal de recaptació per comprovar que la licitadora proposada com a 
+adjudicatària es troba al corrent del compliment de les seves obligacions tributàries 
+amb l’Ajuntament de Barcelona i s’obtindrà una còpia per incorporar a l’expedient. 
+• El certificat de registre del Pla d’ igualtat en cas d’estar legalment obligada a 
+disposar-ne (empreses de 50 o més persones treballadores). 
+• Certificat de compliment  de la quota de reserva del 2%  en favor de persones 
+treballadores amb discapacitat (article 42.1 del Reial Decret legislatiu 1/2013 de 29 
+de novembre pel qual s’aprova el text refós e la Llei general de dret de les persones 
+amb discapacitat i de la seva inclusió social) en què consti tant el nombre global de 
+les persones treballadores de plantilla com el nombre partic ular de persones amb 
+discapacitat, o en el cas d’haver-se optat pel compliment de les mesures alternatives 
+previstes en el Reial Decret 364/2005, de 8 d’abril,  còpia de la resolució de 
+l’autoritat laboral on constin la declaració d’excepcionalitat i les mesures alternatives 
+aprovades. 
+ 
+Els documents que, si escau, haurà d’aportar per acreditar el compliment dels 
+requisits d’aptitud i solvència són: 
+ 
+• Solvència econòmica i financera : Els comptes anuals dels tres darrers exercicis 
+aprovats i dipositats al Registre Mercantil o en el Registre oficial que correspongui. 
+Les empreses individuals no inscrites al Registre Mercantil han d’acreditar el seu 
+volum anual de negocis mitjançant els l libres d’inventaris i comptes anuals 
+legalitzats pel Registre Mercantil. Quan la data de creació o d’inici de les activitats 
+
+--- P26 ---
+   Pàgina 26 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+de la licitadora és inferior a un any, ha d’aportar la documentació acreditativa 
+corresponent. 
+ 
+• Solvència tècnica o professional : Relació dels principals serveis efectuats en els 
+últims tres anys que inclogui import, dates i el destinatari, públic o privat, d’aquests. 
+Els serveis o treballs efectuats s’acrediten mitjançant certificats expedits o visats 
+per l’òrgan competent, quan el destinatari és una entitat del sector públic o, quan el 
+destinatari és un subj ecte privat, mitjançant un certificat expedit per aquest o, a 
+falta d’aquest certificat, mitjançant una declaració de l’empresa  acompanyada dels 
+documents que tingui en poder seu que acreditin la realització de la prestació; si 
+s’escau, aquests certificats han de ser comunicats directament a l’òrgan de 
+contractació per l’autoritat competent. Els certificats de bona execució dels se rveis 
+inclosos en la relació, el destinatari dels quals va ser una entitat del sector públic es 
+poden comunicar directament a l’òrgan de contractació l’entitat contractant. 
+• Declaració indicant el personal tècnic o les unitats tècniques, integrades o no en 
+l’empresa, dels quals es disposi per executar el contracte, especialment els 
+encarregats del control de qualitat, acompanyada de la documentació justificativa 
+corresponent. 
+• Declaració del percentatge del pressupost de licitació del contracte, impostos 
+exclosos, que subcontractarà i que no subcontractarà la part o parts del contracte 
+indicades en el criteri de solvència econòmica financera d’aquest plec. En aquesta 
+declaració s’ha de relacionar la part que no subcontractarà. 
+ 
+Els corresponents certificats podran ser expedits per mitjans electrònics, informàtics o 
+telemàtics, que seran acceptats en els termes previstos en el plec de clàusules 
+administratives generals. 
+ 
+L’empresa inscrita en el RELIC, en un registre oficial de licitadores de qualsevol 
+Comunitat Autònoma, en el ROLECE  o en una llista oficial d’operadors econòmics d’un 
+Estat membre de la Unió Europea d’accés gratuït, no està obligada a presentar els 
+documents justificatius o altra prova documental de la seva capacitat d’obrar o solvència 
+si les dades que es requereixen figuren inscrites en aquests registres. 
+ 
+13.2.2. D’acord amb l’article 150.2 LCSP, la documentació s’ha de presentar dins del termini de 
+10 dies hàbils a comptar des del dia següent al de la recepció del requeriment. 
+ 
+13.2.3. D’acord amb l’article 150.3 LCSP, un cop presentada la documentació requerida i 
+constituïda, en el seu cas, la garantia definitiva, s'adjudicarà el contracte dins dels 5 dies 
+hàbils següents al de la seva recepció 
+ 
+13.2.4. D’acord amb l’article 150.2 LCSP, si la licitadora no presenta la documentació requerida 
+o no constitueix la garantia definitiva dins del termini assenyalat, s'entendrà que retira 
+l’oferta i, seguint l'ordre en què hagin quedat classificades les ofertes, es procedirà a 
+requerir la mateixa documentació a la següent licitadora.  
+ 
+13.2.5. En cas de falsedat en el DEUC de la licitadora proposada com a adjudicatària, aquesta 
+quedarà automàticament exclosa de la licitació i l’òrgan competent incoarà i tramitarà el 
+corresponent expedient de prohibició de contractar. Així mateix, la Mesa de contractació 
+pot optar per tornar a valorar les ofertes. 
+ 
+ 
+
+--- P27 ---
+   Pàgina 27 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+14. Garantia 
+ 
+14.1. D’acord amb la previsió de l’article 107.3 LCSP, la licitadora proposada com adjudicatària 
+està obligada a constituir una garantia definitiva consistent en el 5% del pressupost net de 
+licitació - 2.899,20 euros-, dins del termini de 10 dies hàbils a comptar del següent al de 
+la recepció del requeriment.  
+ 
+14.2. Quan la licitadora seleccionada per a l’adjudicació s’hagi acollit a la modalitat de constitució 
+de la garantia definitiva mitjançant retenció del preu, l’import total d’aquesta serà retingut 
+del primer o únic abonament del contracte. Quan el primer abonam ent no sigui suficient 
+per cobrir la totalitat de la garantia definitiva, el que resti pendent de la garantia es retindrà 
+del preu en el següent abonament i així successivament fins cobrir la totalitat de la garantia 
+definitiva. 
+ 
+14.3. En cas d’optar pel dipòsit en metàl·lic (transferència), s’haurà d’ordenar en nom de 
+l’empresa, indicant en el concepte “006_2600 1719”, al número de compte de l’Institut de 
+Cultura de Barcelona que s’indicarà en el document de requeriment de l’ICUB. 
+ 
+14.4. Les garanties que no es constitueixin mitjançant la modalitat de retenció del preu o 
+transferència han de dipositar -se a la Tresoreria de l’Ajuntament (Plaça de Sant Miquel, 
+núm. 1, planta 1, Edifici Novíssim, 08002, Barcelona).  
+ 
+ 
+15. Notificació de l’adjudicació i formalització del contracte 
+ 
+15.1. D’acord amb la previsió de l’article 151 i la Disposició Addicional 15 a de la LCSP, l'acte 
+d’adjudicació serà notificat per mitjans electrònics a les licitadores i en el termini màxim 
+de 15 dies naturals es publicarà en el perfil de contractant. 
+ 
+15.2. D’acord amb l’article 50.1.d) i 153.3 LCSP, el contracte no es podrà formalitzar fins que 
+hagin transcorregut 15 dies hàbils des de la tramesa de la notificació de l'adjudicació a 
+les empreses licitadores. Si un cop finalitzat aquest termini no s'ha interp osat recurs 
+especial previst a l’article 44 LCSP que impliqui la suspensió del procediment, o s'hagués 
+acordat l'aixecament de la suspensió, es requerirà a l’empresa adjudicatària perquè en un 
+termini no superior a 5 dies a partir de la data següent a la d e recepció del requeriment 
+es procedeixi a la formalització del contracte. 
+ 
+15.3. En cas que s’hagi notificat com a adjudicatària a una UTE, aquesta s’ha de constituir 
+formalment en UTE abans de la formalització del contracte. 
+ 
+15.4. D’acord amb l’article 153.4 LCSP, s i per causes imputables a l’adjudicatària no s'ha 
+formalitzat el contracte dins del termini assenyalat , s’entendrà que retira la seva oferta i 
+s’exigirà l’import del 3% del pressupost base de licitació (IVA exclòs ) en concepte de 
+penalitat i l’Ajuntament sol·licitarà la documentació a  la següent licitadora per l’ordre en 
+què hagin quedat classificades les ofertes. 
+15.5. El contracte es perfeccionarà amb la seva formalització en document públic, que es 
+realitzarà mitjançant la signatura de les parts i serà títol suficient per accedir a qualsevol 
+registre públic. En el cas que la data de signatura de les parts del contracte no sigui 
+coincident, es prendrà com a data de formalització la data de signatura per part del 
+representant de l’òrgan de contractació, prèvia signatura de l’adjudicatària. 
+
+--- P28 ---
+   Pàgina 28 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+El document administratiu formalitzat  pot elevar-se a escriptura pública si ho sol· licita 
+l’adjudicatària i les despeses derivades del seu atorgament aniran al seu càrrec.  
+ 
+15.6. D’acord amb l’article 154 LCSP, la formalització del contracte i el document contractual es 
+publicaran en el perfil de contractant i en el DOUE. L’anunci en el perfil de contractant es 
+realitzarà en un termini màxim de 15 dies naturals des del perfeccionament del contracte 
+i en el DOUE en un termini màxim de 10 dies. 
+ 
+ 
+16. Execució del contracte 
+ 
+16.1. L’execució del contracte s’iniciarà en la data indicada a l’acta d’inici. El termini d’execució 
+és de 1 any. 
+ 
+16.2. Abans de l’inici de l’execució el contractista ha d’haver lliurat a través de l’àrea privada de 
+la plataforma electrònica de l’Ajuntament de Barcelona: 
+https://seuelectronica.ajuntament.barcelona.cat/licitacioelectronica el “Document de 
+coordinació empresa rial en prevenció de riscos laborals”, degudament omplert, signat i 
+acompanyat de la documentació que s’hi enumera, per donar compliment al RD 171/2004, 
+que desenvolupa l’article 24 de la Llei 31/1995. Aquest document està disponible al perfil 
+de contractant, on l’empresa contractista també trobarà el document “Manual de prevenció 
+de riscos laborals per empreses externes”, amb les disposicions en matèria de seguretat i 
+salut laboral que resta obligat a complir. No es podrà iniciar el contracte si no s’ha ll iurat 
+aquesta informació, incorrent el contractista en responsabilitat contractual. 
+ 
+ 
+17. Abonaments a la contractista 
+ 
+17.1. D’acord amb l’article 102 LCSP, el preu retribueix la prestació realitzada i inclou l’IVA, que 
+s’indicarà com a partida independent. 
+ 
+17.2. El preu s’abonarà en euros. 
+ 
+17.3. El sistema de determinació del preu del contracte es fixa a partir de la suma del cost de les 
+prestacions que composen l’objecte del contracte. 
+ 
+17.4. La contractista ha de presentar la factura electrònica corresponent a les prestacions 
+executades en el període d’un mes. Cada factura serà revisada i conformada en el termini 
+màxim de 10 dies naturals. En cas de disconformitat, la factura serà retornada a la 
+contractista, atorgant-li un termini màxim de 10 dies naturals a comptar des de l'endemà 
+al de la recepció per efectuar observacions o presentar nova factura amb les rectificacions 
+escaients. 
+ 
+17.5. La contractista i, en el seu cas, la subcontractada, ha d’incloure, en la/es factura/es que 
+presenti les dades especificades en la capçalera del present plec.. 
+ 
+ 
+ 
+ 
+ 
+
+--- P29 ---
+   Pàgina 29 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+18. Revisió de preus 
+ 
+D’acord amb la previsió de l’article 103 LCSP, e n aquest contracte no es podrà revisar el 
+preu durant la seva durada, incloent les pròrrogues. 
+ 
+ 
+19. Responsable del contracte 
+ 
+19.1. Es designa el Sr. Manel Carrere Navarro, cap del departament de Sistemes i Recursos 
+Externs de l’ICUB, com la persona responsable del contracte, a qui li correspon supervisar 
+l’execució, adoptar les decisions i dictar les instruccions necessàries per assegurar la 
+correcta realització de la prestació pactada , tot d’acord amb la previsió de l’article  62.1 
+LCSP. 
+ 
+19.2. Al responsable del contracte també li correspon, amb caràcter general, reforçar el control 
+del compliment del contracte i agilitzar la solució d’incidències que pugin aparèixer durant 
+la seva execució, i, en particular: 
+ 
+• Promoure i convocar les reunions que resultin necessàries amb l’objecte de solucionar 
+qualsevol incident en l’execució del contracte en el sentit que millor convingui als 
+interessos públics. De cada reunió  aixecarà acta que haur à de ser signada  pel 
+contractista. 
+• Resoldre les incidències que pugin sorgir en l’execució del contracte, seguint el 
+procediment establert a l’article 97 del Reglament General de contractes de les 
+Administracions públiques. 
+• Informar els expedients de reclamació de danys i perjudicis i de requisa de garantia 
+definitiva. 
+• Informar de la devolució o cancel·lació de garanties. 
+• Informar sobre el compliment de les condicions especials i essencials d’execució del 
+contracte, com també del correcte compliment de les millores que van ser proposades 
+per la contractista i que van ser valorades per a la seva adjudicació. 
+• Establir les directrius oportunes en cada cas, amb la possibilitat de requerir a la 
+contractista en qualsevol moment informació sobre l’estat d’execució del contracte  i 
+del compliment de les obligacions, terminis i actuacions. 
+• Ordenar en cas d’urgent necessitat les mesures precises per tal d’aconseguir o 
+restablir el bon ordre durant l’execució del contracte i ordenar les mesures precises 
+quan la contractista o persones que depenguin d’aquesta incorrin en actes o omissions 
+que comprometin o pertorbin la bona marxa del contracte, sens e perjudici de 
+l’obligació de donar compte a l’òrgan de contractació. 
+• Dirigir les instruccions a  la contractista, sempre que no suposin una modificació de 
+l’objecte del contracte ni siguin contràries al que preveu la documentació contractual. 
+• Inspeccionar la part de la prestació subcontractada. 
+• Quan sigui necessari, auditar, per si o per mitjà de tercer, la veracitat de les 
+manifestacions efectuada per la contractista i comprovar l’existència i aplicació de les 
+polítiques de compliance.  
+• Informar a l’òrgan de contractació sobre els possibles incompliments de les 
+obligacions previstes en el contracte, i, en el seu cas, proposarà l’inici del procediment 
+d’imposició de penalitats o de resolució del contracte. 
+• Qualsevol altre funció prevista en els plecs o indicada per l’òrgan de contractació.  
+ 
+ 
+
+--- P30 ---
+   Pàgina 30 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+20. Condicions especials i generals d’execució i obligacions 
+de la contractista 
+ 
+ 
+20.1. CONDICIONS ESPECIALS D’EXECUCIÓ  
+ 
+D’acord amb l’article 202 LCSP, s’estableixen les condicions especials d’execució  
+següents:  
+ 
+ 
+20.1.1. Mesura social. El pagament directe del preu a les empreses subcontractades 
+ 
+Quan una empresa subcontractista al·legu i morositat de l’empresa contractista en el 
+pagament del preu que li correspongui per la prestació realitzada, segons les obligacions 
+de pagament del preu establertes a la Llei 3/2004, de 29 de desembre, de lluita contra 
+la morositat en les operacions comerc ials, s’estableix com a obligació contractual entre 
+les parts, que l’òrgan de contractació pagui directament a l’empresa subcontractista.  
+ 
+Davant el requeriment d’una empresa subcontractista, l’òrgan de contractació donarà 
+audiència a l’empresa contractista perquè en el termini màxim de deu dies al·legui el 
+que cregui convenient. Si no justifica l’impagament del preu, l’òrgan de contractació farà 
+el pagament directament a l’empresa subcontractista amb detracció del preu al 
+contractista principal i amb efectes alliberadors. 
+20.1.2. Mesura social. L’acreditació de pagament en termini a les empreses subcontractades 
+ 
+L’empresa contractista ha de  presentar la documentació que justifiqui el compliment 
+efectiu dels terminis d'abonament a les empreses subcontractistes, quan sigui requerida 
+per la persona responsable del contracte i, en tot cas, una vegada finalitzada la prestació. 
+ 
+No s'admetran pactes entre la contractista i subcontractista  que superin el termini de 
+pagament establert per l'ajuntament per al contractista. 
+ 
+Aquesta condició es considerarà essencial i el seu incompliment comportarà la imposició 
+d'una penalitat de com a màxim el 10% de l'import d’adjudicació. 
+20.1.3. Manteniment de les condicions laborals de les persones que executen el contracte durant 
+tot el període contractual 
+ 
+L’empresa contractista ha de mantenir, durant la vigència del contracte, les condicions 
+laborals i socials de les persones treballadores ocupades en l’execució del contracte, 
+fixades en el moment de presentar l’oferta, segons el conveni que sigui d’aplicació. 
+ 
+La persona responsable del contracte podrà requerir a l’empresa contractista que declari 
+formalment que ha complert l ’obligació. Així mateix, la persona  responsable del 
+contracte o l’òrgan de contractació podran requerir als òrgans de representació de les 
+persones treballadores que informin al respecte. 
+ 
+Aquesta condició té el caràcter d’obligació essencial del contracte i el seu incompliment 
+podrà ser objecte de penalització com a penalitat molt greu o causa d’extinció 
+contractual. 
+ 
+ 
+
+--- P31 ---
+   Pàgina 31 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+20.1.4. Recollida de dades desagregades per sexe 
+ 
+Per poder fer una anàlisi amb perspectiva de gènere és imprescindible disposar de dades 
+desagregades per sexe de totes les persones que tenen relació amb el servei, ja sigui 
+com a usuàries, proveïdores o personal contractat. La mesura és d’especial signifi cació 
+en tots aquells contractes en què tingui lloc atenció directa a persones usuàries així com 
+en aquells amb mà d’obra intensiva. 
+ 
+L’entitat adjudicatària aportarà totes les dades relatives a les persones amb relació amb 
+la prestació, ja es tracti d’usuaris/àries, proveïdores o personal contractat, que li siguin 
+requerides per l’òrgan de contractació durant l’execució del contracte, desagregades per 
+sexe. 
+ 
+20.1.5. Conciliació corresponsable del temps laboral, familiar i personal 
+La contractista, en el termini de deu dies posteriors a la data de formalització del 
+contracte, ha de presentar a la persona responsable del contracte una declaració que 
+detalli, com a mínim, una mesura de foment de la conciliació corresponsable del temps 
+laboral, familiar i personal que serà d’aplicació a les persones que executin el contracte.   
+En cas que les mesures descrites estiguin integrades en un Pla d’Igualtat o altre 
+document estratègic, la declaració responsable s’acompanyarà d’aquest document.      
+Les mesures poden consistir en la flexibilització, adaptació o racionalització dels horaris, 
+el foment del teletreball, la implantació de serveis de cura o assistencials, o la millora 
+dels permisos i excedències que estableix la legislació aplicable per fa cilitar l’atenció a 
+menors o a persones dependents.   
+Si l’empresa motiva les raons per no poder aportar aquesta documentació en el termini 
+atorgat, rebrà les indicacions, l’ajut i l’assessorament municipal i se li concedirà un nou 
+termini perquè aporti la informació de les pràctiques requerides.   
+L’incompliment d’aportació del document que detalli les mesures de foment de la 
+conciliació corresponsable del temps laboral, familiar i personal després de rebre 
+assessorament suposarà la imposició d’una penalitat econòmica d’un 1% del preu del 
+contracte, que s’incrementarà mensualment fins a un màxim del 10% del preu.   
+La contractista, abans de la recepció del contracte, ha de lliurar a la persona responsable 
+del contracte un informe final sobre l’aplicació de les mesures.   
+S’annexa el Protocol elaborat per la Direcció de Feminismes i LGTBI que inclou el 
+procediment d’aplicació d’aquesta condició especial d’execució, així com el model de 
+declaració per a la contractista.   
+ 
+20.1.6. Accessibilitat universal  
+  
+La contractista ha de tenir en compte la Convenció de les Nacions Unides sobre el dret 
+de les persones amb diversitat funcional, així com els criteris d’accessibilitat universal i 
+del disseny universal o disseny per a totes les persones, segons definició del Reial decret 
+legislatiu 1/2013, de 29 de novembre, text refós de la Llei general de drets de persones 
+amb diversitat funcional i la seva inclusió social.   
+ 
+
+--- P32 ---
+   Pàgina 32 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+La persona responsable del contracte podrà requerir una certificació específica en 
+qualsevol moment de l’execució. L’incompliment de les mesures a favor del dret de les 
+persones amb diversitat funcional, així com els criteris d’accessibilitat universal i d el 
+disseny universal o disseny per a totes les persones, es tipifiquen com a falta molt greu 
+i podran ser causa de penalització econòmica o d’extinció del contracte.   
+ 
+20.1.7. Seguretat de la informació (ENS) 
+ 
+Per executar les prestacions objecte del contracte, la contractista tindrà accés als 
+sistemes d’informació següents: Plataforma digital de catàleg i adquisició d’entrades.   
+ 
+L’adjudicatària haurà d’implantar i mantenir, durant tota la vigència del contracte, les 
+mesures tècniques i organitzatives necessàries per garantir el compliment del Reial 
+decret 311/2022, de 3 de maig, pel qual es regula l’Esquema Nacional de Seguretat 
+(ENS). 
+ 
+D’acord amb el que estableix aquest Reial decret, l’ENS té per objecte determinar les 
+polítiques de seguretat adequades i establir els principis bàsics i els requisits mínims 
+necessaris per a la protecció dels sistemes d’informació i de la informació gestionada per 
+les administracions públiques. 
+ 
+L’adjudicatària haurà de complir amb tots els requisits i mesures recollits a l’Annex   
+relatiu a la seguretat dels sistemes d’informació d’acord amb l’ENS. 
+ 
+El  contractista resta obligat a sotmetre’s a la normativa nacional i de la Unió Europea 
+en matèria de protecció de dades. Aquesta obligació té el caràcter d'obligació contractual 
+essencial de conformitat amb el que disposa la lletra f) de l'apartat 1 de l'article 211  
+ 
+ 
+20.2. CONDICIONS GENERALS D’EXECUCIÓ  
+ 
+  La contractista quedarà vinculada per l’oferta que hagi presentat. 
+ 
+ 
+20.3. OBLIGACIONS DE LA CONTRACTISTA 
+ 
+20.3.1. A més de les obligacions establertes en la LCSP, la contractista està obligada a: 
+ 
+a) Especificar les persones concretes que executaran les prestacions i acreditar la seva 
+afiliació i situació d'alta a la Seguretat Social, prèviament a l'inici de l'execució del 
+contracte.  
+ 
+b) D’acord amb la previsió de l’article 130.6 LCSP, quan sigui d’aplicació la subrogació 
+del personal que executa el contracte, serà responsable de respondre dels salaris 
+impagats i de les cotitzacions a la Seguretat Social. 
+ 
+c) Durant la vigència del contracte, comunicar prèviament a l'Ajuntament qualsevol 
+substitució o modificació d'aquelles persones i acreditar que la seva situació laboral 
+s'ajusta a dret. 
+ 
+
+--- P33 ---
+   Pàgina 33 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+d) Facilitar la informació que s’estableix a  la Llei 19/2014, del 29 de desembre, de 
+transparència, accés a la informació pública i bon govern. 
+ 
+e) Designar una persona responsable de la bona marxa dels treballs i el comportament 
+del personal; també ha de fer d'enllaç amb els corresponents serveis municipals i el 
+responsable del contracte.  
+ 
+f) Fer una correcta gestió ambiental del servei, prenent les mesures necessàries per 
+minimitzar els impactes que aquest pugui ocasionar (com ara els impactes acústics, 
+sobre l’entorn, fer una correcta gestió dels residus i els embalatges i altres mesures 
+que siguin adients a l'objecte del contracte) d’acord amb la legislació vigent.  
+ 
+g) Lliurar tota la documentació necessària pel compliment del contracte en català. 
+ 
+h) Lliurar tota la documentació que en qualsevol moment de la vigència del contracte, 
+i en tot cas anualment, li sigui requerida per la responsable del contracte respecte 
+l’efectiu compliment de les obligacions i compromisos assumits per l'empresa pel 
+que fa a legislació dels drets de les persones amb discapacitat, la contractació de 
+persones amb particulars dificultats d'inserció al mercat laboral, i la subcontractació 
+de Centres Especials de Treball d’Iniciativa Social i/o Empreses d'Inserció, i els 
+requisits i obligacions contractuals ambientals que s’estableixin als plecs 
+ 
+i) Complir les condicions salarials dels treballadors de conformitat amb el Conveni 
+Col·lectiu sectorial aplicable. 
+ 
+j) Complir amb la normativa general sobre prevenció de riscos laborals. 
+ 
+k) No contravenir, en l’execució d’aquest contracte,  les resolucions de l’ONU relatives 
+al compliment de les disposicions de dret internacional mediambiental, social i 
+laboral que vinculin a l’Estat, d’acord amb el que estableix l’art. 201 LCSP. 
+ 
+l) Sense perjudici del que estableixi el conveni aplicat per la contractista, no podrà 
+satisfer salaris per un import inferior a l’establert al conveni sectorial de referència 
+indicat a la Clàusula 2 del present plec. 
+m) Comunicar per escrit a l’Ajuntament el/s subcontracte/s que pretengui celebrar 
+assenyalant la part de la prestació que pretengui subcontractar i la identitat i aptitud 
+del subcontractista. Un cop signat/s els subcontractes, els haurà d’aportar dins dels 
+15 dies naturals següents a la seva subscripció. L’incompliment d’aquesta obligació 
+pot comportar una penalitat econòmica de fins al 5% del preu del contracte. 
+n) Presentar per a la seva aprovació, dins del termini de 15 dies naturals des de la 
+formalització del contracte, un programa de treball amb planificació detallada de 
+l'execució de cadascuna de les diverses fases i la seva quantia, en què es realitzaran 
+els treballs. 
+ 
+o) Totes aquelles obligacions que s’hagin establert en aquest plec. 
+ 
+ 
+ 
+ 
+ 
+
+--- P34 ---
+   Pàgina 34 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+20.3.2. Obligacions en l’àmbit de la confidencialitat 
+ 
+Així mateix, la contractista i les subcontractistes estan obligades a guardar reserva 
+respecte de les dades o antecedents que no siguin públics o notoris dels que hagin tingut 
+coneixement amb ocasió de l’execució del contracte, complint durant el termini mínim 
+de cinc anys les obligacions de confidencialit at exigides a l’article 133.2 LCSP. La 
+contractista, les subcontractistes i el seu personal hauran de respectar, en tot cas, les 
+prescripcions establertes en la normativa sobre protecció de dades i , especialment, la 
+Llei Orgànica 3/2018, de 6 de desembre, de Protecció de Dades de Caràcter Personal i 
+Garanties dels Drets Digitals i normes que la desenvolupin. La contractista se sotmetrà 
+en cada moment a les instruccions municipals en matèria de mesures de seguretat.  
+ 
+ 
+21. Modificació del contracte 
+ 
+21.1. D’acord amb les previsions dels articles 203 i següents LCSP, perfeccionat el contracte, 
+l’òrgan de contractació el podrà modificar per les causes que seguidament s’indiquen. En 
+cap cas l’import total de les modificacions pot incrementar més del 20 % del preu inicial 
+del contracte ni incorporar nous preus contradictoris, tot d’acord amb les previsions de 
+l’article 204 LCSP. La modificació requerirà informe previ de la persona responsable del 
+contracte. 
+ 
+Causes previstes de modificació: 
+ 
+- Suport a nous projectes relacionats amb tecnologies web que no estaven 
+contemplats a l’ecosistema web de l’ICUB. 
+ 
+Tal i com estableix l’article 204.1 lletra b) de la LCSP la modificació no pot suposar 
+l’establiment de nous preus unitaris no previstos en el contracte. 
+ 
+Tal i com estableix la disposició addicional 33a de la LCSP, en cas que, dins de la vigència 
+del contracte, les necessitats reals siguin superiors a les estimades inicialment, es podrà 
+modificar el contracte en els termes que estableix l’article 204 de la LCSP. En cap cas 
+l’import total de les modificac ions pot incrementar més del 20% del preu inicial del 
+contracte ni incorporar nous preus contradictoris, tot d’acord amb les previsions de l’article 
+204 LCSP. La modificació es tramitarà abans que s’esgoti el  pressupost màxim aprovat 
+inicialment. 
+ 
+21.2. Es pot modificar el contracte per les causes imprevistes establertes en l’article 205.2 i 206 
+LCSP en les condicions i requisits establerts legalment. 
+ 
+El procediment per aquesta modificació requerirà l’audiència a l’empresa contractista i, si 
+escau, del redactor del projecte o de les especificacions tècniques, i la seva formalització 
+en document administratiu. 
+ 
+ 
+22. Recepció i termini de garantia 
+ 
+22.1. La constatació de la correcta execució de les prestacions i la seva posterior recepció 
+s’efectuarà mitjançant acta de conformitat, que s’estendrà dins el termini  d’un mes 
+
+--- P35 ---
+   Pàgina 35 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+següent al seu lliurament o realització, si es troben en estat de ser rebudes i a satisfacció 
+de l’ICUB, tot d’acord amb les previsions de l’article 210 LCSP. 
+ 
+22.2. En el present contracte es fixa un termini de garantia d’1 any, atesa la seva naturalesa i 
+característiques i d’acord amb l’informe motivat que figura en l’expedient. 
+ 
+ 
+23. Subcontractació 
+ 
+23.1. La contractista pot subcontractar amb tercers la realització parcial de la prestació amb el 
+compliment dels requisits i obligacions establerts als article 215 i 216 LCSP. 
+L’incompliment d’aquestes estipulacions legals comportarà les conseqüències establertes 
+a l’article 215.3 LCSP. 
+ 
+ D’acord amb la previsió de l’article 215.2.b) LCSP, el/la contractista haurà de comunicar 
+per escrit la seva intenció de celebrar els subcontractes  assenyalant la part de la 
+subcontractació que pretén subcontractar i la identitat, dades de contacte i repr esentant 
+o representants legals del/de la subcontractista, i justificant suficientment l’aptitud 
+d’aquest per a executar-la. 
+ 
+23.2. D’acord amb la previsió de l’article 215.2.e) LCSP, l’empresa contractista haurà de 
+realitzar directament, sense possibilitat de subcontractar -les, les següents activitats que 
+es consideren d’especial rellevància o característiques critiques, segons es motiva en 
+l’expedient: 
+• La coordinació global dels projectes web.    
+• La planificació i seguiment de projectes.    
+• La interlocució amb l’ICUB i la resta d’agents implicats.    
+• La supervisió de l’execució i control del servei.    
+ 
+23.3. L’empresa contractista està obligada a abonar a les empreses subcontractistes el preu 
+pactat en els terminis i condicions que estableix l’article 216 LCSP. D’acord amb les 
+previsions de l’article 217. 
+ 
+Per tal d'assegurar el compliment d’obligació del pagament en termini a les empreses 
+subcontractades, l’empresa adjudicatària ha de presentar la relació detallada i els 
+justificants de pagament establerts a l’article 217.1 LCSP. L’incompliment d’aquestes 
+obligacions es considera greu amb imposició de les penalitats que corresponguin  
+ 
+23.4. Mesura social. No operar il·legalment en paradisos fiscals . Les subcontractistes no han 
+de realitzar operacions financeres considerades delictives (com ara, delictes de blanqueig 
+de capitals, frau fiscal o contra la Hisenda Pública) en paradisos fiscals, -segons la llista 
+de països elaborada per les Institucions Europees o avalada per aquestes o, en el seu 
+defecte, per l'Estat espanyol-, o fora d'ells.  
+ 
+En cas que els tercers subcontractats  tinguin relacions legals amb paradisos fiscals , la 
+contractista ha d’informar d’aquestes relacions a l’òrgan de contractació i presentar -li la 
+documentació descriptiva dels moviments financers i tota la informació relativa a aquestes 
+actuacions de les subcontractistes. 
+ 
+23.5. La contractista està obligada a abonar a les subcontractistes el preu pactat en els terminis 
+i condicions que estableix l’article 216 LCSP, d ’acord amb les previsions de l’article 217 
+
+--- P36 ---
+   Pàgina 36 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+LCSP. La contractista està obligada a abonar a les subcontractistes el preu pactat en un 
+termini que no pot ser més des favorable que el previst en la L lei 3/2004, de 29 de 
+desembre, que estableix les mesures de lluita contra la morositat. 
+ 
+23.6. La persona responsable del contracte podrà requerir durant l’execució del contracte la  
+verificació del pagament del preu a  les subcontractistes. Així mateix, acabat el termini 
+d'execució i abans de la liquidació, la contractista ha de presentar un document que 
+justifiqui el compliment efectiu dels terminis d'abonament a les subcontractistes. 
+ 
+23.7. Quan la subcontractista o subministradora exerceixi davant la contractista principal, en 
+seu judicial o arbitral, accions dirigides a l'abonament de les factures una vegada excedit 
+el termini fixat segons el que preveu l’article 216.2, l'òrgan de contractació, ha de retenir 
+provisionalment la garantia definitiva, que no es pot tornar fins que la contractista acrediti 
+la satisfacció íntegra dels drets declarats en la resolució judicial o arbitral ferma que posi 
+terme al litigi. A aquests efectes, la contractista principal ha de posar en coneixement de 
+l’òrgan de contractació l’exercici de qualsevol tipus d’acció dirigida a l’abonament de les 
+factures per les  subcontractistes o subministradores. 
+ 
+ 
+24. Cessió del contracte 
+ 
+En el present contracte resta prohibida la cessió. 
+ 
+ 
+25. Demora en les prestacions 
+ 
+25.1. La contractista està obligada a complir el contracte dins el termini total i, si és el cas, 
+parcials, fixats per a la seva realització. 
+ 
+25.2. D’acord amb l’article 193.2 LCSP, la mora de la contractista en l’execució del contracte no 
+necessitarà intimació prèvia per part de l’ ICUB. Quan la contractista, per causes a ella 
+imputables, hagués incorregut en demora respecte al compliment del termini total, 
+l'Administració podrà optar per la resolució del contracte o per la imposició de les 
+penalitzacions previstes a l’article 193.3 LCSP  (penalitzacions diàries en la proporció de 
+0,60 euros per cada 1.000 euros del preu del contracte (IVA exclòs)).  
+ 
+25.3. Cada vegada que les penalitzacions per demora arribin a un múltiple del 5% del preu del 
+contracte (IVA exclòs), l’òrgan de contractació podrà resoldre el contracte o acordar-ne la 
+continuïtat amb imposició de noves penalitzacions. 
+ 
+25.4. La contractista podrà procedir a la suspensió del compliment del contracte per manca de 
+pagament, sempre que la demora sigui superior a quatre mesos.  
+ 
+ 
+26. Responsabilitat en l’execució del contracte  
+ 
+26.1. La contractista resta subjecta a les responsabilitats i penalitats establertes amb caràcter 
+general en la LCSP i, especialment, les prescrites en l’article 201  LCSP en quan a les 
+obligacions socials, ambiental i laborals. A més, es tipifiquen els incompliments i penalitats 
+següents: 
+
+--- P37 ---
+   Pàgina 37 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+26.1.1. INCOMPLIMENTS MOLT GREUS 
+ 
+• L’incompliment de les obligacions contractuals essencials previstes en aquest plec. 
+• L’incompliment o compliment defectuós de les obligacions i/o condicions d’execució 
+del contracte establertes en aquest plec i en el PPT, quan produeixi un perjudici molt 
+greu i no doni lloc a la resolució del contracte. 
+• L’incompliment de les prescripcions sobre senyalització i seguretat de tercers en les 
+prestacions. 
+• L’incompliment molt greu de les obligacions derivades de la normativa general sobre 
+prevenció de riscos laborals. 
+• La no presentació dels documents acreditatius de la retribució del personal en el 
+termini indicat pel responsable del contracte. 
+• Les actuacions que, per acció o omissió, generen riscos greus sobre el medi ambient 
+d’acord amb la legislació vigent. 
+• L’incompliment de l’obligació de reserva en la nova contractació de personal,   
+establerta en el present plec. 
+• L’establiment de pactes entre contractista i subcontractista que superin el termini 
+de pagament establert per l’Ajuntament per a la contractista. 
+• L’incompliment dels terminis de pagament amb contractistes i proveïdors. 
+• L’incompliment de les resolucions de l’ONU relatives al compliment de les 
+disposicions de dret internacional mediambiental, social i laboral que vinculin a 
+l’Estat. 
+• L’incompliment molt greu de les regles de conducta definides en la Clàusula 29 
+d’aquest plec, si concorre dolo, culpa o negligència, amb imposició de penalitats, 
+segons la previsió de l’article 192.1 LCSP, d’acord amb el que preveu l’article 
+211.1.f) LCSP, i eventual determinació de causa de prohibició de contractar segons 
+la previsió de l’article 71.2.c) LCSP. 
+ 
+26.1.2. INCOMPLIMENTS GREUS 
+ 
+• La falsedat de la declaració de la contractista o subcontractista de no tenir cap relació 
+financera o econòmica en un paradís fiscal o falsedat perquè la relació no és legal, 
+segons estableix el Decret d’Alcaldia de 19 de maig de 2016. 
+• L’incompliment o compliment defectuós de les obligacions i/o condicions d’execució 
+del contracte establertes en aquest plec i en el plec de condicions tècniques, quan 
+no constitueixi incompliment molt greu. 
+• L’incompliment de les prescripcions municipals sobre comunicació de les 
+prestacions. 
+• L’incompliment, que no constitueixi incompliment molt greu, de les obligacions 
+derivades de la normativa general sobre prevenció de riscos laborals. 
+• L’incompliment o compliment defectuós de les obligacions i/o condicions d’execució 
+del contracte establertes en aquest plec i en el PPT, quan no constitueixi 
+incompliment molt greu. 
+• L’incompliment de les condicions especials d’execució establertes en aquest plec, 
+quan no se’ls hi hagi atribuït el caràcter d’obligacions contractuals essencials.  
+• L’incompliment greu de les regles de conducta definides en la Clàusula 29 d’aquest 
+PCAP, si no concorre dol , culpa o negligència, amb imposició de penalitats, segons 
+la previsió de l’article 192.1 LCSP, d’acord amb el que preveu l’article 211.1.f) LCSP 
+i eventual determinació de causa de prohibició de contractar segons la previsió de 
+l’article 71.2.c) LCSP. 
+ 
+
+--- P38 ---
+   Pàgina 38 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+26.1.3. INCOMPLIMENTS LLEUS 
+ 
+• L’incompliment o compliment defectuós de les obligacions i/o condicions d’execució 
+del contracte establertes en aquest plec i en el plec de condicions tècniques, quan 
+no constitueixi incompliment molt greu o greu. 
+• L’incompliment, qu e no constitueixi incompliment molt greu o greu, de les 
+obligacions derivades de la normativa general sobre prevenció de riscos laborals.  
+• L’incompliment lleu de les condicions especials d’execució establertes en aquest 
+plec, quan no se’ls hi hagi atribuït el caràcter d’obligacions contractuals essencials.  
+• L’incompliment lleu de les regles de conducta definides en la Clàusula 29 d’aquest 
+PCAP, si no concorre dolo, culpa o negligència, amb imposició de penalitats, segons 
+la previsió de l’article 192.1 LCSP, d’acord amb el que preveu l’article 211.1.f) LCSP. 
+ 
+ 
+26.1.4. PENALITATS CONTRACTUALS 
+ 
+Independentment del rescabalament per danys i perjudicis, en cas d'incompliment que 
+no produeixi resolució del contracte, l' ICUB pot aplicar les penalitats següents, 
+graduades en atenció al grau de perjudici, perillositat i/o reiteració: 
+ 
+• Incompliments molt greus: multa de fins a un 10% del preu. 
+ 
+• Incompliments greus: multa de fins a un 6% del preu. 
+ 
+• Incompliments lleus: multa de fins a un 3% del preu. 
+ 
+En cas que la contractista subcontracti part de l’execució del contracte sense donar 
+compliment a l’obligació legal de la seva comunicació a l’ ICUB, s’imposarà a  la 
+contractista una penalitat de fins a un 50 % de l’import del subcontracte o es podrà 
+resoldre el contracte si comporta incompliment de l’obligació principal del contracte . 
+ 
+En cas que s’estableixin pactes entre la contractista i la subcontractista que superin el 
+termini de pagament establert per l’ ICUB per a la contractista, comportarà la imposició 
+d’una penalitat de com a màxim el 10% de l’import d’adjudicació. 
+ 
+El responsable del contracte, en el cas que consideri que la contractista ha incorregut en 
+alguna de les causes enumerades anteriorment d’incompliment susceptible de penalitat, 
+ha d’elaborar un informe indicant els incompliments detectats així com les seves 
+corresponents penalitats, i el comunicarà a la contractista per tal que pugu i fer les 
+al·legacions que consideri oportunes en el termini màxim de 15 dies hàbils a comptar 
+des del seu lliurament degudament acreditat. Finalitzat aquest termini el/la responsable 
+del contracte estudiarà les al· legacions, si n ’hi ha , i elevarà la proposta definitiva 
+d’imposició a l’òrgan de contractació per a l’aprovació de la corr esponent resolució 
+d’imposició. Aquesta resolució serà immediatament executiva.  
+ 
+De conformitat amb la Sentència del Tribunal Suprem de data 21 de maig de 2019, la 
+imposició de penalitats no està subjecta a cap termini de caducitat. 
+ 
+L'import de les penalitzacions per demora pot fer -se efectiu deduint -lo en el/s 
+document/s comptable/s de reconeixement de l'obligació, sense perjudici que la garantia 
+respongui de l'efectivitat d'aquelles en els termes legalment previstos. 
+
+--- P39 ---
+   Pàgina 39 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+L’ICUB podrà aplicar l’import de les penalitzacions, total o parcialment, en compensació 
+de deutes de  la contractista, amb independència dels danys i perjudicis que pugui 
+reclamar. 
+ 
+En virtut de les prerrogatives establertes als articles 190 i 196 de la LCSP, l’òrgan de 
+contractació pot –un cop escoltada la contractista- declarar la responsabilitat causada a 
+tercers o a l’ICUB que li sigui imputable arran de l’execució del contracte, determinar la 
+indemnització de danys i perjudicis i procedir a l’execució total o parcial de la garantia 
+definitiva constituïda, a més a més, a aplicar la penalitat corresponent. 
+ 
+ 
+27. Resolució del contracte  
+ 
+27.1. El present contracte podrà ser resolt per qualsevol de les causes previstes als articles 211 
+i 313 LCSP. 
+ 
+27.2. A part de les establertes en el present plec, constitueixen causes específiques de resolució: 
+ 
+1) La demora en l’inici de les prestacions. 
+2) L’incompliment de les obligacions derivades de la normativa general sobre prevenció 
+de riscos laborals. 
+3) L’incompliment de la normativa municipal sobre comunicació de les prestacions . 
+4) L’incompliment de qualsevol de les condicions ambientals establertes en aquest plec 
+i en el PPT. 
+5) L'incompliment de les clàusules i obligacions essencials del contracte , incloent les 
+condicions especials  d'execució quan aquest incompliment hagi estat qualificat 
+d'infracció greu i concorre dol, culpa o negligència de l'empresa i , si es tracta de 
+clàusules essencials, sempre que hagi donat lloc a la imposició de penalitats o a la 
+indemnització de danys i perjudicis. 
+6) L’incompliment amb dol i mala fe de les previsions del Decret d’Alcaldia de 19 de 
+maig de 2016 de paradisos fiscals. 
+7) La situació de la contractista durant l’execució del contracte en causa legal de 
+prohibició de contractar. 
+8) Satisfer salaris per imports inferiors als establerts al conveni sectorial de referència 
+indicat a la Clàusula 2 d’aquest plec. 
+9) L’incompliment de les resolucions de l’ONU relatives al compliment de les 
+disposicions de dret internacional mediambiental, social i laboral que vinculin a 
+l’Estat. 
+10) L’incompliment reiterat de qualsevol de les condicions especials d’execució 
+establertes en aquest plec que no tinguin caràcter d’obligació contractual essencial.  
+11) Les altres establertes legalment per aquest tipus de contracte. 
+ 
+ 
+28. Recursos legals de les licitadores 
+ 
+28.1. Són susceptibles de recurs especial en matèria de contractació les actuacions previstes a 
+l’article 44.2 LCSP. Aquest recurs té caràcter potestatiu, i s’interposarà davant el Tribunal 
+Català de Contractes del S ector Públic en el termini de 15 dies hàbils . Contra els actes 
+susceptibles de recurs especial no procedeix la interposició de recursos administratius 
+ordinaris.  
+
+--- P40 ---
+   Pàgina 40 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Alternativament, contra les actuacions susceptibles de recurs especial en matèria de 
+contractació es podrà interposar recurs contenciós administratiu  davant la Secció 
+contenciosa administrativa dels Tribunals d’Instància de Barcelona, de conformitat amb la 
+Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa administrativa, en 
+el termini de dos mesos comptats des del dia següent al de la recepció de la notificació 
+de la resolució expressa. En cas que la resolució no sigui expressa, el ter mini serà de sis 
+mesos comptats des del següent al qual, d’acord amb la seva normativa específica, 
+s’hauria de produir l’acte presumpte.  
+ 
+28.2. Contra els actes que adopti l’òrgan de contractació en relació amb els efectes, compliment 
+i extinció d’aquest contracte que no siguin susceptibles de recurs especial en matèria de 
+contractació d’acord amb l’article 44 LCSP, procedirà la interposició del r ecurs d’alçada 
+davant l’Alcaldia, en el termini d'un mes comptat a partir del dia següent al de la 
+corresponent publicació o recepció de la notificació, segons escaigui. Contra la desestimació 
+tàcita del recurs d’alçada, que s'entendrà produïda un cop tran scorregut el termini de tres 
+mesos comptat des del dia següent al de la seva interposició sense que s'hagi dictat i 
+notificat resolució expressa, es pot interposar recurs contenciós administratiu davant la 
+Secció contenciosa administrativa del Tribunal d’I nstància de Barcelona, de conformitat 
+amb el que disposa la Llei 29/1998, de 13 de juliol, reguladora de la jurisdicció contenciosa 
+administrativa.   
+ 
+ 
+29. Transparència, integritat i conflicte d’interessos 
+ 
+29.1. Obligacions en matèria de transparència i accés a la informació pública: 
+ 
+Lliurament d’informació per a publicitat activa: L’adjudicatària resta obligada a facilitar la 
+informació referent a les activitats directament relacionades amb l’exercici de funcions 
+públiques, la gestió de serveis públics i la percepció de fons públics establerta en el Títol 
+II de la Llei 19/2014, de 29 de desembre, de transparència, accés a la informació pública 
+i bon govern. 
+ 
+Retribucions de les persones directives : Si el volum de negoci de l’a djudicatària vinculat 
+a activitats dutes a terme per compte de les administracions públiques supera el 25% del 
+seu volum general, aquesta resta obligada a informar de les retribucions percebudes pels 
+seus càrrecs directius, o bé, en cas contrari, presentar una declaració responsable 
+informant del percentatge estimat que han suposat en el volum de negoci les activitats 
+directament relacionades amb les administracions públiques durant el darrer exercici 
+tancat. 
+ 
+Personal adscrit : L’adjudicatària haurà de lliurar, a l’inici del contracte i, si s’escau, 
+anualment fins a la seva finalització, la relació dels llocs ocupats per personal adscrit al 
+contracte que comportin dur a terme una activitat, un servei o una obra amb caràcter 
+permanent en una dependència o un establiment públic, així com el règim de dedicació i 
+el règim retributiu d’aquest personal i les tasques que duu a terme. 
+ 
+Dret d’accés a la informació pública: En compliment de les obligacions de transparència a 
+les quals resta sotmesa, la contractista es compromet a facilitar, en el termini i en les 
+condicions que s’estableixi en cada requeriment, aquella informació que li sigui requerida 
+per tal de fer efectiu el dret d’accés exercit pels ciutadans, en relació a la prest ació 
+contractada. 
+
+--- P41 ---
+   Pàgina 41 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Qualitat dels serveis públics: Les licitadores hauran de lliurar un compromís explicitant les 
+condicions i obligacions que assumeixen en relació a la qualitat, l’accés al servei i els 
+requisits de prestació del servei, els drets i els deures dels usuaris, les facultats.  
+ 
+L’incompliment d’aquestes obligacions es regira d'acord amb el règim sancionador de la 
+Llei 19/2014, de 29 de desembre. 
+ 
+29.2. De conformitat amb allò establert en els articles 1. 1 i 64 de la LCSP, les licitadores i 
+contractistes assumeixen les obligacions següents: 
+1. Respectar els principis d’igualtat, lliure concurrència, transparència i integritat.  
+2. No sol·licitar, directament o indirectament, que un càrrec o empleat públic influeixi 
+en l’adjudicació del contracte. 
+3. Respectar els principis de lliure mercat i de concurrència competitiva, i abstenir-se de 
+realitzar conductes que tinguin per objecte o puguin produir l’efecte d’impedir, 
+restringir o falsejar la competència, com per exemple els comportaments col·lusoris 
+o de competència fraudulenta (ofertes de resguard, eliminació d’ofertes, assignació 
+de mercats, rotació d’ofertes, etc.). 
+4. Denunciar a l'òrgan de contractació o a la Direcció de Serveis d’Anàlisi, com a Òrgan 
+Gestor de la Bústia Ètica i de Bon Govern de l’Ajuntament, qualsevol acte, conducta 
+o situació irregular dels quals es tingui coneixement i que es puguin presentar en els 
+processos de contractació pública o durant l’execució dels contractes, especialment 
+aquells dirigits a les finalitats esmentades en els apartats anteriors. 
+5. Comunicar immediatament a l’òrgan de contractació o a la Direcció de Serveis 
+d’Anàlisi, com a Òrgan Gestor de la Bústia Ètica i òrgan de suport tècnic -jurídic del 
+Comitè d’Ètica de l’Ajuntament, les possibles situacions de conflicte d’interès, aparent 
+o real i, en general, qualsevol situació d’incompliment de les pautes de conducta en 
+matèria contractual del Codi ètic i de conducta de l’Ajuntament de la qual tinguessin 
+coneixement en l’àmbit del procés de contractació. 
+6. No oferir ni facilitar a càrrecs o empleats públics avantatges personals o materials, ni 
+per a ells mateixos ni per a persones vinculades amb el seu entorn familiar o social, 
+incloent els del cònjuge o persona amb qui convisqui en anàloga relació d’afectiv itat, 
+els familiars dins del quart grau de consanguinitat o segon grau d’afinitat. 
+7. Observar els principis, les normes i els cànons ètics propis de les activitats, els oficis 
+i/o les professions corresponents a les prestacions objecte dels contractes. 
+8. No realitzar accions que posin en risc l’interès públic.  
+9. Respectar els acords i les normes de confidencialitat.  
+10. Col·laborar amb l’òrgan de contractació en les actuacions que aquest realitzi per al 
+seguiment i/o l’avaluació del compliment del contracte, particularment facilitant la 
+informació que li sigui sol·licitada per a aquestes finalitats i que la legislació de 
+transparència i els contractes del sector públic imposen als adjudicataris en relació 
+amb l’Administració o administracions de referència, sens perjudici del compliment de 
+les obligacions de transparència que els pertoquin de forma directa per previsió legal. 
+11. Aplicar la màxima diligència en el coneixement, foment i compliment de la legalitat 
+vigent 
+12. Garantir el principi d’indemnitat als denunciants  d’irregularitats, d’acord amb el que 
+disposen les Normes Reguladores de la Bústia Ètica i de Bon Govern de l’Ajuntament 
+aprovades el 6 d’octubre de 2017 i publicades al Bolletí Oficial de la Província de 16 
+de gener de 2017 i en sintonia amb la Directiva 2019/1937 del Parlament Europeu i 
+del Consell, de 23 d’octubre de 2019, relativa a la protecció de les persones que 
+
+--- P42 ---
+   Pàgina 42 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+informen sobre infraccions del Dret de la Unió (Diari Oficial de la Unió Europea de 26  
+de novembre de 2019). 
+13. Sotmetre’s a l’àmbit d’aplicació objectiu de la Bústia Ètica i de Bon Govern de 
+l’ajuntament de Barcelona en les seves relacions amb l’Ajuntament i amb les 
+persones, en el marc de l’execució del contracte i en especial, en la prestació de 
+serveis públics municipals de conformitat amb el que disposa l’apartat d) de l’article 
+4 de les seves Normes Reguladores.  
+  
+
+--- P43 ---
+   Pàgina 43 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ANNEX I. Declaració responsable complementària al DEUC 
+ 
+El/la sotasignat/da, senyor/a ....................................................................................., amb 
+DNI/NIE .............................., en nom propi/en qualitat de representant legal de la persona 
+física/jurídica ................................................ ..................................................., amb NIF 
+........................................, amb l’adreça de correu electrònic per rebre les comunicacions 
+electròniques (....................@..............) i als efectes de licitar en el procedim ent d'adjudicació 
+de ...................................................................................., n úm. Contracte ..............., 
+núm. Expedient ................... 
+ 
+ 
+DECLARA SOTA LA SEVA RESPONSABILITAT 
+ 
+Que l’esmentada persona física/jurídica: 
+ 
+ No es troba incursa en cap prohibició de contractar amb l’Administració de les establertes 
+a l’art. 71 LCSP, i  
+ 
+ Compleix les obligacions legals en matèria de prevenció de riscos laborals, i 
+ 
+ Compleix les obligacions legals en matèria d’igualtat efectiva de dones i homes. 
+ 
+ 
+ 
+Està inscrita en el següent registre electrònic: 
+ 
+  en el Registre electrònic d’empreses licitadores de la Generalitat de Catalunya (RELI) i 
+tota la documentació que hi figura manté la seva vigència i no ha estat modificada.  
+ 
+  en el Registro Oficial de Licitadores y Empresas Clasificadas del Estado (ROLECE) i tota la 
+documentació que hi figura manté la seva vigència i no ha estat modificada.  
+ 
+  en el Registre electrònic d’empreses licitadores de indicar nom del registre i Comunitat Autònoma 
+.................................................... i tota la documentació que hi figura manté la seva vigència 
+i no ha estat modificada. 
+ 
+ No està inscrita en cap dels anteriors registres electrònics. 
+ 
+ 
+Que l’empresa/entitat que representa, o les seves filials o interposades: 
+ 
+  No realitza/en operacions financeres en paradisos fiscals considerades delictives, -segons la 
+llista de països elaborada per les Institucions Europees o avalada per aquestes o, en el seu 
+defecte, per l'Estat espanyol-, o fora d'ells i que siguin considerades delictives, en els termes 
+legalment establerts com ara delictes de blanqueig de capitals, frau fiscal o contra la Hisenda 
+Pública. 
+ 
+ Té/tenen relacions legals amb paradisos fiscals  i presenta la següent documentació 
+descriptiva dels moviments financers i tota la informació relativa a aquestes actuacions: 
+..................................................................................................... 
+
+--- P44 ---
+   Pàgina 44 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ 
+Que l’empresa/entitat que representa, o les seves filials o interposades: 
+ 
+ No realitza/en operacions que vulnerin el que estipula la Declaració Universal dels Drets 
+Humans, adoptada i proclamada per la 183ª Assemblea General de l´Organització de les 
+Nacions Unides, així com tampoc cap disposició de dret internacional que vinculi l´Estat 
+Espanyol, relativa als drets humans, la dignitat humana o als principis generals que els  
+regeixen: Sistema Universal de Protecció i Garantia dels Drets Humans, Sistemes Regionals 
+de Protecció i Garantia dels Drets Humans i Dret Internacional Humanitari. 
+ 
+  No intervé/venen en operacions amb tercers operadors els quals vulnerin el que estipula la 
+Declaració Universal dels Drets Humans, adoptada i proclamada per  la 183ª Assemblea 
+General de l’ Organització de les Nacions Unides, així com tampoc cap disposició de d ret 
+internacional que vinculi l’Estat Espanyol, relativa als drets humans, la dignitat humana o als 
+principis generals que els regeixen: Sistema Universal de Protecció i Garantia dels Drets 
+Humans, Sistemes Regionals de Protecció i Garantia dels Drets Humans i Dret Internacional 
+Humanitari.  
+ 
+ 
+Esquema Nacional de Seguretat (ENS) 
+ 
+ 
+  Coneix i es compromet a complir el Reial decret 311/2022 (ENS) i les Instruccions Tècniques        
+aplicables a la prestació objecte d’aquest contracte. 
+ 
+  Abans de la formalització del contracte disposarà (o implantarà) les mesures tècniques i 
+organitzatives necessàries per garantir la seguretat dels sistemes d’informació afectats i facilitarà 
+la documentació acreditativa que se li requereixi. 
+ 
+  Notificarà incidents de seguretat a l’òrgan de contractació en el termini establert al plec i 
+col·laborarà amb les autoritats i CSIRT corresponents. 
+ 
+  Es compromet a estendre les obligacions de seguretat als seus subcontractistes i a la cadena 
+de subministrament, en la mesura necessària. 
+ 
+  Aportarà la certificació/auditoria de conformitat amb l’ENS en els term es que estableixi 
+l’annex de Seguretat i sistemes d’informació. 
+ 
+ 
+Opcional si declara la confidencialitat d’algun document, informació o aspecte de l’oferta. 
+ 
+En relació amb la documentació aportada en el sobre/es ............., considera confidencials els 
+següents documents, informacions i aspectes de l’oferta per raó de la seva vinculació a secrets 
+tècnics o comercials: 
+ 
+1.- ...................................................................................................................... 
+2.- ...................................................................................................................... 
+3.- ...................................................................................................................... 
+ 
+Que l’esmentat caràcter confidencial es justifica en les següents raons:  
+ 
+1.- ...................................................................................................................... 
+2.- ...................................................................................................................... 
+
+--- P45 ---
+   Pàgina 45 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+3.- ...................................................................................................................... 
+Obligatori si la licitadora és empresa/entitat estrangera i el contracte s'executa en territori espanyol. 
+ 
+ Accepta sotmetre’s a la jurisdicció dels jutjats i tribunals espanyols de qualsevol 
+ordre, per a totes les incidències que de manera directa o indirecta puguin sorgir del 
+contracte, amb renúncia, si s’escau, al fur jurisdiccional estranger que pugui correspondre a  
+l’empresa/entitat licitadora. 
+ 
+ 
+[Signatura electrònica]1  
+ 
+1 En cas d’Unió Temporal d’Empreses (UTE) cal presentar una declaració responsable per cadascuna de les 
+empreses/entitats que en formaran part. 
+
+--- P46 ---
+   Pàgina 46 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ANNEX II. Declaració responsable constitució en UTE 
+ 
+El/la senyor/a ............................................................. amb DNI /NIE núm. ....................... 
+en representació de l’empresa /entitat ............................................................... amb NIF 
+núm. .............................; 
+El/la senyor/a ............................................................. amb DNI /NIE núm. ....................... 
+en representació de l’empresa /entitat ............................................................... amb NIF 
+núm. .............................;1 
+ 
+DECLAREN SOTA LA SEVA RESPONSABILITAT: 
+La voluntat de constituir una UTE per participar en el procés de licitació que té per objecte 
+..................................................................., núm. Contracte ......................, núm. 
+Expedient ............................................ amb el següent percentatge de participació del preu en 
+l’execució del contracte: 
+• ................,...% l’empresa/entitat ........................ (NIF.....................) 
+• ................,...% l’empresa/entitat ........................ (NIF.....................) 
+• ................,...% l’empresa/entitat........................ (NIF.....................) 
+Que en cas de resultar adjudicatàries de l’esmentat procés de licitació es comprometen a 
+constituir-se formalment en una UTE mitjançant escriptura pública. 
+Que designen com a representant de la UTE en aquest procés de licitació al/la senyor/a 
+............................................................................ amb DNI núm. ...........................  
+Que la denominació de la UTE a constituir és ..................................... ...... ; i el domicili per a 
+les notificacions és .................................................................... núm. telèfon 
+...................................... , amb l’ adreça de correu electrònic per rebre comunicacions 
+electròniques (...........................................@............................).   
+ 
+ 
+[Signatura electrònica1]  [Signatura electrònica2] 
+  
+ 
+1 Repetir la informació per cadascuna de les empreses/entitats que formaran la UTE 
+
+--- P47 ---
+   Pàgina 47 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ANNEX III. Declaració responsable d’empreses pertanyents 
+a un mateix grup empresarial 
+ 
+ 
+El/La sotasignat/da, senyor/a ....................................................................................., amb 
+DNI/NIE núm. .............................., en nom propi/en qualitat de representant legal de la persona 
+física/jurídica ........................................... ........................................................, amb NIF 
+.................................., amb l’adreça de correu electrònic per rebre les comunicacions 
+electròniques (....................@..............) i als efectes de licitar en el procedi ment d'adjudicació 
+del Contracte núm. ...................., Expedient núm........................ 
+ 
+ 
+DECLARA SOTA LA SEVA RESPONSABILITAT: 
+Que de conformitat amb l’article 42.1 del Codi de Comerç, l’empresa que representa forma part 
+d’un grup empresarial, i que la/es empresa/es d’aquest grup que concorre/en a la present 
+licitació és/són la/es següent/s: 
+Denominació social NIF 
+  
+  
+ 
+ 
+[Signatura electrònica] 2 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+2 En el supòsit que dues o més empreses/entitats presentin oferta amb el compromís de constituir-se formalment en UTE, 
+hauran d’aportar aquesta declaració signada per la representació d’aquelles empreses/entitats que estiguin en el supòsit 
+de la nota de peu anterior. 
+ 
+
+--- P48 ---
+   Pàgina 48 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ANNEX IV. Autorització per consultar les dades a l’AEAT i a 
+la TGSS 
+ 
+ 
+El/la sotasignat/da, senyor/a ....................................................................................., amb 
+DNI/NIE núm. .............................., en nom propi/en qualitat de representant legal de la persona 
+física/jurídica.................................................................................................,amb NIF 
+........................................, amb l’adreça de correu electrònic per rebre les comunicacions 
+electròniques (....................@..............) i als efectes de licitar en el procediment d'adjudicació 
+de ...................................................................................., núm. Contracte ..............., 
+núm. Expedient ................... 
+ 
+ 
+AUTORITZA A L’AJUNTAMENT DE BARCELONA/ICUB 
+ a sol·licitar de l’Agència Estatal d’Administració Tributària (AEAT), directament o a través del 
+Consorci d’Administració Oberta de Catalunya (Consorci AOC), les dades justificatives i/o el 
+certificat d’estar al corrent del compliment de les seves obligaci ons tributàries imposades per les 
+disposicions vigents, en cas de resultar adjudicatari/ària del procediment de licitació i durant tota 
+la vigència del contracte; 
+ 
+ a sol·licitar de la Tresoreria General de la Seguretat Social (TGSS), directament o a través del 
+Consorci d’Administració Oberta de Catalunya (Consorci AOC), les dades justificatives i/o el 
+certificat d’estar al corrent del compliment de les seves obligacions amb la Seguretat Social, 
+imposades per les disposicions vigents, en cas de resultar adjudicatari/ària del procediment de 
+licitació i durant tota la vigència del contracte; 
+ 
+ 
+ 
+ 
+[Signatura electrònica]2 
+ 
+2 En cas d’Unió Temporal d’Empreses (UTE) cal presentar una autorització per cadascuna de les empreses/entitats que en 
+formaran part. 
+
+--- P49 ---
+   Pàgina 49 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ANNEX V: L’oferta econòmica i la documentació per a 
+la ponderació dels criteris avaluables de forma 
+automàtica 
+ 
+El/la sotasignat/da, senyor/a ........................................................................................, 
+amb DNI/NIE núm. .............................., en nom propi/en qualitat de representant legal de la 
+persona física/jurídica ................................................................................................, amb 
+NIF ........................................, amb l’adreça de correu electrònic per rebre les comunicacions 
+electròniques (....................@..............), assabentat/ada de les condicions exigides per optar a 
+l’adjudicació del contracte núm. ........................, Expedient ..................., que té per objecte 
+............................................................................., es compromet a realitzar -lo amb 
+subjecció al plec de clàusules administratives particulars i al de prescripcions tècniques,  i amb els 
+preus següents: 
+ 
+Així mateix, presenta la següent oferta relativa als altres criteris d’adjudicació avaluables 
+mitjançant la utilització de fórmules (criteris automàtics): 
+ 
+ 
+CRITERI C1. L’oferta econòmica 
+ 
+Es compromet a realitzar les prestacions objecte del contracte pel preu següent:  
+ 
+Servei Preu màxim 
+de licitació 
+Preu 
+oferta 
+Hora de servei d’enginyer 
+sènior/coordinador 66,44 € ... € 
+Hora de servei d’enginyer junior 27,18 € ... € 
+ 
+CRITERI C2.  Millora en els mecanismes de seguiment dels projectes 
+ 
+La licitadora es compromet a: (marcar amb una creu una o més de les opcions corresponents) 
+ 
+Millora en els mecanismes de seguiment dels projectes 
+ Es compromet a implantar un sistema d’indicadors avançat per al seguiment 
+dels projectes (KPI’s, quadres de comandament o equivalents).    
+ Es compromet a incorporar mecanismes automatitzats de monitorització i 
+actualització de l’estat dels projectes (dashboards, integració amb eines 
+corporatives, etc.). 
+ NO es compromet a millorar els mecanismes de seguiment dels projectes 
+respecte el mínim establert al PPT. 
+ 
+
+--- P50 ---
+   Pàgina 50 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Aquestes millores hauran de ser aplicables durant tota l’execució del contracte. 
+Per acreditar aquest criteri d’adjudicació, la licitadora haurà de fer -ho mitjançant declaració 
+responsable degudament signada (aquest document), seleccionant una o més de les opcions 
+corresponents. 
+ 
+En cas de resultar adjudicatari, haurà de presentar a la persona responsable del 
+contracte, en el termini màxim de 10 dies des de l’acta d’inici del servei, la memòria 
+descriptiva d’implantació corresponent, amb la descripció de les actuacions, eines i 
+procediments que utilitzarà per donar compliment al compromís assumit.  
+ 
+ 
+CRITERI C3. Millora en la periodicitat i detall del reporting.  
+ 
+La licitadora es compromet a: (marcar amb una creu  una de les opcions corresponents  a cada 
+taula) 
+ 
+Increment de la freqüència d’informes de seguiment 
+ Es compromet a realitzar un informe setmanal addicional 
+ Es compromet a realitzar un informe quinzenal addicional 
+ NO es compromet a incrementar la freqüència d’informes de seguiment respecte 
+el mínim establert al PPT. 
+ 
+ 
+Incorporació d’informes executius estructurats per a direcció 
+ Es compromet a incorporar informes amb anàlisi de riscos, desviacions i mesures 
+correctores. 
+ NO es compromet a incorporar informes amb anàlisi de riscos, desviacions i 
+mesures correctores. 
+ 
+ 
+Aquestes millores hauran de ser aplicables durant tota l’execució del contracte.  
+ 
+Per acreditar aquest criteri d’adjudicació, la licitadora haurà de fer -ho mitjançant declaració 
+responsable degudament signada (aquest document), seleccionant una de les opcions 
+corresponents a cada taula. 
+ 
+CRITERI C4. Millora en la gestió de riscos i incidències.  
+ 
+ 
+La licitadora es compromet a: (marcar amb una creu una o més de les opcions corresponents) 
+ 
+ 
+Millora en la gestió de riscos i incidències 
+ Es compromet a definir i implantar un sistema estructurat de classificació i 
+priorització d’incidències.   
+ Es compromet a incorporar procediments documentats de resposta i escalat. 
+ Es compromet a implantar un sistema de registre i traçabilitat d’incidències 
+integrat en eines corporatives. 
+ NO es compromet a implementar millores en la gestió de riscos i incidències. 
+ 
+
+--- P51 ---
+   Pàgina 51 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+Aquestes millores hauran de ser aplicables durant tota l’execució del contracte.  
+ 
+Per acreditar aquest criteri d’adjudicació, la licitadora haurà de fer -ho mitjançant declaració 
+responsable degudament signada (aquest document), seleccionant una o més opcions. 
+ 
+En cas de resultar adjudicatari, haurà de presentar a la persona responsable del 
+contracte, en el termini màxim de 10 dies des de l’acta d’inici del servei, la memòria 
+descriptiva d’implantació corresponent, amb la descripció de les actuacions, eines i 
+procediments que utilitzarà per donar compliment al compromís assumit.  
+ 
+ 
+ADVERTÈNCIA: Cadascun dels sobres electrònics presentats per la licitadora únicament ha 
+d’incloure la documentació per a la qual està destinat. Si dins d’un sobre s’inclou informació que 
+permet el coneixement anticipat d’una part de l’oferta, infringint així el secret de la mateixa  i 
+afectant l’objectivitat de la valoració i el tractament igualitari de les empreses licitadores,  
+implicarà l’exclusió de la licitació. 
+  
+[Signatura electrònica] 
+
+--- P52 ---
+   Pàgina 52 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ANNEX VI. SEGURETAT SISTEMES INFORMACIÓ 
+ 
+D’acord amb Real Decret 311/2022, de 3 de maig, pel qual es regula el Esquema Nacional de 
+Seguretat (ENS), es té per objectiu determinar les polítiques de seguretat adients que estableixin 
+els principis bàsics i requisits mínims per a la protecció dels sis temes d’informació i la informació 
+continguda en ells als quals es troba sotmesa l’Administració pública.  
+ 
+  
+1. Condicions de seguretat generals per empreses proveïdores que proporcionaran el 
+servei amb Sistemes d’Informació de l’Ajuntament.  
+ 
+Atenent a serveis prestat per terceres parts a l’Ajuntament de Barcelona emprant els sistemes 
+propis de l’Ajuntament, s’estableixen els següents requeriments per garantir el compliment del 
+Esquema Nacional de Seguretat.  
+ 
+a) Dret d’auditoria: per tal de vetllar per la qualitat del servei, el departament de Seguretat 
+es reserva el dret d’auditar el servei prestat per l'empresa adjudicatària. Es contemplen 
+tant auditories de seguretat periòdiques com auditories sobrevingudes si es considerés 
+necessari. En qualsevol cas, si la realització de l’auditoria es realitzés en les instal·lacions 
+de l'empresa adjudicatària, aquest haurà de garantir l’accés necessari, incondicional i 
+irrevocable als documents necessaris a l’abast.  
+ 
+La realització de l'auditoria en cap moment eximirà l'empresa adjudicatària del compliment 
+dels compromisos derivats de la prestació dels serveis.  
+ 
+A la finalització de l'auditoria, es revisaran els resultats i s’elaborarà un pla d’acció per 
+corregir les desviacions i/o observacions detectades. El conjunt del resultat serà signat per 
+ambdues parts.  
+ 
+L'empresa adjudicatària, d’acord amb el calendari establert al pla d’acció, es compromet a 
+portar a terme les activitats establertes en el pla d’acció. Es podrà verificar que el pla 
+d’acció s’ha implementat correctament. 
+ 
+b) Gestió d’incidents: l'empresa adjudicatària informarà al Departament de Seguretat de 
+l’IMI de qualsevol incident de seguretat, seguint el Procediment de Notificació i Gestió de 
+Incidències de Seguretat TIC de l’Ajuntament de Barcelona establert.  
+ 
+L'empresa adjudicatària col·laborarà amb el Departament de Seguretat de l’IMI  en la 
+resolució de qualsevol incident produït en el seu entorn, proporcionant totes les evidències 
+requerides. 
+ 
+c) Confidencialitat: l'empresa adjudicatària s’obliga a no difondre i a guardar el més absolut 
+secret de tota la informació a la qual tingui accés en compliment del present contracte i a 
+subministrar-la només al personal autoritzat per l’Ajuntament. 
+ 
+L'empresa adjudicatària queda expressament obligat a mantenir absoluta confidencialitat i 
+reserva sobre qualsevol dada que pogués conèixer com a conseqüència de la participació 
+en la present licitació, o, amb ocasió del compliment del contracte, especialme nt els de 
+caràcter personal, que no podran copiar o utilitzar com a finalitat diferent a les que la 
+informació te designada. 
+
+--- P53 ---
+   Pàgina 53 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ 
+L'empresa adjudicatària serà responsable de les violacions del deure de secret que es 
+puguin produir per part de les persones al seu càrrec. Així mateix, s’obliga a aplicar les 
+mesures necessàries per a garantir l’eficàcia dels principis de mínim privilegi  i necessitat 
+de conèixer, per part de les persones participants en el desenvolupament del contracte.  
+ 
+Un cop finalitzat el present contracte, l'empresa adjudicatària es compromet a destruir amb 
+les garanties de seguretat suficients o retornar tota la informació facilitada per 
+l’Ajuntament, així com qualsevol altre producte obtingut com a resultat del prese nt 
+contracte. 
+ 
+d) Accés a la informació : tant si l’accés a les dades es fa als locals de l’Ajuntament de 
+Barcelona, com si es fa de forma remota exclusivament a suports o sistemes d’informació 
+de l’Ajuntament, l'empresa adjudicatària té prohibit incorporar les dades a d’altres sistemes 
+o suports sense autorització expressa i haurà de complir amb les mesures de seguretat 
+establertes per l’IMI. 
+ 
+e) Control d’accés local: L'empresa adjudicatària haurà de protegir les estacions de treball 
+i es compromet a complir les següents condicions: 
+ 
+- La informació revelada a qui intenta accedir ha de ser la mínima imprescindible. Els 
+diàlegs d’accés proporcionaran únicament la informació indispensable.  
+ 
+- El nombre d’intents permesos serà limitat, bloquejant l’accés una vegada efectuats un 
+cert nombre de fallades consecutives. 
+ 
+- S’hauran de enregistrar els accessos amb èxit i els fallits.  
+ 
+- El sistema informarà a la persona usuària de les seves obligacions immediatament 
+després d’obtenir l’accés.  
+ 
+f) Control d’accés remot: l'empresa adjudicatària haurà de disposar dels mitjans materials 
+i el maquinari necessari per a la connexió amb els Sistemes d’Informació de l’Ajuntament, 
+sent els costos de connexió a càrrec de l’empresa adjudicatària. 
+ 
+La connexió remota als sistemes de l’Ajuntament es realitzarà seguint els protocols 
+establerts per l’IMI per als sistemes de l’Ajuntament. 
+ 
+g) Gestió de les persones, deures i obligacions : el/la Cap de Projecte de l’empresa 
+adjudicatària durà a terme de forma correcta la gestió de les persones i els aspectes 
+relacionats amb la seguretat de la informació. 
+ 
+L’empresa adjudicatària està obligada a implantar i donar a conèixer al seu personal els 
+mecanismes i controls necessaris per a garantir l’accessibilitat, la confidencialitat, integritat 
+i la disponibilitat de la informació de l’Ajuntament, i de donar-los a conèixer al seu personal. 
+ 
+El/la Cap de Projecte de l’empresa adjudicatària, abans de l’inici de la prestació del servei 
+objecte del contracte, haurà de notificar al seu personal qualsevol obligació a la que 
+l’empresa estigui sotmesa per contracte i formar al seu personal en la política i instruccions 
+de l’Ajuntament que els sigui d’aplicació. 
+
+--- P54 ---
+   Pàgina 54 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+ 
+El/la Cap de Projecte haurà d'informar a tothom que presti serveis dins del marc del 
+contracte, dels deures i responsabilitats del seu lloc de treball en matèria de seguretat de 
+la informació i protecció de dades de caràcter personal, especificant les mesu res 
+disciplinàries al fet que pertoqui i fer signar al seu personal un document d’acceptació de 
+les obligacions relatives a la seguretat de la informació i protecció de dades de caràcter 
+personal de l’Ajuntament.  
+ 
+El/la Cap de Projecte de l’empresa adjudicatària haurà de mantenir actualitzada, i en tot 
+moment disponible, una llista de les persones adscrites a l’execució del contracte on 
+s’indicarà la data en què van rebre la formació en política i instruccions de l’ Ajuntament, 
+així com el document d’acceptació de les obligacions relatives a la seguretat de la 
+informació. 
+ 
+El document d’acceptació de les obligacions signat per les persones adscrites a l’execució 
+d’aquest contracte serà entregat al/la Cap de Projecte de l’Ajuntament, abans de ser donats 
+els permisos per accedir als Sistemes d’Informació de l’Ajuntament o bé a bans de ser 
+facilitada la informació per al correcte compliment del servei contractat, i restarà en poder 
+de l’empresa adjudicatària que haurà de presentar -los quan siguin requerits per 
+l’Ajuntament. 
+ 
+Es contemplarà el deure de confidencialitat respecte de les dades a les que tingui accés, 
+tant durant el període de duració del contracte, com posteriorment a la seva terminació.  
+ 
+L’empresa adjudicatària haurà de mantenir disponible en tot moment la informació o 
+treballs resultants de l’objecte del contracte, amb la finalitat de comprovar el compliment 
+de les mesures i controls previstos en aquest apartat. 
+ 
+h) Formació i conscienciació: l'empresa adjudicatària realitzarà les accions necessàries per 
+conscienciar regularment al personal sobre el seu paper i responsabilitat respecte a la 
+seguretat dels sistemes. Es recordarà regularment instruccions sobre l’ús dels sistemes i 
+tecnologies de la informació i comunicació per part de les persones al servei de l’Ajuntament 
+de Barcelona; normativa de seguretat relativa al bon ús dels sistemes; normativa 
+d’identificació i comunicació d’incidents, activitats o comportaments sospitosos que hagin 
+de ser reportats per al seu tractament per personal especialitzat.  
+ 
+L'empresa adjudicatària haurà de formar regularment al personal en aquelles matèries que 
+requereixin per a l'acompliment de les seves funcions, en particular en relació a configuració 
+de sistemes, detecció i reacció a incidents, i gestió de la informació i  dades personals en 
+qualsevol tipus de suport.  
+ 
+L’Ajuntament podrà demanar evidències de les diferents accions de formació i 
+conscienciació que l'empresa adjudicatària ha realitzat sobre les persones assignades a 
+l’execució del contracte. 
+ 
+i) Protecció del lloc de treball:  quan el lloc de treball sigui buit, l'empresa adjudicatària 
+haurà d’establir una política de “taules netes” respecte a la documentació de l’Ajuntament. 
+Únicament es podrà disposar del material requerit per a l'activitat que s'està realitzant a 
+cada moment.  
+ 
+
+--- P55 ---
+   Pàgina 55 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+En relació a la protecció d’equips l'empresa adjudicatària es compromet a que els equips 
+que surtin, o puguin sortir de l’empresa adjudicatària, estaran protegits adequadament 
+contra accessos no autoritzats en cas de pèrdua o robatori. 
+ 
+Sense perjudici de les mesures generals que els afectin, es requereix a l'empresa 
+adjudicatària que porti un inventari d'equips juntament amb una identificació de la persona 
+responsable del mateix i un control regular que està positivament sota el seu cont rol. Les 
+persones usuàries hauran de disposar d’un canal de comunicació per informar al servei de 
+gestió d'incidents de pèrdues o robatoris, que hauran de ser comunicades a l’IMI.  
+ 
+S'evitarà, en la mesura del possible, que l'equip contingui claus d'accés remot a 
+l'organització. Es consideraran claus d'accés remot aquelles que habilitin un accés a altres 
+equips de l'organització, o unes altres de naturalesa anàloga. 
+ 
+Addicionalment, els equips hauran de disposar de: solució d’antivirus actualitzada a la 
+última versió i configurada per realitzar anàlisis regulars de l’equip; política d’actualització 
+que instal·li els últims pegats de seguretat en un temps raonable, prio ritzant les crítiques; 
+Firewall habilitat restringint el trànsit d’entrada a l’equip al mínim necessari.  
+ 
+j) Comunicacions externes: l'empresa adjudicatària disposarà dels mitjans materials i el 
+maquinari necessari per a la connexió amb els Sistemes d’Informació de l’Administració 
+Municipal, sent els costos de connexió a càrrec de l’empresa contractada. 
+ 
+La connexió és realitzarà seguint els protocols de seguretat per a les comunicacions 
+externes establerts per l’Administració Municipal. 
+ 
+L'empresa adjudicatària serà la responsable de custodiar correctament els certificats 
+digitals lliurats per la interconnexió segura de xarxes i de demanar la seva revocació una 
+vegada finalitzada la prestació del servei. Així mateix, serà responsable subsi diària de l’ús 
+del certificats personals individuals lliurats als seus empleats pel desenvolupament del 
+producte o servei.  
+ 
+k) Protecció dels suports informàtics : l'empresa adjudicatària haurà de gestionar els 
+suports informàtics amb informació de l’Ajuntament de Barcelona seguint les següents 
+pautes. 
+ 
+- Etiquetat: l'empresa adjudicatària es compromet a etiquetar els suports d'informació 
+de manera que, sense revelar el seu contingut, s'indiqui el nivell de seguretat de la 
+informació continguda de major qualificació. Les persones usuàries han d'estar 
+capacitades per entendre el significat de les etiquetes, bé mitjançant simple inspecció, 
+bé mitjançant el recurs a un repositori que ho expliqui. 
+ 
+- Transport: l'empresa adjudicatària garantirà que els dispositius romanen sota control 
+i que satisfan els requisits de seguretat mentre estan sent desplaçats d'un lloc a un 
+altre. L'empresa adjudicatària garantirà que es segueix el procediment de transport, de 
+manera que s’haurà de disposar d’un registre de sortida que identifiqui al transportista 
+que rep el suport per al seu trasllat i d'un registre d'entrada que identifiqui al 
+transportista que el lliura, conjuntament amb un procediment rutinari que quadri les 
+sortides amb les arribades i elevi les alarmes pertinents quan es detecti algun incident. 
+ 
+
+--- P56 ---
+   Pàgina 56 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+- Esborrat i destrucció : l'empresa adjudicatària haurà de seguir els estàndards i 
+normes de l’IMI respecte a l’esborrat i destrucció de suports d'informació. S'aplicarà a 
+tot tipus d'equips susceptibles d'emmagatzemar informació, incloent mitjans electrònics 
+i no electrònics. El s suports que hagin de ser reutilitzats per a una altra informació o 
+alliberats a una altra organització hauran de ser objecte d'un esborrat segur del seu 
+contingut.  
+ 
+l) Protecció de la informació: s’hauran de contemplar els següents camps d’aplicació.  
+ 
+- Neteja de documents: l'empresa adjudicatària disposarà d’un procediment de neteja 
+de documents, el qual retirarà d'aquests tota la informació addicional continguda en 
+camps ocults, metadades, comentaris o revisions anteriors, excepte quan aquesta 
+informació sigui pertinent per al receptor del document. 
+ 
+Aquesta mesura serà especialment rellevant quan el document es difongui àmpliament, 
+com quan s'ofereix al públic en un servidor web o un altre tipus de repositori 
+d'informació. 
+ 
+- Protecció del correu electrònic: en el cas de que l'empresa adjudicatària faci ús del 
+seu correu electrònic corporatiu per gestionar informació de l’Ajuntament, l’haurà 
+protegir enfront d’amenaces que li són pròpies: la informació distribuïda per mitjà de 
+correu electrònic s’ha de protegir tant en el cos com els annexes; s’haurà de protegir la 
+informació d’encaminament de missatges i establiment de connexions; no es permetrà 
+la redirecció a dominis de correu públics fora del correu corporatiu de l'empresa 
+adjudicatària; s’ha de protegir el correu electrònic front spam, programes nocius i codi 
+de mòbil de tipus applet.  
+ 
+Dins de les polítiques d’ús del correu electrònic s’inclou la limitació a l’ús com a suport 
+de comunicació privada i el realitzar activitats de conscienciació i formació relatives a 
+l’ús del correu personal per detectar malware o phishing. 
+ 
+El responsable del contracte de l’Ajuntament avaluarà si el contracte ha de gestionar 
+informació sensible, especialment protegida en relació a la protecció de dades 
+personals, confidencial de l’Ajuntament o de les tecnologies municipals (adreces IP, 
+usuaris, credencials,...)  
+ 
+En cas afirmatiu, l’Ajuntament facilitarà a l'empresa adjudicatària un correu electrònic 
+de l’Ajuntament (@ext.bcn.cat) el qual es convertirà en la via de comunicació entre 
+l'empresa adjudicatària i l’Ajuntament. 
+ 
+Aquesta mesura vol evitar que les empreses externes retinguin informació confidencial 
+de l’Ajuntament en servidors de correu aliens a l’entorn municipal, durant i sobretot, un 
+cop finalitzat el contrate. 
+ 
+m) Protecció de les instal·lacions : les instal·lacions de l'empresa adjudicatària hauran de 
+disposar de certes condicions de seguretat física per evitar els accessos físics als repositoris 
+d’informació, segons la sensibilitat de dita informació i per garantir que la informació de 
+l’Ajuntament no pugui ser visible i/o audible des de l’exterior de les instal·lacions.  
+ 
+
+--- P57 ---
+   Pàgina 57 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+n) Gestió d’excepcions: qualsevol excepció als anteriors apartats no recollida en el present 
+document en el moment de la contractació o que ocorri en el transcurs del servei, haurà 
+de ser comunicada per mitjà dels canals oficials al Departament de Seguretat de l’IMI per 
+al seu corresponent tractament i valoració. S’haurà de presentar de forma clara i concisa 
+l’objecte de l’excepció així com la modificació desitjada pel sol·licitant amb la seva deguda 
+justificació.  
+ 
+Són d’obligat compliment les clàusules de l’apartat anterior conjuntament amb les descrites a 
+continuació: 
+ 
+a) Dimensionament: l'empresa adjudicatària ha de garantir que disposa de les persones 
+necessàries i amb les qualificacions professionals adients per garantir la correcta prestació 
+del servei.  
+ 
+b) Anàlisis forenses : l’execució d’anàlisis forenses serà responsabilitat exclusiva del 
+Departament de Seguretat de l’IMI . L'empresa adjudicatària haurà de col·laborar 
+proporcionant la informació requerida i el coneixements de les plataformes i tecnològics 
+que facin falta. Les peticions de col·laboració es reali tzaran a través dels procediments i 
+canals establerts entre el Departament de Seguretat de l’IMI i l'empresa proveïdora.  
+ 
+c) Control accés local: sumat a les obligacions anteriors, s’haurà de informar a la persona 
+usuària de l’últim accés efectuat amb la seva identitat. 
+ 
+d) Mitjans alternatius : l'empresa adjudicatària garantirà l'existència i disponibilitat de 
+mitjans alternatius de tractament de la informació per al cas que fallin els mitjans habituals. 
+Aquests mitjans alternatius hauran d’estar subjectes a les mateixes garanties de protecció 
+que les detallades anteriorment. Igualment, s'haurà d’establir un temps màxim perquè els 
+equips alternatius entrin en funcionament. 
+ 
+e) Protecció dels suports informàtics : addicionalment a les obligacions establertes 
+anteriorment: 
+ 
+- Esborrat i destrucció: en cas de que la naturalesa del suport no permeti un esborrat 
+segur o quan així ho requereixi el procediment associat al tipus d'informació continguda, 
+s’hauran de destruir de forma segura els suports fent us dels productes certificats per 
+l’IMI. 
+ 
+- Criptografia: qualsevol informació corporativa que requereixi ser xifrada a la seva 
+ubicació d’emmagatzemament, en particular a tots els dispositius extraïbles del tipus 
+CD, DVD, discos USB, o uns altres de naturalesa anàloga, han de seguir els estàndards 
+de seguretat, custòdia i protecció de les claus establerts pel Departament de Seguretat 
+de l’IMI.  
+ 
+Qualsevol requeriment criptogràfic de plataformes que s’hagin de produir referents amb 
+la informació municipal o corporativa, l'empresa adjudicatària haurà de presentar -les 
+per ser validades pel Departament de Seguretat de l’IMI  i/o seguir els estàndards i 
+normes de l’IMI. 
+
+--- P58 ---
+   Pàgina 58 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+2. Condicions de seguretat generals per empreses proveïdores  que proporcionaran el 
+servei amb els seus propis Sistemes d’Informació.  
+ 
+Atenent a serveis prestat per terceres parts a l’Ajuntament de Barcelona emprant els sistemes 
+propis de l'empresa adjudicatària, s’estableixen els requeriments per garantir el compliment de 
+diferents regulacions com la normativa de Protecció de Dades de Caràcter Personal i la llei 
+39/2015, d’1 d’octubre, de Procediment Administratiu Comú de les Administracions Públiques i pel 
+RD 203/2021, de 30 de març, pel que s’aprova el Reglament d’actuació i funcionament del sector 
+públic per mitjans electrònics.  
+Pel què fa als aspectes propis de seguretat, es tindrà especial cura de preveure que els productes 
+finals compleixin amb el que estableix el RD 311/2022, de regulació de l’Esquema Nacional de 
+Seguretat corresponent al nivell BAIX.  
+L'empresa adjudicatària es compromet a vetllar pel compliment de la legislació vigent aplicable a 
+l’objecte del contracte i especialment pel què fa referència a la protecció de dades de caràcter 
+personal. D’igual manera per qualsevol obligació legal que re caigui en l’Ajuntament, l'empresa 
+proveïdora haurà de donar compliment per la part que li correspongui segons l’abast del contracte. 
+ 
+Es per això, que l'empresa adjudicatària haurà d’acreditar la conformitat amb l’ENS mitjançant 
+alguna de les següents opcions: 
+ 
+- Certificació oficial d’una entitat de certificació acreditada. 
+- Informe d’auditoria de compliment on es detalli que els productes de seguretat, equips 
+i aplicacions compleixen amb totes les mesures aplicables per l’ENS.  
+- o qualsevol altre mecanisme previst en l’article 38 de l’ENS. 
+L'empresa adjudicatària garantirà l’accés per part de BIT a auditar tota la informació necessària 
+per donar compliment a aquestes regulacions (procediments, anàlisi de riscos, registre d’incidents, 
+pla d’adequació, etc.). 
+ 
+Addicionalment a les obligacions establertes per l’ENS corresponents al nivell Baix, l'empresa 
+adjudicatària haurà de donar compliment als següents requisits:  
+ 
+a) Responsable de Seguretat : s’haurà de nomenar un Responsable de Seguretat, el qual 
+vetllarà pel compliment dels següents requeriments: 
+ 
+- Actuar d’interlocutor únic per a tots els aspectes de seguretat del contracte.  
+ 
+- Garantir que tots els serveis prestats es realitzen d’acord al model i requeriments de 
+seguretat establerts per BIT i seguint la normativa de seguretat vigent.  
+ 
+- Garantir i liderar la correcta implantació dels nivells de seguretat i les corresponents 
+mesures tècniques, organitzatives i jurídiques. 
+ 
+- Informar al seu personal sobre qualsevol obligació a què l’empresa estigui sotmesa per 
+contracte, formar el seu personal en les polítiques de l’Administració Municipal en cas 
+de que sigui necessari i fer signar un document d’acceptació de les obligacions relatives 
+a la seguretat de la informació i protecció de dades de caràcter personal detallades.  
+ 
+- Mantenir actualitzada i disponible en tot moment una llista de les persones adscrites a 
+l’execució del contracte on s’indiqui la data on van rebre la formació en política i 
+
+--- P59 ---
+   Pàgina 59 de 
+59 
+ 
+Institut de Cultura de Barcelona 
+Palau de la Virreina 
+La Rambla, 99  
+08002 Barcelona 
+ 
+ 
+ 
+Exp 006_26001719 
+instruccions de l’Administració Municipal i l’acceptació de les obligacions relatives a la 
+seguretat de la informació.  
+ 
+b) Delegat de Protecció de Dades: s’haurà de comunicar les dades de contacte del delegat 
+de protecció de dades o en el seu defecte, de la persona encarregada del tractament de 
+dades de caràcter personal.  
+ 
+c) Dret d’auditoria: per tal de vetllar per la qualitat del servei, la Direcció de Serveis de 
+Seguretat de la Informació de BIT es reserva el dret d’auditar el servei prestat per l'empresa 
+adjudicatària. Es contemplen tant auditories de seguretat periòdiques com auditories 
+sobrevingudes si es considerés necessari. En qualsevol cas, si la realització de l’auditoria 
+es realitzés en les instal·lacions de l'empresa adjudicatària, aquest haurà de garantir l’accés 
+necessari, incondicional i irrevocable als documents necessaris a l’abast.  
+ 
+La realització de l'auditoria en cap moment eximirà l'empresa adjudicatària del compliment 
+dels compromisos derivats de la prestació dels serveis.  
+ 
+A la finalització de l'auditoria, es revisaran els resultats i s’elaborarà un pla d’acció per 
+corregir les desviacions i/o observacions detectades. El conjunt del resultat serà signat per 
+ambdues parts. 
+L'empresa adjudicatària, d’acord amb el calendari establert al pla d’acció, es compromet a 
+portar a terme les activitats establertes en el pla d’acció. Es podrà verificar que el pla 
+d’acció s’ha implementat correctament. 
+ 
+d) Gestió d’incidents : l'empresa adjudicatària informarà  a la Direcció de Serveis de 
+Seguretat de la Informació de BIT   de qualsevol incident de seguretat (entre d’altres  
+ciberincidents, incidents de credencials, indisponiblitat de sistemes i/o serveis, afectacions 
+de dades personals) tot seguint el Procediment de Notificació i Gestió de Incidències de 
+Seguretat TIC de l’Ajuntament de Barcelona establert per BIT.  
+ 
+L'empresa adjudicatària col·laborarà amb la Direcció de Serveis de Seguretat de la 
+Informació de BIT  en la resolució de qualsevol incident produït en el seu entorn, 
+proporcionant totes les evidències requerides. 
+ 
+Són d’obligat compliment les clàusules de l’apartat anterior conjuntament amb les regulacions 
+establertes per el RD 311/2022 de regulació de l’Esquema Nacional de Seguretat (ENS) 
+corresponents al nivell MIG. 
+ 
+Addicionalment a l’abast establert per l’ENS per al nivell Mig amb la seva corresponen acreditació 
+de la conformitat segons l’establert anteriorment, l'empresa adjudicatària haurà de garantir que 
+totes les persones que tractin dades o sistemes de tractament de dades de nivell sensible signin 
+un Acord de Confidencialitat individual, reservant-se BIT el dret d’auditar aquest aspecte. 
+ 
+ 
+
+--- P60 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Direcció de serveis de Feminismes i LGTBI 
+ 
+DR_017 
+v.31/10/2025 
+PROTOCOL per a la incorporació, seguiment i verificació del 
+compliment de la CONDICIÓ ESPECIAL D’EXECUCIÓ 
+“COMUNICACIÓ INCLUSIVA” en els contractes públics de 
+l’Ajuntament de Barcelona 
+   
+ 
+Procediment d’aplicació per a 
+Empreses contractistes 
+ 
+1. Fase d’execució del contracte:  
+En un termini màxim de 10 dies naturals posteriors a la data de formalització del 
+contracte, l’empresa contractista aportarà una  declaració responsable 1 conforme 
+es compromet a aplicar , en les activitats derivades de l’execució del contracte, un 
+llenguatge inclusiu en els termes que estableix la condició especial d’execució 
+“Comunicació inclusiva”.  
+Cas que s’hagi produït una circumstància que recomani la revisió tant del llenguatge 
+oral com de materials de comunicació que incloguin llenguatge o imatges allunyades 
+de la natura de la clàusula, la unitat promotora requerirà a l’empresa contractista per 
+tal que les corregeixi.  
+La unitat promotora, que comptarà amb l’assessorament de la Direcció de 
+Comunicació i amb la col·laboració de la Direcció de Serveis Feminismes i LGTBI en 
+cas que es determini que s’ha produït l’ús d’un llenguatge o d’imatges que fomentin 
+l’exclusió, la discriminació, els estereotips negatius, o el sexisme, podrà emetre un 
+informe de recomanacions de cara a la rectificació d’aquestes circumstàncies.  
+L’empresa contractista haurà de dur a terme la correcció dels comportaments o dels 
+materials seguint les recomanacions de l’informe abans esmentat. Podrà comptar 
+amb l’assessorament de la Direcció de Comunicació, si s’escau, amb la col·laboració 
+de la Direcció de Serveis de Feminismes i LGTBI. 
+L’empresa contractista haurà de presentar la documentació següent:  
+ 
+• Materials corregits o compromís de retirada.  
+• Informe de les mesures dutes a terme.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+1 Model annex 
+
+--- P61 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Direcció de serveis de Feminismes i LGTBI 
+ 
+DR_017 
+v.31/10/2025 
+ 
+CONDICIÓ ESPECIAL D’EXECUCIÓ “COMUNICACIÓ 
+INCLUSIVA”  
+ 
+MODEL DE DECLARACIÓ RESPONSABLE  
+per a l’empresa contractista 
+ 
+El/la sotasignat/ada, senyor/a ........................................................................., 
+amb DNI/NIE núm. .............................., en nom propi/en qualitat de representant 
+legal de la persona física/jurídica  ................................................., amb NIF 
+........................................, amb l’adreça de correu electrònic per rebre les 
+comunicacions electròniques (.............. .............@.................), i als efectes de 
+donar compliment a les obligacions corresponents dins la Condició Especial 
+d’Execució ”Comunicació Inclusiva” establerta en el procediment d'adjudicació 
+de ........ ................................................................................. codi de  
+Contracte ......................, núm. Expedient ................. 
+ 
+ DECLARA SOTA LA SEVA RESPONSABILITAT 
+ 
+Que l’entitat que representa es compromet a garantir: 
+ 
+ Que en les activitats derivades de l'execució del contracte no s'utilitzaran 
+llenguatge o imatges sexistes, que atemptin contra la igualtat de les persones 
+amb diversitat funcional de qualsevol tipus, els drets de la infantesa, o que no 
+siguin respectuoses amb la cura pel medi ambient, la sostenibilitat i els drets 
+dels animals. 
+ L'ús d'una comunicació que no incorri en qualsevol tipus de discriminació per 
+raó d’orientació i/o identitat sexual, origen, edat, creences, o altres condicions 
+o circumstàncies personals o socials.  
+ En les seves comunicacions derivades de l'execució del contracte, evitar 
+l’exaltació de la violència i fomentar la diversitat cultural, fugint dels 
+estereotips negatius perpetuadors de prejudicis. 
+ La revisió i correcció dels comportaments o dels materials en cas que s’hagi 
+produït alguna circumstància que vulneri els principis establerts per la condició 
+especial d’execució respecte dels elements de comunicació implicats en 
+l’execució del contracte. 
+ La presentació de la documentació corresponent en cas que s’hagi hagut 
+d’efectuar l’esmentada revisió i correcció (materials corregits o compromís de 
+retirada, i informe de les mesures dutes a terme). 
+ 
+ 
+ [Signatura electrònica] 1 
+ 
+1 En cas d’Unió Temporal d’Empreses (UTE) cal presentar una declaració responsable per cadascuna de 
+les empreses/entitats que en formaran part. 
+
+--- P62 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Direcció de serveis de Feminismes i LGTBI 
+DR_019 
+v.31/10/2025 
+PROTOCOL per a la incorporació, seguiment i verificació del 
+compliment de la CONDICIÓ ESPECIAL D’EXECUCIÓ 
+“CONCILIACIÓ CORRESPONSABLE DEL TEMPS LABORAL, 
+FAMILIAR I PERSONAL” en els contractes públics de l’Ajuntament 
+de Barcelona 
+   
+ 
+ 
+Procediment d’aplicació per a 
+Empreses contractistes 
+ 
+1. Fase d’execució del contracte:  
+En un termini màxim de 10 dies naturals posteriors a la data de formalització del 
+contracte, l’empresa contractista aportarà una  declaració responsable 1 conforme 
+es compromet a aplicar, com a mínim, una de les mesures següents ( indicant la/les 
+que correspongui) per facilitar la conciliació corresponsable del les persones 
+implicades en l’execució del contracte: 
+En cas que les mesures descrites estiguin integrades en un Pla d’Igualtat o altre 
+document estratègic, la declaració responsable s’acompanyarà d’aquest document.    
+Si durant aquest termini l’empresa contractista té qualsevol dubte relacionat amb el 
+compliment de la clàusula, pot adreçar -se al Servei d’Asse ssorament per la 
+ 
+1 Model annex 
+FLEXIBILITAT HORÀRIA 
+Models de flexibilitat horària (permanència obligatòria) 
+Racionalització d’horaris (horaris més flexibles) 
+Bossa d’hores  
+Calendari de vacances flexible 
+Altres 
+TELETREBALL 
+Aplicable a tota la plantilla 
+Parcial (ex. 2 dies per setmana) 
+Segons tasques o categories professionals 
+Altres 
+MESURES I SERVEIS DE CURA I CORRESPONSABILITAT 
+Permisos de maternitat/paternitat per sobre de la legislació aplicable  
+Permisos per tenir cura de persones dependents/infants per sobre de la 
+legislació aplicable 
+Serveis de cura (guarderies i sales d’alletament al centre de treball, acords amb 
+escoles bressol, col·legis, centres de dia o residències geriàtriques) 
+Assistència sanitària a persones  
+Altres 
+
+--- P63 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Direcció de serveis de Feminismes i LGTBI 
+DR_019 
+v.31/10/2025 
+Igualtat i la Gestió del Temps, prestat per la Direcció de serveis de Feminismes i 
+LGTBI en col·laboració amb l’Oficina d’Atenció a les Empreses de Barcelona Activa, a 
+través del portal:   
+https://empreses.barcelonactiva.cat/ca/web/es/servei-d-assessorament-per-la-
+igualtat 
+En cas de no poder presentar la documentació sol·licitada en el termini establert, 
+l’empresa contractista comunicarà el motiu a la unitat promotora, que podrà derivar-
+la al Servei d’Assessorament per la Igualtat i la gestió del Temps informant -li dels 
+passos a seguir i facilitant -li l’adreça d’accés. Quan l’aplicació informàtica estigui 
+operativa, consignarà aquesta derivació i s’assegurarà d’adjuntar qualsevol 
+documentació relacionada.   
+Si, un cop rebudes les recomanacions i l’assessorament, persisteix en no presentar 
+la documentació requerida, la unitat promotora podrà donar curs a les consideracions 
+que s’hagin establert en els plecs en cas d’incompliment. 
+2. Fase prèvia a la finalització del contracte:  
+Aproximadament un mes abans de finalitzar el contracte, l’empresa adjudicatària 
+presentarà a la unitat promotora del contracte, i consignarà en l’aplicació informàtica 
+quan aquesta estigui operativa, un informe amb la concreció de quines han 
+estat les mesures aplicades.  
+  
+
+--- P64 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Direcció de serveis de Feminismes i LGTBI 
+DR_019 
+v.31/10/2025 
+CONDICIÓ ESPECIAL D’EXECUCIÓ “CONCILIACIÓ 
+CORRESPONSABLE DEL TEMPS LABORAL, FAMILIAR I 
+PERSONAL”  
+ 
+MODEL DE DECLARACIÓ RESPONSABLE  
+per a l’empresa contractista 
+ 
+El/la sotasignat/ada, senyor/a ........................................................................., 
+amb DNI/NIE núm. .............................., en nom propi/en qualitat de representant 
+legal de la persona física/jurídica  ................................................., amb NIF 
+........................................, amb l’adreça de correu electrònic per rebre les 
+comunicacions electròniques (.............. .............@.................), i als efectes de 
+donar compliment a les obligacions corresponents dins la Condició Especial 
+d’Execució ” Conciliació corresponsable del temps laboral, familiar i 
+personal” establerta en el procediment d'adjudicació de 
+.......................................................... codi de Contracte ......................, núm. 
+Expedient ................. 
+ 
+ 
+ 
+ DECLARA SOTA LA SEVA RESPONSABILITAT 
+ 
+ 
+Que durant l’execució del contracte els treballadors i les treballadores implicades en 
+la mateixa podran beneficiar-se de les mesures següents1: 
+ 
+ 
+1 Indiqueu com a mínim una mesura i especifiqueu el seu contingut. 
+FLEXIBILITAT HORÀRIA 
+ Sí No Especificar / comentaris 
+Models de flexibilitat horària (permanència 
+obligatòria) 
+   
+Racionalització d’horaris (horaris més flexibles)    
+Bossa d’hores     
+Calendari de vacances flexible    
+Altres    
+TELETREBALL 
+Aplicable a tota la plantilla    
+Parcial (ex. 2 dies per setmana)    
+Segons tasques o categories professionals    
+Altres    
+MESURES I SERVEIS DE CURA I CORRESPONSABILITAT 
+Permisos de maternitat/paternitat per sobre de la 
+legislació aplicable  
+   
+Permisos per tenir cura de persones 
+dependents/infants per sobre de la legislació 
+aplicable 
+   
+Serveis de cura (guarderies i sales d’alletament al 
+centre de treball, acords amb escoles bressol, 
+col·legis, centres de dia o residències geriàtriques) 
+   
+Assistència sanitària a persones     
+Altres    
+
+--- P65 ---
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Direcció de serveis de Feminismes i LGTBI 
+DR_019 
+v.31/10/2025 
+Que les mesures  indicades i  descrites més amunt ES TROBEN / NO ES TROBEN  
+[indicar] integrades dins la següent documentació: 
+ Pla d’igualtat 
+ Altre document estratègic [especificar]: ........................................... 
+ 
+Que acompanya la present declaració de la documentació indicada més amunt 2. 
+ 
+ 
+ 
+[Signatura electrònica] 3 
+ 
+ 
+2 La Condició Especial d’Execució exigeix indicar i presentar  documentació addicional a la declaració 
+responsable en cas que les mesures de conciliació  indicades es trobin integrades en el Pla d’Igualtat o 
+altre document estratègic de l’empresa o entitat. 
+  
+3 En cas d’U nió Temporal d’Empreses (UTE) cal presentar una declaració responsable per cadascuna de 
+les empreses/entitats que en formaran part. 
+Marta Lafuente Garcia el dia 17/11/2026 a les 17:21, que informa.
+El document original ha estat signat electrònicament per:

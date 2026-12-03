@@ -1,0 +1,2583 @@
+--- P1 ---
+ 
+ 
+   
+ 
+PLIEGO DE CLAUSULAS ADMINISTRATIVAS PARTICULARES PARA EL 
+CONTRATO MIXTO DE SUMINISTRO Y SERVICIOS POR PROCED IMIENTO 
+ABIERTO SIMPLIFICADO DE LICENCIAS DE SOFTWARE AUTODESK PARA TRES 
+PUESTOS DEL DEPARTAMENTO DE URBANISMO PARA LA IMPLANTACIÓN DE 
+LA METODOLOGÍA BIM EN EL AYUNTAMIENTO DE ANTEQUERA Y SOPORTE 
+TÉCNICO NECESARIO PARA SU INSTALACIÓN Y MANTENIMIENTO . 
+ 
+CLÁUSULA PRIMERA. Objeto y calificación 
+ 
+1.1 Descripción del objeto del contrato 
+ 
+Objeto del contrato: 
+El objeto del presente contrato es la adquisición de tres licencias de Autodesk 
+Architecture, Engineering and Construcction Collection, para el departamento de 
+Urbanismo del Ayuntamiento de Antequera, con una vigencia de tres años, así como el 
+servicio de soporte técnico necesario para su instalación y mantenimiento durante dicho 
+periodo. 
+ 
+Necesidad a satisfacer: 
+ 
+Desde este Ayuntamiento se considera necesaria la celebración del “contrato 
+mixto de suministro y servicio de licencias de software autodesk para tres puestos del 
+departamento de urbanismo para la implantación de la metodología bim en el  
+Ayuntamiento de Antequera”, por el que se satisface la necesidad de provisión  de los 
+productos relacionados para el adecuado funcionamiento de los servicios, mediante la 
+suscripción de Licencias de software Autocad durante tres años, así como el servicio 
+de soporte técnico necesario para su instalación y mantenimiento durante dicho 
+periodo. 
+Los servicios técnicos municipales desarrollan de forma habitual funciones 
+relacionadas con la redacción, supervisión, revisión, modificación y gestión de 
+documentación técnica y gráfica vinculada al ejercicio de las competencias 
+municipales, entre las que se encuentran, entre otras, las relativas a urbanismo, obras 
+públicas, infraestructuras, mantenimiento de edificios e instalaciones municipales y 
+gestión del patrimonio municipal.  
+Para el adecuado desarrollo de estas funciones resulta necesario disponer de 
+herramientas informáticas especializadas de diseño asistido por ordenador (CAD), que 
+permitan la elaboración, edición, consulta y modificación de planos y documentación 
+gráfica en formato digital.  
+En este contexto, se considera necesario dotar a los técnicos municipales de 
+tres licencias de software Autodesk AutoCAD, destinadas a su utilización individual en 
+el desempeño de sus respectivas funciones profesionales. La disponibilidad de estas 
+herramientas permitirá mejorar la capacidad operativa de los servicios técnicos, facilitar 
+la elaboración y actualización de documentación gráfica, agilizar la revisión de 
+proyectos técnicos y garantizar una adecuada gestión de la información gráfica 
+municipal.  
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P2 ---
+ 
+ 
+   
+ 
+La elección del software Autodesk AutoCAD responde a necesidades de 
+carácter técnico y funcional relacionadas con las características de los trabajos 
+desarrollados por los servicios técnicos municipales.  
+La aplicación debe integrarse en los programas ya dominados por el personal 
+municipal, de manera que la curva de aprendizaje sea óptima y permita obtener 
+resultados desde el primer momento de implementación del software. 
+En particular, debe tenerse en consideración que la documentación técnica 
+utilizada y generada por estos servicios se encuentra, en buena medida, vinculada al 
+formato DWG, ampliamente utilizado en el ámbito de la arquitectura, la ingeniería, la 
+construcción y la gestión de infraestructuras. La utilización de AutoCAD permite trabajar 
+directamente con este tipo de documentación, conservando la estructura y los 
+elementos propios de los archivos CAD, tales como capas, bloques, referencias 
+externas, tipos de línea, estilos de acotación, presentaciones y demás elementos que 
+configuran los planos técnicos.  
+Asimismo, la utilización de un entorno de trabajo común permite mantener la 
+continuidad de los procedimientos de trabajo existentes, facilitar el intercambio de 
+documentación entre los técnicos municipales y reducir las posibles incidencias 
+derivadas de la utilización de herramientas informáticas diferentes. La incorporación de 
+programas alternativos podría requerir procesos de adaptación, conversión y 
+comprobación de archivos, así como ajustes en los procedimientos de trabajo, 
+especialmente cuando se trate  de documentación técnica compleja o elaborada 
+mediante funcionalidades específicas del programa utilizado habitualmente.  
+Por ello, la continuidad en el uso de Autodesk AutoCAD se considera una 
+solución técnicamente adecuada para atender las necesidades actuales de los 
+servicios técnicos municipales, siempre que se confirme su compatibilidad con los 
+procedimientos y la documentación efectivamente utilizados por estos. 
+ 
+Características del procedimiento: 
+ 
+El presente contrato se califica como contrato mixto de suministro y servicios 
+por estar su objeto incluido en el artículo 18 de la ley 9/2017, de 8 de noviembre, de 
+Contratos del Sector Público. Nos encontramos ante un contrato que fusiona 
+prestaciones de distintas figuras típicas contractuales, un contrato en el que hemos de 
+atender al carácter de la prestación principal. En ese contexto, el artículo 18 de la LCSP 
+dispone que para la adjudicación de los contratos mixtos cuando comprende 
+prestaciones propias de dos o más contratos de obras, suministros o servicios se deberá 
+atender al carácter de la prestación principal.  
+ 
+Las prestaciones que constituyen el objeto del contrato, y a él se añaden otros 
+tales como la finalidad básica y general de la contratación que derive de los trabajos de 
+preparación del contrato, la forma de retribución del contratista y, claro está, la 
+importancia económica de las prestaciones, determinan que la prestación principal, en 
+este caso, es la del contrato de suministros.  
+ 
+En consecuencia, debido a que la prestación principal es típica del contrato de 
+suministros, las normas a aplicar en la fase de licitación y adjudicación de este contrato 
+serán las propias del contrato administrativo de suministros, al que resultarán de 
+aplicación las disposiciones generales del procedimiento para la preparación y 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P3 ---
+ 
+ 
+   
+ 
+adjudicación de contratos administrativos de suministros. Y en cuanto a sus efectos y 
+extinción se regirá cada uno por el régimen propio de su tipo contractual. 
+ 
+1.2 División en lotes del objeto del contrato 
+ 
+No se establece la posibilidad de la división del objeto de contrato en lotes.  
+ 
+En cumplimiento del artículo 99.3 de la Ley 9/2017, de 8 de noviembre, de 
+Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español 
+las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 
+de febrero de 2014, dado que el contrato de “Suministro de susscripción de Licencias 
+de software CAD para la implantación de la Metodología BIM en el  Ayuntamiento de 
+Antequera”, de ejecutarse por lotes tendría una repercusión antieconómica para esta 
+Administración, ya que las economías de escala son las que permiten obtener 
+actualmente mejores precios en el mercado, y la previsión anual de gasto no es de una 
+cuantía que impida o limite la concurrencia de PYMES. 
+ 
+1.3 Códigos de identificación de las prestaciones objeto del contrato 
+El objeto del contrato se identifica con los códigos siguientes: 
+ 
+Código CPV Descripción 
+1 48321000-4 Paquetes de Software de diseño asistido por 
+ordenador (DAO) 
+ 
+CLÁUSULA SEGUNDA. Procedimiento de Selección y Adjudicación 
+ 
+La forma de adjudicación del contrato será el procedimiento abierto simplificado 
+y tramitación anticipada, en el que todo empresario interesado podrá presentar una 
+proposición, quedando excluida toda negociación de los términos del contrato con los 
+licitadores. 
+De acuerdo con lo dispuesto en la Disposición Adicional Tercera de la LCSP, 
+se podrá tramitar anticipadamente los contratos cuya ejecución material haya de 
+comenzar en el ejercicio siguiente o aquellos cuya financiación dependa de un préstamo, 
+un crédito o una subvención solicitada a otra entidad pública o privada.  
+ 
+La presente contratación, de conformidad con lo dispuesto en el PPT 
+comenzará su vigencia el 1 de febrero de 2027.  
+ 
+La adjudicación del contrato se realizará utilizando un único criterio, siendo éste 
+el precio, ya que de acuerdo con lo dispuesto en el artículo 145.3.f) de la LCSP, los 
+productos a adquirir y los servicios a realizar están perfectamente definidos y no es 
+posible variar los plazos de entrega ni introducir modificaciones de ninguna clase en el 
+contrato, siendo, por lo tanto, el precio, el único factor determinante de la adjudicación.  
+ 
+CLÁUSULA TERCERA. Perfil de contratante 
+ 
+Con el fin de asegurar la transparencia y el acceso público a la información 
+relativa a su actividad contractual, y sin perjuicio de la utilización de otros medios de 
+publicidad, este Ayuntamiento cuenta con el Perfil de Contratante al que se tendrá 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P4 ---
+ 
+ 
+   
+ 
+acceso según las especificaciones que se regulan en la página web 
+siguiente:https://contrataciondelestado.es/wps/portal/!ut/p/b0/04_Sj9CPykssy0xPLMnM
+z0vMAfIjU1JTC3Iy87KtClKL0jJznPPzSooSSxLzSlL1w_Wj9KMyU5wK9CNTk3y0nZ1T
+DAP9HAO9jUJc0yLcK7UdbW31C3JzHQH7S8ew/. 
+ 
+Los órganos de contratación ofrecerán acceso a los pliegos y demás 
+documentación complementaria por medios electrónicos a través del perfil del 
+contratante, acceso que será libre, directo, completo y gratuito y que deberá poder 
+efectuarse desde la fecha de la publicación del anuncio de licitación.  
+ 
+CLÁUSULA CUARTA. Presupuesto Base de Licitación y valor estimado 
+del contrato 
+ 
+Presupuesto base de licitación . El presupuesto base de licitación es de 
+CUARENTA MIL SEISCIENTOS CINCUENTA Y SEIS EUROS (40.656,00 €), de los 
+cuales TREINTA Y TRES MIL SEISCIENTOS EUROS (33.600,00 €) corresponden a la 
+base imponible y SIETE MIL CINCUENTA Y SEIS EUROS (7.056,00 €) corresponden 
+al 21% de I.V.A. del contrato. 
+ 
+De la base imponible, 30.000,00 € corresponden a las tres suscripciones por 
+tres años de las licencias AEC Collection de Autodesk y 3.600,00 €, corresponden al 
+servicio de instalación y soporte técnico durante el periodo de duración del contrato.  
+ 
+También será objeto del contrato el mantenimiento de dichas licencias bajo el 
+cual el proveedor deberá prestar los siguientes servicios:  
+ 
+a) Soporte técnico: Resolución de problemas y dudas a través de personal 
+especialista y por diferentes canales: teléfono, chat en línea, correo electrónico o 
+escritorio remoto, así como acceso ilimitado a la base de datos de conocimiento del 
+proveedor, donde se publica documentación de ayuda, tutoriales, vídeos de aprendizaje 
+y foros de soporte de la comunidad. Soporte técnico al servicio de informática de esta 
+administración para proceder a la instalación y puesta en funcionamiento de los 
+programas, sus actualizaciones y demás herramientas vinculadas.  
+b) Actualización del software a nuevas versiones que libere el proveedor. Con 
+sus mejoras, subsanación de errores y nuevas funcionalidades.  
+c) Herramientas administrativas: Acceso a herramientas administrativas que de 
+manera sencilla y eficaz permita al personal del Ayuntamiento gestionar las licencias, 
+los puestos y el uso del software. 
+ 
+En dicho importe se encuentran incluidos todos los gastos que de acuerdo con 
+el presente pliego son de cuenta del adjudicatario, incluso los de desplazamiento, así 
+como todos los costes directos e indirectos a los que este haya de hacer frente para 
+presentar su oferta y cumplir con todas las obligaciones contractuales. 
+ 
+De conformidad con el Acuerdo del Tribunal Administrativo de Contratación 
+Pública de la Comunidad de Madrid, Recurso nº420/2018, Resolución nº 3/2019, que 
+considera que en el contrato de suministros el desglose del precio no ha de ser 
+obligatorio para el órgano de contratación, quien podrá optar por su desglose o por su 
+tratamiento unificado, es por lo que se ha optado por su tratamiento unificado. 
+ 
+No obstante, el  presupuesto base de licitación se ha calculado en la forma 
+prevista por el artículo 100 de la Ley 9/2007. Se han tenido en cuenta los precios del 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P5 ---
+ 
+ 
+   
+ 
+contrato precedente obtenidos como precios de mercado en licitación abierta, en los que 
+el precio se ha actualizado a precios del año en que se va a producir la licitación. 
+ 
+ANUALIDAD OBJETO IMPORTE 
+(€) 
+2027 Suministro e instalación  de licencias y  
+servicio de soporte técnico 
+31.200 € 
+2028 Servicio de soporte técnico 1.200 € 
+2029 Servicio de soporte técnico 1.200 € 
+TOTAL SIN IVA 33.600 € 
+IVA 7.056 € 
+TOTAL IVA INCLUIDO 40.656 € 
+ 
+Valor estimado del contrato. 
+ 
+El valor estimado del contrato ha sido calculado, según dispone el artículo 101 
+de la ley 9/2017, por lo que se han tenido en cuenta, además de los costes de materias 
+primas, los costes salariales, el transporte, los gastos generales, y el beneficio industrial. 
+ 
+El valor estimado del contrato asciende a 33.600 € IVA excluido. 
+ 
+CLÁUSULA QUINTA. Existencia de crédito 
+ 
+De conformidad con lo dispuesto en el apartado segundo de la Disposición 
+Adicional tercera de la LCSP, la presente contratación se tramita de forma anticipada al 
+comenzar la ejecución de la prestación en el año 2027.  
+ 
+Al afectar a ejercicios posteriores, la adjudicación del presente contrato queda 
+subordinada al crédito que para cada ejercicio se consigne en los respectivos 
+presupuestos.  
+ 
+CLÁUSULA SEXTA. Revisión de precios. 
+ 
+No cabe la revisión de precios. 
+ 
+CLÁUSULA SÉPTIMA. Duración del contrato. 
+ 
+La duración será de 36 meses a contar desde la formalización del contrato, sin 
+posibilidad de prórroga.  
+ 
+CLÁUSULA OCTAVA. Acreditación de la Aptitud para Contratar 
+ 
+Podrán presentar proposiciones las personas naturales o jurídicas, españolas 
+o extranjeras, que tengan plena capacidad de obrar, no estén incursas en prohibiciones 
+de contratar, y acrediten su solvencia económica, financiera y técnica o profesional. 
+ 
+1.-La capacidad de obrar  de los empresarios y la no concurrencia de 
+prohibiciones de contratar reguladas en los artículos 71 a 73 de la LCSP, se acreditará 
+mediante la inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas 
+del Sector Público, requisito obligatorio para participar en el presente 
+procedimiento de acuerdo con lo dispuesto en el artículo 159.4 a) de la Ley. A estos 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P6 ---
+ 
+ 
+   
+ 
+efectos, también se considerará admisible la proposición del licitador que acredite haber 
+presentado la solicitud de inscripción en el correspondiente Registro junto con la 
+documentación preceptiva para ello, siempre que tal solicitud sea de fecha anterior a la 
+fecha final de presentación de las ofertas. La acreditación de esta circunstancia tendrá 
+lugar mediante la aportación del acuse de recibo de la solicitud emitido por el 
+correspondiente Registro y de una declaración responsable de haber aportado la 
+documentación preceptiva y de no haber recibido requerimiento de subsanación.  
+ 
+La inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas 
+(ROLECE) del Sector Público acredita, a tenor de lo en él reflejado y salvo prueba en 
+contrario, las condiciones de aptitud del empresario en cuanto a su personalidad y 
+capacidad de obrar, representación, habilitación profesional o empresarial, solvencia 
+económica y financiera y técnica o profesional, clasificación y demás circunstancias 
+inscritas, así como la concurrencia o no concurrencia de las prohibiciones de contratar 
+que deban constar en el mismo. 
+ 
+Las personas jurídicas sólo podrán ser adjudicatarias de contratos cuyas 
+prestaciones estén comprendidas dentro de los fines, objeto o ámbito de actividad que, 
+a tenor de sus propios estatutos o reglas fundacionales, les sean propios. 
+ 
+Para las empresas comunitarias o de Estado signatarios del Acuerdo sobre el 
+Espacio Económico Europeo, empresas no comunitarias y uniones temporales, se 
+estará a lo dispuesto en el artículo 67,68 y 69 de la LCSP respectivamente. 
+ 
+En el supuesto en que el empresario tenga que presentar cualquier 
+documentación que no esté inscrita en el Registro de Licitadores, la misma se tendrá 
+que aportar en el plazo de 7 días hábiles establecido para presentar la garantía 
+definitiva, a requerimiento del órgano de contratación.  
+ 
+2. La prueba, por parte de los empresarios, de la no concurrencia de alguna 
+de las prohibiciones para contratar, podrá realizarse mediante testimonio judicial o 
+certificación administrativa, según los casos. 
+ 
+Cuando dicho documento no pueda ser expedido por la autoridad competente, 
+podrá ser sustituido por una declaración responsable otorgada ante una autoridad 
+administrativa, notario público u organismo profesional cualificado. 
+ 
+2. La solvencia del empresario: 
+ 
+2.1. La solvencia económica y financiera : Teniendo en cuenta que la 
+solvencia económica y financiera debe ser proporcional al objeto del contrato, como 
+medio de acreditación de la misma se establece el siguiente:  
+ 
+-Volumen anual de negocios referido al mejor ejercicio dentro de los tres últimos 
+disponibles en función de las fechas de constitución o de inicio de actividades del 
+empresario y de presentación de las ofertas debiendo ser igual o superior dicho volumen 
+anual de negocios a la cantidad de 33.600 euros, correspondientes al valor estimado 
+del contrato.  
+ 
+El volumen anual de negocios se acreditará mediante copia simple de la 
+declaración a la AEAT en el modelo 390. Cuando el licitador sea una entidad que no 
+esté obligada a realizar declaración de IVA, ese porcentaje deberá reflejarse en las 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P7 ---
+ 
+ 
+   
+ 
+cuentas anuales de la entidad en sus tres últimos ejercicios, aprobadas por el órgano 
+competente, e inscritas en el Registro público correspondiente. 
+ 
+En el supuesto de empresas de nueva creación que carezcan de cuentas 
+anuales registradas, deberán aportar declaración censal de comienzo de actividad, así 
+como, un informe emitido por una institución financiera que acredite la solvencia 
+económica de la emp resa. Deberá constar expresamente que, el banco o entidad 
+financiera que emite el informe conoce las condiciones del contrato y considera solvente.  
+ 
+Justificación de los medios elegidos: Se elige el volumen anual de negocios en 
+el ámbito a que se refiere el contrato como criterio indicativo de la correcta dimensión y 
+funcionamiento de la empresa para atender los suministros, obras o servicios que se 
+solicitan en tiempo y forma 
+ 
+2.2. La solvencia técnica de los empresarios deberá acreditarse por los 
+siguientes medios: 
+ 
+-Relación de los principales suministros de igual o similar naturaleza que los que 
+constituyen el objeto del presente contrato, como máximo, los tres últimos años. El 
+importe mínimo a considerar en el año de mayor ejecución será de 33.600 €.  
+ 
+Los suministros se acreditarán mediante certificados expedidos o visados por el 
+órgano competente, cuando el destinatario sea una entidad del sector público; cuando 
+el destinatario sea un sujeto privado, mediante un certificado expedido por este o, a falta 
+de este certificado, mediante una declaración del empresario acompañado de los 
+documentos obrantes en poder del mismo que acrediten la realización de la prestación; 
+en su caso, estos certificados serán comunicados directamente al órgano de 
+contratación por la autoridad competente.  
+ 
+En caso de empresas de nueva creación, entendiendo por tal aquella que tenga 
+una antigüedad inferior a cinco años, su solvencia técnica se acreditará por el medio 
+señalado en el apartado e) del artículo 89 de la Ley 9/2017 de Contratos del Sector 
+Público.  
+ 
+Justificación de los medios elegidos: Se estima que con el medio elegido se 
+acredita suficientemente la solvencia técnica del contratista basándonos en la 
+experiencia profesional acreditada en la realización de los suministros. 
+ 
+Para determinar que un suministro es de igual o similar naturaleza al que 
+constituye el objeto del contrato se atenderá a los tres primeros dígitos de los códigos 
+CPV a que corresponde el presente contrato. 
+ 
+La solvencia solicitada, está vinculada al objeto del contrato y pretende 
+asegurar la capacidad de la empresa adjudicataria, acreditando una adecuada 
+experiencia y conocimientos, para la ejecución del contrato. 
+ 
+Justificación de los medios de solvencia elegidos: Se considera que los medios 
+de solvencia exigidos son proporcionales y vinculados al objeto del contrato, permiten 
+garantizar la correcta ejecución del mismo y no conculcan la libre concurrencia ni la libre 
+participación de los licitadores.   
+ 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P8 ---
+ 
+ 
+   
+ 
+CLÁUSULA NOVENA. Presentación de Proposiciones y Documentación 
+Administrativa 
+ 
+9.1 Condiciones previas 
+ 
+Las proposiciones de los interesados deberán ajustarse a los pliegos y 
+documentación que rigen la licitación, y su presentación supone la aceptación 
+incondicionada por el empresario del contenido de la totalidad de sus cláusulas o 
+condiciones, sin salvedad o reserva alguna, así como la autorización al órgano de 
+asistencia (mesa de contratación) y al órgano de contratación para consultar los datos 
+recogidos en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector 
+Público o en las listas oficiales de operadores económicos de un Estado miembro de la 
+Unión Europea.  
+ 
+Cada entidad licitadora no podrá presentar más de una proposición, ni suscribir 
+ninguna propuesta en unión temporal con otros si lo ha hecho individualmente o figurar 
+en más de una unión temporal. La infracción de estas normas dará lugar a la no admisión 
+de todas las propuestas por él suscritas.  
+ 
+ 
+Las proposiciones serán secretas y se arbitrarán los medios que garanticen tal 
+carácter hasta el momento de apertura de las proposiciones. En la proposición, deberá 
+indicarse, como partida independiente, el importe del Impuesto sobre el Valor añadido 
+que deba ser repercutido.  
+ 
+9.2 Lugar y plazo de presentación de ofertas 
+ 
+La presente licitación tiene carácter electrónico. Los licitadores deberán 
+preparar y presentar sus ofertas obligatoriamente de forma electrónica a través de la 
+herramienta de preparación y presentación de ofertas de la Plataforma de Contratación 
+del Sector Público. ( https://contrataciondelestado.es). No se admitirá la presentación 
+electrónica de plicas a través de otros medios o portales.  
+ 
+La utilización de estos servicios supone: 
+ 
+• La preparación y presentación de ofertas de forma telemática por el 
+licitador. 
+• La custodia electrónica de ofertas por el sistema. 
+• La apertura y evaluación de la documentación a través de la plataforma. 
+ 
+Las proposiciones, junto con la documentación preceptiva se presentarán, 
+dentro del plazo de quince días naturales contados a partir del día siguiente al de 
+publicación del anuncio de licitación en el perfil de contratante, exclusivamente de forma 
+electrónica a través de la Herramienta de Preparación y Presentación de ofertas que la 
+Plataforma de Contratación del Sect or Público pone a disposición de candidatos y 
+entidades licitadoras para tal fin. 
+ 
+Por este motivo, para participar en esta licitación, es importante que los 
+licitadores interesados se registren, en el supuesto de que no lo estén, en la Plataforma 
+de Contratación del Sector Público.  
+ 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P9 ---
+ 
+ 
+   
+ 
+La oferta electrónica y cualquier otro documento que la acompañe deberán 
+estar firmados electrónicamente por alguno de los sistemas de firma admitidos por el 
+artículo 10 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común 
+de las Administraciones públicas. 
+ 
+Para garantizar la confidencialidad del contenido de los sobres hasta el 
+momento de su apertura, la herramienta cifrará dichos sobres en el envío. 
+ 
+Una vez realizada la presentación, la Herramienta proporcionará a la entidad 
+licitadora un justificante de envío, susceptible de almacenamiento e impresión, con el 
+sello de tiempo. 
+ 
+9.3. Información a los licitadores 
+ 
+Cuando sea preciso solicitar la información adicional o complementaria a que 
+se refiere el artículo 138 de la LCSP, la Administración contratante deberá facilitarla, al 
+menos, tres días antes de que finalice el plazo fijado para la presentación de ofertas, 
+siempre que dicha petición se presente con una antelación mínima de seis días respecto 
+de aquella fecha. Dicha solicitud se efectuará al número de fax o a la dirección de correo 
+electrónico previsto en el anuncio de licitación. 
+ 
+9.4 Contenido de las proposiciones 
+ 
+Las proposiciones para tomar parte en la licitación se presentará en un único 
+archivo electrónico, firmado por el licitador. La denominación del sobre es la siguiente: 
+ 
+— Archivo electrónico «UNICO »: Documentación Administrativa  y 
+documentación cuantificable de forma automática. 
+ 
+En el sobre, se incluirán los siguientes documentos: 
+ 
+ARCHIVO ELECTRÓNICO «UNICO » 
+ 
+DOCUMENTACIÓN ADMINISTRATIVA  
+ 
+a) Declaración Responsable del licitador indicativa del cumplimiento de 
+las condiciones establecidas legalmente para contratar con la Administración, 
+debidamente firmada y con la correspondiente identificación, en la que el licitador ponga 
+de manifiesto lo siguiente: 
+ 
+1º. Que la sociedad está válidamente constituida y que conforme a su objeto 
+social puede presentarse a la licitación, así como que el firmante de la declaración 
+ostenta la debida representación para la presentación de la proposición y de aquella.  
+ 
+2º. Que cuenta con la correspondiente clasificación, en su caso, o que cumple 
+los requisitos de solvencia económica, financiera y técnica o profesional exigidos, en las 
+condiciones que establezca el pliego de conformidad con el formulario normalizado del 
+documento europeo único de contratación a que se refiere el artículo siguiente.  
+ 
+3º. Que no está incursa en prohibición de contratar por sí misma ni por 
+extensión como consecuencia de la aplicación del artículo 71.3 de esta Ley.  
+ 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P10 ---
+ 
+ 
+   
+ 
+4º. La designación de una dirección de correo electrónico en que efectuar las 
+notificaciones, que deberá ser habilitada de conformidad con lo dispuesto en la 
+Disposición Adicional decimoquinta, en los casos en que el órgano de contratación haya 
+optado por realizar las notificaciones a través de la misma. Esta circunstancia deberá 
+recogerse en el pliego de cláusulas administrativas particulares. 
+ 
+En todos los supuestos en que varios empresarios concurran agrupados en una 
+unión temporal, se aportará una declaración responsable por cada empresa participante 
+en la que figurará la información requerida en estos casos.  
+ 
+Adicionalmente a la declaración a que se refiere la letra a) anterior, las 
+empresas extranjeras en los casos en que el contrato vaya a ejecutarse en España, 
+deberán aportar una declaración de sometimiento a la jurisdicción de los juzgados y 
+tribunales españoles de cualquier orden, para todas las incidencias que de modo directo 
+o indirecto pudieran surgir del contrato, con renuncia, en su caso, al fuero jurisdiccional 
+extranjero que pudiera corresponder al licitante.  
+ 
+El órgano o la mesa de contratación podrán pedir a los candidatos o licitadores 
+que presenten la totalidad o una parte de los documentos justificativos, cuando 
+consideren que existen dudas razonables sobre la vigencia o fiabilidad de la declaración, 
+cuando resulte necesario para el buen desarrollo del procedimiento y en todo caso, 
+antes de adjudicar el contrato.  
+ 
+No obstante, lo anterior, cuando el empresario esté inscrito en el Registro 
+Oficial de Licitadores y Empresas Clasificadas del Sector Público o figure en una base 
+de datos nacional de un Estado miembro de la Unión Europea, como un expediente 
+virtual de la empresa, un sistema de almacenamiento electrónico de documentos o un 
+sistema de precalificación, y estos sean accesibles de modo gratuito para los citados 
+órganos, no estará obligado a presentar los documentos justificativos u otra prueba 
+documental de los datos inscritos en los referidos lugares. 
+ 
+Las circunstancias relativas a la capacidad y ausencia de prohibiciones de 
+contratar a las que se refieren los apartados anteriores deberán concurrir en la fecha 
+final de presentación de ofertas y subsistir en el momento de perfección del contrato.  
+ 
+La declaración responsable se presentará conforme al modelo incluido en el 
+Anexo I del presente pliego. 
+ 
+b) Proposición económica. La proposición económica atenderá a un único 
+criterio de adjudicación. La proposición económica, que firmará y presentará cada 
+licitador se ajustará obligatoriamente al modelo que figura como Anexo II al 
+presente Pliego.  
+ 
+CLÁUSULA DÉCIMA. Criterios de Adjudicación 
+ 
+Dado que los productos a adquirir están perfectamente definidos y no es 
+posible variar los plazos de entrega ni introducir modificaciones de ninguna clase en el 
+contrato, la valoración de las proposiciones y la determinación de la oferta 
+económicamente más ventajosa se atenderá a un solo criterio de adjudicación, que de 
+conformidad con el artículo 146.1 de la Ley de Contratos del Sector Público, éste deberá 
+estar relacionado con los costes, pudiendo ser el precio o un criterio basado en la 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P11 ---
+ 
+ 
+   
+ 
+rentabilidad, como el coste del ciclo de vida calculado de acuerdo con lo indicado en el 
+artículo 148. 
+Criterio 1: Descripción: Menor oferta económica sobre el presupuesto base de 
+licitación  
+ 
+Ponderación: 100 puntos 
+ 
+Fórmula para el cálculo:  
+ 
+Para la valoración de las ofertas se aplicará el siguiente procedimiento: 
+ 
+- 100 Puntos a la oferta más baja de las admitidas.  
+ 
+- El resto, se puntuará de manera proporcional entre ambos valores.  
+ 
+Sólo se considerarán dos decimales. 
+ 
+Pt=(Ofx/Oft) x Pmax.  
+Pt= Puntuación de la oferta a valorar. 
+Ofx= Oferta más baja. 
+Oft= Oferta que se valora. 
+Pmax= Puntuación máxima (100 puntos). 
+ 
+El presente criterio supone un beneficio económico a la Administración en forma 
+de ahorro ya que se otorga la mayor puntuación a la oferta económica que suponga una 
+mayor minoración sobre el precio de ejecución siendo el resto de las puntuaciones 
+proporcionales a aquella.  
+De conformidad con los artículos 145 y 146 de la Ley 9/2017, de 8 de noviembre, 
+de Contratos del Sector Público, se establece el precio como único criterio de 
+adjudicación, al tratarse de un suministro de licencias de software cuyas características, 
+funcionalidades, condiciones de uso, duración y prestaciones técnicas quedan 
+previamente determinadas y definidas de forma precisa en el correspondiente pliego de 
+prescripciones técnicas.  
+El objeto del contrato consiste en el suministro de tres licencias de Autodesk 
+AutoCAD, con unas características y condiciones de utilización concretas, sin que se 
+contemple el desarrollo, adaptación, personalización o implantación de soluciones 
+informáticas adicionales.  
+Una vez fijados los requisitos técnicos mínimos que deben cumplir las licencias, 
+las prestaciones objeto del contrato resultan homogéneas y perfectamente comparables 
+desde el punto de vista económico, sin que se aprecien otras características o 
+prestaciones adicionales que, atendiendo a la naturaleza y finalidad del suministro, 
+justifiquen la incorporación de criterios de adjudicación distintos del precio.  
+Asimismo, las condiciones técnicas, el periodo de suscripción, las 
+funcionalidades exigidas y las condiciones de suministro se establecen de forma 
+uniforme para todos los licitadores, por lo que la diferencia entre las ofertas admitidas 
+radicará fundamentalmente en el importe económico ofertado.  
+En consecuencia, se considera que el precio constituye un criterio objetivo, 
+directamente relacionado con el objeto del contrato y adecuado para determinar la oferta 
+económicamente más ventajosa, permitiendo seleccionar aquella que satisfaga las 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P12 ---
+ 
+ 
+   
+ 
+necesidades municipales previamente definidas con el menor coste para la 
+Administración, garantizando al mismo tiempo los principios de igualdad de trato, 
+transparencia y libre concurrencia. 
+CLÁUSULA UNDÉCIMA. Admisibilidad de Variantes 
+ 
+No se admiten variantes. Conforme a lo dispuesto en el artículo 142 de la Ley 
+9/2017 de Contratos del Sector Público.  
+CLÁUSULA DUODÉCIMA. Ofertas anormalmente bajas 
+ 
+Cuando en aplicación de los parámetros establecidos en los criterios de 
+valoración de las ofertas, alguna de ellas esté incursa en presunción de anormalidad, 
+se concederá a los licitadores afectados un plazo de cinco días hábiles para que puedan 
+presentar una justificación adecuada de las circunstancias que les pe rmiten ejecutar 
+dicha oferta en esas condiciones, con los criterios que se señalan al respecto en el 
+artículo 149.4 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por 
+la que se transponen al ordenamiento jurídico español las Directiv as del Parlamento 
+Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014. 
+ 
+El carácter anormal de las ofertas se apreciará en función de los siguientes 
+parámetros únicamente respecto al criterio precio. 
+ 
+ 
+CRITERIO PARÁMETRO  
+Precio ofertado De acuerdo con los parámetros 
+establecidos en el artículo 85 del 
+RGLCAP. 
+ 
+Recibidas las justificaciones, la Mesa solicitará un informe técnico, 
+generalmente al funcionario que haya realizado el pliego de prescripciones técnicas, el 
+proyecto o el estudio económico del contrato, o a todos en conjunto, que analice 
+detalladamente la s motivaciones que haya argumentado el licitador para poder 
+mantener su oferta. 
+En todo caso, se rechazarán las ofertas si se comprueba que son 
+anormalmente bajas porque vulneran la normativa sobre subcontratación o no cumplen 
+las obligaciones aplicables en materia medioambiental, social o laboral, nacional o 
+internacional, incluyendo el incumplimiento de los convenios colectivos sectoriales 
+vigentes. 
+A la vista de las justificaciones de los contratistas cuya oferta haya sido 
+clasificada como desproporcionada y del informe técnico municipal que las analice, la 
+Mesa de Contratación, propondrá al órgano de contratación motivadamente la admisión 
+de la oferta o su exclusión. 
+ 
+CLÁUSULA DECIMOTERCERA. Preferencias de Adjudicación en caso de 
+Empates 
+ 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P13 ---
+ 
+ 
+   
+ 
+Cuando tras efectuar la ponderación de todos los criterios de valoración 
+establecidos se produzca un empate en la puntuación otorgada a dos o más ofertas, se 
+utilizarán los siguientes criterios para resolver dicha igualdad, referidos al momento de 
+finalizar el plazo de presentación de ofertas: 
+a) Proposiciones presentadas por aquellas empresas que, al vencimiento 
+del plazo de presentación de ofertas, tengan en su plantilla un porcentaje de 
+trabajadores con discapacidad superior al que les imponga la normativa. 
+ 
+En este supuesto, si varias empresas licitadoras de las que hubieren empatado 
+en cuanto a la proposición más ventajosa acreditan tener relación laboral con personas 
+con discapacidad en un porcentaje superior al que les imponga la normativa, tendrá 
+preferencia en la adjudicación del contrato el licitador que disponga del mayor porcentaje 
+de trabajadores fijos con discapacidad en su plantilla. 
+ 
+b) Menor porcentaje de contratos temporales en la plantilla de cada una de 
+las empresas. 
+ 
+c) Mayor porcentaje de mujeres empleadas en la plantilla de cada una de 
+las empresas. 
+ 
+d) El sorteo, en caso de que la aplicación de los anteriores criterios no 
+hubiera dado lugar a desempate.  
+ 
+La documentación acreditativa de los criterios de desempate a que se refiere el 
+presente apartado será aportada por los licitadores en el momento en que se produzca 
+el empate, y no con carácter previo. 
+ 
+CLÁUSULA DECIMOCUARTA. Mesa de Contratación 
+ 
+La Mesa de contratación será el órgano competente para efectuar la valoración 
+de las ofertas y calificar la documentación administrativa, y actuará conforme a lo 
+previsto en el artículo 326 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector 
+Público, por la que se transponen al ordenamiento jurídico español las Directivas del 
+Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014 
+y en el Real Decreto 817/2009, de 8 de mayo, por el que se desarrolla parcialmente la 
+Ley 30/2007, de 30 de octubre, de Contratos del Sector Público, desarrollando las 
+funciones que en estos se establecen.  
+ 
+La Mesa de Contratación, de acuerdo con lo establecido en el punto 7 de la 
+Disposición Adicional Segunda de la Ley 9/2017, de 8 de noviembre, de Contratos del 
+Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas 
+del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 
+2014, estará presidida por un miembro de la Corporación o un funcionario de la misma, 
+y formarán parte de ella, como vocales, el Secretario o, en su caso, el titular del órgano 
+que tenga atribuida la función de asesoramiento jurídico, y el Interventor, o, en su caso, 
+el titular del órgano que tenga atribuidas la función de control económico-presupuestario, 
+así como aquellos otros que se designen por el órgano de contratación entre el personal 
+funcionario de carrera o personal laboral al servicio de la Corporación, o miembros 
+electos de la misma, sin que su número, en total, sea inferior a tres. Los miembros 
+electos que, en su caso, formen parte de la Mesa de contratación no podrán suponer 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P14 ---
+ 
+ 
+   
+ 
+más de un tercio del total de miembros de la misma. Actuará como Secretario un 
+funcionario de la Corporación.  
+ 
+Su composición se publicará a través del perfil de contratante al publicar el 
+anuncio de licitación o bien se hará pública con carácter previo a su constitución a través 
+de un Anuncio específico en el citado perfil. 
+ 
+La composición de la Mesa de Contratación ha sido designada por Resolución 
+número 2026/006901 de 31 de agosto de 2026 del Sr. Teniente de Alcalde de Deportes 
+y Contratación, por la que se determina la composición de la Mesa de contratación 
+permanente del Ayuntamiento de Antequera para el Órgano de contratación Teniente 
+de Alcalde de Deportes y Contratación, será el Órgano de asistencia de esta licitación, 
+encargado de proceder a la apertura de las proposiciones y a la valoración de las ofertas, 
+ajustándose en su composición y funcionamiento a lo prevenido en el artículo 326 y D.A 
+2ª.7 de la LCSP 9/2017. 
+ 
+CLÁUSULA DECIMOQUINTA. Apertura de Proposiciones 
+ 
+La Mesa de Contratación procederá en el plazo máximo de diez días contados 
+desde la fecha de finalización del plazo para la presentación de proposiciones, a la 
+apertura de las mismas a través de la Plataforma de Contratación del Estado, 
+garantizando que la apertura no se realiza hasta que haya finalizado el plazo para su 
+presentación. 
+ 
+La mesa de contratación procederá a la apertura del archivo electrónico único 
+y procederá a la lectura de las declaraciones responsables presentadas por los 
+licitadores. 
+ 
+Tras la lectura de las proposiciones, y previa exclusión de las ofertas que no 
+cumplan los requerimientos la Mesa procederá a la apertura la proposición económica 
+presentada por el licitador y evaluará y clasificará las ofertas. 
+ 
+A la vista de la valoración de los criterios cuya ponderación es automática, la 
+Mesa de Contratación propondrá al adjudicatario del contrato. 
+ 
+Realizada la propuesta de adjudicación, la mesa de contratación procederá, en 
+el mismo acto, a comprobar en el Registro Oficial de Licitadores y Empresas 
+Clasificadas que la empresa está debidamente constituida, que el firmante de la 
+proposición tiene poder bastante para formular la oferta, ostenta la solvencia económica, 
+financiera y técnica o, en su caso la clasificación correspondiente y no está incursa en 
+ninguna prohibición para contratar. 
+ 
+CLÁUSULA DECIMOSEXTA . Requerimiento de Documentación 
+ 
+En el mismo acto, la mesa de contratación requerirá, mediante comunicación 
+electrónica, al licitador que haya presentado la mejor oferta para que, dentro del plazo 
+de siete días hábiles desde la fecha del envío de la comunicación, constituya la garantía 
+definitiva, así como para que aporte el compromiso al que se refiere el artículo 75.2 de 
+la LCSP y la documentación justificativa de que dispone efectivamente de los medios 
+que se hubiese comprometido a dedicar o adscribir a la ejecución del contrato conforme 
+al artículo 76.2 de la LCSP, y la cláusula Octava del presente Pliego.  
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P15 ---
+ 
+ 
+   
+ 
+ 
+Asimismo, el licitador que haya presentado la mejor oferta, así como todas las 
+ofertas integrantes de la UTE, en su caso, deberá presentar la siguiente documentación 
+acreditativa de las circunstancias referidas en la declaración responsable, siempre que 
+dichas circunstancias no consten en el certificado de inscripción en el Registro Oficial 
+de Licitadores y Empresas Clasificadas del Estado, que lo eximirá salvo prueba en 
+contrario: 
+ 
+1. Capacidad de Obrar.  
+ 
+1.a) Si la empresa fuera persona jurídica, la escritura o documento de 
+constitución, los estatutos o acto fundacional en los que conste las normas por las que 
+se regula su actividad, debidamente inscritos, en su caso en el Registro Público que 
+corresponda según el tipo de persona jurídica de que se trate, así como el Número de 
+Identificación Fiscal.  
+ 
+1.b) Si se trata de empresario individual, el DNI o documento que, en su caso, 
+le sustituya reglamentariamente.  
+ 
+1.c) La capacidad de obrar de los empresarios no españoles que sean 
+nacionales de Estados miembros de la Unión Europea o de Estados signatarios del 
+Acuerdo sobre el Espacio Económico Europeo, se acreditará por su inscripción en el 
+registro procedente, de acuerdo con la legislación del Estado donde estén establecidos 
+o mediante la presentación de una declaración jurada o un certificado de acuerdo con 
+las disposiciones comunitarias de aplicación.  
+ 
+1.d) Sin perjuicio de la aplicación de las obligaciones de España derivadas de 
+acuerdos internacionales, las personas físicas o jurídicas de Estados no pertenecientes 
+a la Unión Europea o de Estados signatarios del Acuerdo sobre el Espacio Económico 
+Europeo deb erán justificar mediante informe que el Estado de procedencia de la 
+empresa extranjera admite a su vez la participación de empresas españolas en la 
+contratación con los entes del sector público asumibles a los enumerados en el artículo 
+3, en forma sustanci almente análoga. Dicho informe será elaborado por la 
+correspondiente Oficina Económica y Comercial de España en el exterior y se 
+acompañará a la documentación que se presente. En los contratos sujetos a regulación 
+armonizada se prescindirá del informe sobre reciprocidad en relación con las empresas 
+de Estados signatarios del acuerdo sobre Contratación Pública de la Organización 
+Mundial de Comercio. 
+ 
+1.e) Las empresas extranjeras presentarán su documentación traducida de 
+forma oficial al castellano.  
+ 
+2. Bastanteo de poderes.  
+ 
+Los que comparezcan o firmen proposiciones en nombre de otro o representen 
+a una persona jurídica, deberán acompañar también poder acreditativo de su 
+representación declarado bastante, debiendo acompañar a tal fin la siguiente 
+documentación: 
+ 
+-Fotocopia compulsada del DNI de la persona a cuyo favor se otorgó el 
+apoderamiento o representación.  
+ 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P16 ---
+ 
+ 
+   
+ 
+-Documentación que acredite la capacidad de la persona jurídica y de las 
+facultades del representante de la entidad para participar en licitaciones públicas. 
+ 
+-Salvo que se trate de poderes especiales otorgados para el acto concreto de 
+la licitación, deberá constar la inscripción de los poderes en el Registro Mercantil, en 
+caso de sociedades. 
+ 
+3. Solvencia económica, financiera y técnica o profesional.  
+ 
+Los licitadores podrán acreditar su solvencia mediante los requisitos 
+específicos de solvencia económica, financiera y técnica o profesional en los términos y 
+por los medios que se relacionan en la cláusula octava del presente pliego.  
+ 
+4. Jurisdicción de empresas extranjeras. 
+ 
+Las empresas extranjeras deberán presentar declaración de someterse a la 
+jurisdicción de los Juzgados y Tribunales españoles de cualquier orden, para todas las 
+incidencias que de modo directo o indirecto pudieran surgir del contrato, con renuncia, 
+en su caso, al fuero jurisdiccional extranjero que pudiera corresponderles.  
+ 
+5. Obligaciones tributarias y con la Seguridad Social.  
+ 
+Obligaciones tributarias 
+ 
+a) Original o copia compulsada del Alta en el Impuesto sobre Actividades 
+Económicas en el epígrafe correspondiente al objeto del contrato siempre que ejerza 
+actividades sujetas a dicho impuesto, en relación con las que venga realizando a la 
+fecha de presentación de su proposición referida al ejercicio corriente o el último recibo, 
+completado con una declaración responsable de no haberse dado de baja en la 
+matrícula del citado impuesto.  
+ 
+Los sujetos pasivos que estén exentos del impuesto deberán presentar 
+declaración responsable indicando la causa de exención. En el supuesto de encontrarse 
+en alguna de las exenciones establecidas en el artículo 82.1 apartados b), e) y f) del 
+RDL 2/2004, de  5 de marzo, por el que se aprueba el Texto Refundido de la Ley 
+Reguladora de las Haciendas Locales, deberán presentar asimismo resolución expresa 
+de la concesión de la exención de la Agencia Estatal de Administración Tributaria.  
+ 
+Las Uniones temporales de empresarios deberán acreditar, una vez 
+formalizada su constitución, el alta en el impuesto, sin perjuicio de la tributación que 
+corresponda a las empresas integrantes de la misma.  
+ 
+b) Certificación positiva expedida por la Agencia Estatal de Administración 
+Tributaria en la que se contenga genéricamente el cumplimiento de los requisitos 
+establecidos en el artículo 13 del RGLCSP. 
+ 
+Además, el propuesto adjudicatario no deberá tener deudas de naturaleza 
+tributaria en período ejecutivo de pago con el Ayuntamiento de Antequera. La 
+Administración Local, de oficio, comprobará mediante los datos obrantes en la Tesorería 
+el cumplimiento de dicha obligación.  
+ 
+Obligaciones con la Seguridad Social.  
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P17 ---
+ 
+ 
+   
+ 
+ 
+Certificación positiva expedida por la Tesorería de la Seguridad Social en la 
+que se contenga genéricamente el cumplimiento de los requisitos establecidos en el 
+artículo 14 del RGLCSP. 
+ 
+La presentación de dicha certificación no exonera al interesado de justificar las 
+restantes obligaciones que se señalan en el presente pliego cuando tenga trabajadores 
+a su cargo, debiendo, en caso contrario, justificar dicha circunstancia mediante 
+declaración responsable.  
+ 
+6. Integración de la solvencia con medios externos.  
+ 
+En el supuesto de que los licitadores recurran a la solvencia y medios de otras 
+empresas y siempre que demuestre que durante toda la duración de la ejecución del 
+contrato dispondrá efectivamente de esa solvencia y medios y que las entidades a la 
+que recurra no están incursas en una prohibición para contratar, deberán presentar 
+compromiso por escrito de dichas entidades, todo ello de conformidad con el artículo 75 
+de la LCSP. 
+ 
+En el supuesto de que el empresario tenga que presentar cualquier otra 
+documentación que no esté inscrita en el Registro de Licitadores, la misma se tendrá 
+que aportar en el plazo de 7 días hábiles establecido para presentar la garantía 
+definitiva.  
+ 
+En caso de que en el plazo otorgado al efecto el candidato propuesto como 
+adjudicatario no presente la garantía definitiva, se efectuará propuesta de adjudicación 
+a favor del siguiente candidato en puntuación, otorgándole el correspondiente plazo para 
+constituir la citada garantía definitiva. 
+ 
+7. Cumplimiento de obligaciones en materia laboral y social.  
+Deberá presentarse declaración del número de trabajadores de la empresa, 
+disgregado por sexos, y porcentaje de trabajadores con discapacidad en la plantilla. En 
+caso de no alcanzar el 2% y tratarse de una empresa de más de 50 trabajadores, 
+justificación de la adopción de las medidas alternativas previstas en la legislación 
+correspondiente. En el caso de empresas de más de 50 trabajadores, deberá 
+presentarse el plan de igualdad vigente conforme a lo dispuesto en el artículo 45 de la 
+Ley Orgánica 3/2007, de 22 de marzo, para la igualdad de mujeres y hombres , y que 
+deberá estar inscrito en el Registro laboral correspondiente.  
+De no presentar esa documentación en el plazo indicado o resultar de la misma 
+que el contratista no se halla al corriente con dichas obligaciones, se entenderá que el 
+licitador ha retirado su oferta y se solicitará la acreditación de estos requisitos a los  
+sucesivos licitadores por el orden de prelación de sus respectivas ofertas establecido 
+por la Mesa de contratación (artículo 150.2 final de la LCSP), concediéndose a éstos un 
+plazo de siete días hábiles para aportar tal documentación. 
+      El Ayuntamiento derivará responsabilidades contra el contratista o 
+contratistas que por esta causa no permitiesen la adjudicación del contrato a su oferta, 
+reclamándole, en concepto de penalidad, un importe equivalente al 3 del presupuesto 
+base de li citación, IVA excluido, que tendrá la consideración de ingreso de derecho 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P18 ---
+ 
+ 
+   
+ 
+público a efectos de su exacción de acuerdo con la normativa tributaria. Todo ello sin 
+perjuicio, de la exigencia de la indemnización por daños y perjuicios causados al 
+Ayuntamiento si no fueran totalmente cubiertos por el importe de la garantía provisional, 
+y las demás consecuencias previstas en el ordenamiento jurídico, entre ellas, el posible 
+inicio del expediente de prohibición para contratar prevista en el artículo 71.2.a) de la 
+LCSP. 
+ 
+CLÁUSULA DECIMOSÉPTIMA. Garantía Definitiva 
+ 
+El licitador que hubiera presentado la mejor oferta deberá acreditar la 
+constitución de la garantía de un 5% del precio final ofertado excluido el Impuesto sobre 
+el Valor Añadido. 
+ 
+Esta garantía podrá prestarse en alguna de las siguientes formas: 
+ 
+a) En efectivo o en valores, que en todo caso serán de Deuda Pública, con 
+sujeción, en cada caso, a las condiciones establecidas en las normas de desarrollo de 
+esta Ley. El efectivo y los certificados de inmovilización de los valores anotados se 
+depositarán en la Caja General de Depósitos o en sus sucursales encuadradas en las 
+Delegaciones de Economía y Hacienda, o en las Cajas o establecimientos públicos 
+equivalentes de las Comunidades Autónomas o Entidades locales contratantes ante las 
+que deban surtir efectos, en la forma y con las condiciones que las normas de desarrollo 
+de esta Ley establezcan, sin perjuicio de lo dispuesto para los contratos que se celebren 
+en el extranjero. 
+ 
+b) Mediante aval, prestado en la forma y condiciones que establezcan las 
+normas de desarrollo de esta Ley, por alguno de los bancos, cajas de ahorros, 
+cooperativas de crédito, establecimientos financieros de crédito y sociedades de 
+garantía recíproca autorizados para operar en España, que deberá depositarse en los 
+establecimientos señalados en la letra a) anterior. 
+ 
+c) Mediante contrato de seguro de caución, celebrado en la forma y condiciones 
+que las normas de desarrollo de esta Ley establezcan, con una entidad aseguradora 
+autorizada para operar en el ramo. El certificado del seguro deberá entregarse en los 
+establecimientos señalados en la letra a) anterior. 
+ 
+La garantía no será devuelta o cancelada hasta que se haya producido el 
+vencimiento del plazo de garantía y cumplido satisfactoriamente el contrato. 
+ 
+Esta garantía responderá a los conceptos incluidos en el artículo 110 de la Ley 
+9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen 
+al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 
+2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, y transcurridos  [6 meses] desde 
+la fecha de terminación del contrato, sin que la recepción formal y la liquidación hubiesen 
+tenido lugar por causas no imputables al contratista, se procederá, sin más demora, a 
+su devolución o cancelación una vez depuradas las responsabilidades a que se refiere 
+el citado artículo 110. 
+ 
+De conformidad con lo dispuesto en el artículo 7 del Reglamento de Avales, 
+Garantías y Depósitos del Ayuntamiento de Antequera l(Boletín Oficial de la Provincia 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P19 ---
+ 
+ 
+   
+ 
+de Málaga nº 125, de 1 de Julio de 2021) los avales, certificados de seguros de caución 
+y demás documentos acreditativos que así lo requieran, que se constituyan y depositen 
+como garantías deberán ser autorizados por apoderados de la entidad avalista o 
+aseguradora que tengan poder suficiente para obligarla. A tal efecto, en el texto del aval 
+o certificado de seguro de caución deberá figurar expresamente diligencia de bastanteo 
+de poderes realizada por la asesoría jurídica del ayuntamiento, previa presentación de 
+los originales o copias autenticadas de los poderes, o bien la diligencia de esta 
+otorgando la conformidad al bastanteo existente en el texto del aval o seguro de caución 
+efectuada por la abogacía del Estado de la provincia, cuando se trate de sucursales, o 
+bien, por los órganos equivalentes de la comunidad autónoma. Será válida diligencia 
+notarial expedida como resultado de la intervención notarial de la garantía, siempre y 
+cuando en la misma se acredite, tanto la legitimidad de las firmas como que los firmantes 
+tienen poder para obligar a la entidad, sin que sea admisible la simple legitimación 
+notarial de las firmas. 
+ 
+El bastanteo de poderes deberá ser actualizado a la fecha en la que el aval o 
+certificado de seguro de caución deba ser presentado, entendiéndose a tal efecto que 
+el bastanteo será válido si no ha transcurrido más de un mes desde la firma de la 
+diligencia que lo acredite. 
+ 
+La garantía se considerará constituida con la fecha en la que el importe 
+correspondiente tenga entrada en las cuentas restringidas de recaudación. 
+ 
+La devolución o cancelación de la garantía definitiva se realizará una vez 
+producido el vencimiento del plazo de garantía y cumplido satisfactoriamente el contrato 
+o resuelto éste sin culpa de la persona contratista. 
+ 
+En supuestos de recepción parcial solo podrá el contratista solicitar la devolución 
+o cancelación de la parte proporcional de la garantía cuando así se autorice. 
+ 
+ 
+CLÁUSULA DECIMOCTAVA. Adjudicación del Contrato 
+ 
+Presentada la garantía definitiva, en un plazo no superior a 5 días hábiles, se 
+procederá a adjudicar el contrato a favor del licitador propuesto como adjudicatario, 
+procediéndose, una vez adjudicado el mismo, a su formalización. 
+ 
+En caso de que en el plazo otorgado al efecto el candidato propuesto como 
+adjudicatario no presente la garantía definitiva, se efectuará propuesta de adjudicación 
+a favor del siguiente candidato en puntuación, otorgándole el correspondiente plazo 
+para constituir la citada garantía definitiva. 
+ 
+La adjudicación deberá ser motivada se notificará a los candidatos o licitadores, 
+debiendo ser publicada en el perfil de contratante en el plazo de 15 días. 
+ 
+CLÁUSULA DECIMONOVENA. Formalización del Contrato 
+ 
+El contrato se perfeccionará con su formalización, por medios electrónicos, en 
+documento administrativo que se ajuste con exactitud a las condiciones de la licitación, 
+constituyendo dicho documento título suficiente para acceder a cualquier registro 
+público. Asimismo, el contratista podrá solicitar que el contrato se eleve a escritura 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P20 ---
+ 
+ 
+   
+ 
+pública, corriendo de su parte los correspondientes gastos.  
+Una vez adjudicado el contrato se procederá a su inmediata formalización que, 
+en todo caso, no podrá tener lugar más tarde de los quince días hábiles siguientes a 
+aquel en que se realice la notificación de la adjudicación a las personas licitadoras en la 
+forma prevista en el artículo 151.2 de la LCSP. 
+La formalización del contrato, junto con el correspondiente documento del 
+contrato, se publicará en el perfil del contratante del órgano de contratación en un plazo 
+no superior a quince días tras el perfeccionamiento del contrato.  
+Cuando por causas imputables al adjudicatario no se hubiese formalizado el 
+contrato dentro del plazo indicado se le exigirá el importe del 3 por ciento del 
+presupuesto base de licitación, IVA excluido, en concepto de penalidad, que se hará 
+efectivo en primer lugar contra la garantía definitiva, si se hubiera constituido. 
+ 
+Si la causa de la no formalización fuere imputables a la Administración, se 
+indemnizará al contratista los daños y perjuicios que la demora le pudiera ocasionar. 
+No podrá procederse a la ejecución del contrato con carácter previo a su 
+formalización. 
+CLÁUSULA VIGÉSIMA. Condiciones Especiales de Ejecución del 
+Contrato 
+ 
+ 
+• De carácter medioambiental : Se establecerán mecanismos de 
+coordinación y comunicación que eliminen el uso del papel. 
+ 
+• Condición especial de ejecución en materia de protección de datos : 
+Cumplimiento de la normativa de protección de datos de conformidad con lo establecido 
+en el artículo 211 letra f) de la LCSP cuando la ejecución del contrato implique la cesión 
+de datos y cumplimiento de la normativa de protección de datos de conformidad con el 
+articulo 122.2 de la LCSP.  
+ 
+CLÁUSULA VIGESIMOPRIMERA. Derechos y Obligaciones de las Partes 
+ 
+21.1 Abonos al contratista 
+ 
+El pago de los suministros efectivamente entregados y formalmente recibidos 
+por el Ayuntamiento se efectuará previa presentación de factura debidamente 
+conformada, y Acta de Recepción cuando proceda.  
+ 
+El pago del precio correspondiente al servicio de soporte y mantenimiento anual 
+se abonará al término de cada período.  
+ 
+En la factura se incluirán, además de los datos y requisitos establecidos en el 
+Real Decreto 1619/2012, de 30 de noviembre, por el que se aprueba el Reglamento por 
+el que se regulan las obligaciones de facturación, los siguientes extremos previstos en 
+el apartado segundo de la Disposición adicional trigésimo segunda de la Ley 9/2017, de 
+8 de noviembre, de Contratos del Sector Público, así como en la normativa sobre 
+facturación electrónica: 
+ 
+a) Que el órgano de contratación es el Sr. Teniente de Alcalde Delegado de 
+Deportes y Contratación.  
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P21 ---
+ 
+ 
+   
+ 
+b) Que el órgano administrativo con competencias en materia de contabilidad 
+pública es la Intervención del Ayuntamiento.  
+c) Que el destinatario es el Ayuntamiento de Antequera. 
+e) Que la oficina contable es LA 0002816. 
+f) Que el órgano gestor es  LA 0002220.  
+g) Que la unidad tramitadora es LA 0002220. 
+ 
+El contratista deberá presentar la factura en un registro administrativo en el 
+plazo de 30 días desde la fecha de la prestación. La factura deberá presentarse en 
+formato electrónico en los supuestos que fija la Ley 25/2013, de 27 de diciembre, de 
+Impulso a la Factura Electrónica y Creación del Registro Contable de Facturas del 
+Sector Público, en estos casos la presentación de la factura en el Punto General de 
+Acceso equivale a la presentación en un registro administrativo. 
+ 
+De acuerdo con lo establecido en el artículo 198 de la Ley 9/2017, de 8 de 
+noviembre, de Contratos del Sector Público, la Administración tendrá obligación de 
+abonar el precio dentro de los treinta días siguientes a la fecha de aprobación de los 
+documentos que acrediten la conformidad de los bienes entregados con lo dispuesto en 
+el contrato, sin perjuicio de lo establecido en el en el apartado 4 del artículo 210, y si se 
+demorase, deberá abonar al contratista, a partir del cumplimiento de dicho plazo de 
+treinta días los intereses de demora y la indemnización por los costes de cobro en los 
+términos previstos en la Ley 3/2004, de 29 de diciembre , por la que se establecen 
+medidas de lucha contra la morosidad en las operaciones comerciales. 
+ 
+Para que haya lugar al inicio del cómputo de plazo para el devengo de 
+intereses, el contratista deberá haber cumplido la obligación de presentar la factura ante 
+el registro administrativo correspondiente en los términos establecidos en la normativa 
+vigente sobre factura electrónica, en tiempo y forma, en el plazo de treinta días desde 
+la fecha de entrega efectiva de las mercancías o la prestación del servicio. 
+ 
+Para la transmisión de los derechos de cobro se estará a lo dispuesto en el 
+artículo 200 de la LCSP. 
+21.2. Obligaciones laborales, sociales y de transparencia 
+ 
+El contratista está obligado al cumplimiento de la normativa vigente en materia 
+laboral y de seguridad social. Será de exclusiva competencia y riesgo del adjudicatario 
+todo lo referente a accidentes de trabajo, normas de seguridad en el mismo, de previsión 
+y seguridad social y de cuantas disposiciones sean de aplicación a los trabajos objeto 
+de este contrato.  
+ 
+Asimismo, está obligado al cumplimiento del Real Decreto Legislativo 1/2013, 
+de 29 de noviembre, por el que se aprueba el texto refundido de la Ley General de 
+derechos de las personas con discapacidad y de su inclusión social, de la Ley Orgánica 
+3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, de la Ley 
+31/1995, de 8 de noviembre, sobre Prevención de Riesgos Laborales, y del Reglamento 
+de los Servicios de Prevención, aprobado por Real Decreto 39/1997, de 17 de enero, 
+así como de las normas que se promulguen durante la ejecución del contrato. 
+ 
+La empresa contratista está obligada a cumplir durante todo el periodo de 
+ejecución del contrato las normas y condiciones fijadas en el convenio colectivo de 
+aplicación, si bien en todo caso, el adjudicatario estará obligado a cumplir las 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P22 ---
+ 
+ 
+   
+ 
+condiciones salariales de los trabajadores conforme al Convenio Colectivo sectorial de 
+aplicación. 
+ 
+Asimismo, de conformidad con lo establecido en el artículo 4 de la Ley 19/2013, 
+de 9 de diciembre, de transparencia, acceso a la información y buen gobierno, el 
+adjudicatario del contrato está obligado a suministrar a la Administración, previo 
+requerimiento, toda la información necesaria para el cumplimiento de las obligaciones 
+previstas en la citada norma, así como en aquellas normas que se dicten en el ámbito 
+municipal. 
+ 
+21.3. Obligaciones esenciales que pueden ser causa de resolución del 
+contrato. 
+ 
+Tendrán la condición de obligaciones esenciales de ejecución del contrato, las 
+siguientes: 
+ 
+A) El cumplimiento de la propuesta del adjudicatario en todo aquello que 
+haya sido objeto de valoración de acuerdo con los criterios de adjudicación establecidos 
+para el contrato. 
+ 
+B) Las obligaciones establecidas en el presente pliego de cláusulas 
+administrativas particulares en relación con la subcontratación. 
+ 
+C) Las obligaciones establecidas en el presente pliego de cláusulas 
+administrativas particulares en relación con las condiciones especiales de ejecución. 
+ 
+D) La obligación del futuro contratista de someterse en todo caso a la 
+normativa nacional y de la Unión Europea en materia de protección de datos, sin 
+perjuicio de lo establecido en el último párrafo del apartado 1 del artículo 202. 
+ 
+E) La obligación de la empresa adjudicataria de presentar antes de la 
+formalización del contrato una declaración en la que ponga de manifiesto dónde van a 
+estar ubicados los servidores y desde dónde se van a prestar los servicios asociados a 
+los mismos. 
+ 
+F)  La obligación de comunicar cualquier cambio que se produzca, a lo largo 
+de la vida del contrato, de la información facilitada en la declaración a que se refiere la 
+letra c) anterior. 
+ 
+G) La obligación de los licitadores de indicar en su oferta, si tienen previsto 
+subcontratar los servidores o los servicios asociados a los mismos, el nombre o el perfil 
+empresarial, definido por referencia a las condiciones de solvencia profesional o técnica, 
+de los subcontratistas a los que se vaya a encomendar su realización. 
+ 
+21.4. Plazo de garantía 
+ 
+Según el artículo 111 de la Ley 9/2017, de 8 de noviembre de contratos del 
+Sector Público:  
+ 
+1.-La garantía no será devuelta o cancelada hasta que se haya producido el 
+vencimiento del período de garantía (6 meses) y cumplido satisfactoriamente, el contrato 
+de que se trate, o hasta que se declare la resolución de éste sin culpa del contratista.  
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P23 ---
+ 
+ 
+   
+ 
+ 
+2.-Aprobada la liquidación del contrato y transcurrido el plazo de garantía, si no 
+resultaren responsabilidades se devolverá la garantía constituida o se cancelará el aval 
+o seguro de caución.  
+ 
+3.-Transcurrido seis meses desde la fecha del contrato, y vencido el plazo de 
+garantía, sin que la recepción formal y la liquidación hubiese tenido lugar por causas no 
+imputables al contratista, se procederá, sin más demora, a la devolución o cancelación 
+de las garantías una vez depuradas las responsabilidades a que se refiere el artículo 
+110 de la Ley 9/2017, de 8 de noviembre de contratos del Sector Público y a lo estipulado 
+en el presente Pliego y en el de Prescripciones Técnicas.  
+ 
+Transcurrido el plazo de garantía sin que se hayan formulado reparos a los 
+trabajos ejecutados, quedará extinguida la responsabilidad del contratista.  
+ 
+Si durante el plazo de garantía se acreditase a la existencia de vicios o defectos 
+en los trabajos efectuados el órgano de contratación tendrá derecho a reclamar al 
+contratista la subsanación de los mismos.  
+ 
+Si la Administración estimase durante el plazo de garantía, que los bienes no 
+son aptos para el fin pretendido como consecuencia de los vicios o defectos observados 
+e imputables al empresario, y exista la presunción de que la reposición o reparación de 
+dichos bienes no serán bastantes para lograr aquel fin, podrá antes de expirar dicho 
+plazo, rechazar los bienes dejándolos de cuenta del contratista y quedando exento de 
+la obligación de pago o teniendo derecho, en su caso, a la recuperación de precio 
+satisfecho.  
+ 
+Terminado el plazo de garantía sin que la Administración haya formalizado 
+alguno de los reparos o la renuncia a que se refieren los apartados anteriores, el 
+contratista quedará exento de responsabilidad por razón de los bienes suministrados. 
+ 
+21.5. Gastos exigibles al contratista 
+ 
+Son de cuenta del Contratista los gastos del anuncio o anuncios de licitación y 
+adjudicación, en su caso, de la formalización del contrato, así como cualesquiera otros 
+que resulten de aplicación, según las disposiciones vigentes en la forma y cuantía que 
+éstas señalen.  
+ 
+21.6. Obligaciones relativas a la gestión de permisos, licencias y 
+autorizaciones.  
+ 
+El contratista estará obligado, salvo que el órgano de contratación decida 
+gestionarlo por sí mismo y así se lo haga saber de forma expresa, a gestionar los 
+permisos, licencias y autorizaciones establecidas en las ordenanzas municipales y en 
+las normas de cualquier otro organismo público o privado que sean necesarias para el 
+inicio, ejecución y entrega del suministro, solicitando de la Administración los 
+documentos que para ello sean necesarios.  
+ 
+CLÁUSULA VIGESIMOSEGUNDA. Subcontratación 
+ 
+Se autoriza la subcontratación parcial de las prestaciones accesorias objeto del 
+contrato en los términos y con las condiciones que establece el artículo 215 de la Ley 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P24 ---
+ 
+ 
+   
+ 
+9/2017, de 8 de noviembre, de Contratos del Sector Público.  
+ 
+La subcontratación deberá realizarse cumpliendo los requisitos básicos 
+siguientes: 
+ 
+a) Comunicación previa y por escrito al Ayuntamiento del adjudicatario de los 
+datos siguientes en relación con cada subcontrato que pretenda realizar: 
+-Identificación del subcontratista, con sus datos de personalidad, capacidad y 
+solvencia. 
+-Identificación de las partes del contrato a realizar por el subcontratista. 
+-Importe de las prestaciones a subcontratar. 
+ 
+b) No podrá subcontratarse con personas o empresas inhabilitadas para 
+contratar con la Administración ni carentes de la capacidad, solvencia y habilitación 
+profesional precisa para ejecutar las prestaciones concretas que se subcontratan. 
+ 
+c) El contratista que subcontrate deberá comprobar con carácter previo al inicio 
+de los trabajos que subcontrate, la afiliación y alta en la Seguridad Social de los 
+trabajadores que vayan a realizar los trabajos en cuestión en cumplimiento de lo 
+establecido en el Real Decreto -ley 5/2011, de 29 de abril, de medidas para la 
+regularización y control del empleo sumergido y fomento de la rehabilitación de 
+viviendas. 
+ 
+d) El contratista deberá informar a los representantes de los trabajadores de la 
+subcontratación, de acuerdo con la legislación laboral. 
+ 
+e) Los subcontratistas quedarán obligados sólo ante el contratista principal 
+que asumirá la total responsabilidad de la ejecución del contrato frente al Ayuntamiento, 
+con arreglo estricto a los pliegos de cláusulas administrativas particulares o documento 
+descriptivo, y a los términos del contrato; incluido el cumplimiento de las obligaciones 
+en materia medioambiental, social o laboral a que se refiere el artículo 201, así como de 
+la obligación a que hace referencia el último párrafo del apartado 1 del artícul o 202 
+referida al sometimiento a la normativa nacional y de la Unión Europea en materia de 
+protección de datos.  
+ 
+f) El contratista deberá abonar a los subcontratistas el precio pactado por 
+las prestaciones que realicen como mínimo en los plazos previstos en la Ley 3/2004, de 
+29 de diciembre, por la que se establecen medidas de lucha contra la morosidad en las 
+operaciones comerciales. Para garantizar tal cumplimiento, con cada facturación al 
+Ayuntamiento deberá el contratista aportar el justificante del pago de los trabajos 
+realizados en el mes anterior por las empresas o autónomos que haya subcontratado 
+en el marco del presente contrato. 
+ 
+Los subcontratistas no tendrán, en ningún caso, acción directa frente a la 
+Administración contratante por las obligaciones contraídas con ellos por el contratista 
+como consecuencia de la ejecución del contrato principal y de los subcontratos. 
+ 
+CLÁUSULA VIGESIMOTERCERA. Modificaciones Contractuales 
+Previstas. 
+ 
+No se prevén modificaciones en este pliego . Por lo que sólo cabrá cuando 
+concurran los requisitos previstos en el artículo 205 de la LCSP. 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P25 ---
+ 
+ 
+   
+ 
+ 
+CLÁUSULA VIGESIMOCUARTA. Sucesión en la Persona del Contratista. 
+ 
+En los casos de fusión, escisión, aportación o transmisión de empresas o ramas 
+de actividad de las mismas continuará el contrato vigente con la entidad resultante, que 
+quedará subrogada en los derechos y obligaciones dimanantes del mismo, si se 
+producen las condiciones exigidas en el artículo 98 de la Ley 9/2017, de 8 de noviembre, 
+de Contratos del Sector Público.  
+ 
+Es obligación del contratista comunicar fehacientemente a la Administración 
+cualquier cambio que afecte a su personalidad jurídica, suspendiéndose el cómputo de 
+los plazos legalmente previsto para el abono de las facturas correspondientes hasta que 
+se verifique el cumplimiento de las condiciones de la subrogación. 
+ 
+Si no pudiese producirse la subrogación por no reunir la entidad a la que se 
+atribuya el contrato las condiciones de solvencia necesarias, se resolverá el mismo, 
+considerándose a todos los efectos como un supuesto de resolución por culpa del 
+contratista.  
+ 
+CLÁUSULA VIGESIMOQUINTA. Cesión del Contrato 
+ 
+El contrato podrá ser objeto de cesión con los límites y requisitos del artículo 
+214 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público: 
+ 
+a) Que el órgano de contratación autorice, de forma previa y expresa, la cesión.  
+b) Que el cedente tenga ejecutado al menos un 20 por 100 del importe del 
+contrato  
+c) Que el cesionario tenga capacidad para contratar con la Administración y la 
+solvencia que resulte exigible en función de la fase de ejecución del contrato, debiendo 
+estar debidamente clasificado si tal requisito ha sido exigido al cedente, y no estar 
+incurso en una causa de prohibición de contratar. 
+d) Que la cesión se formalice, entre el adjudicatario y el cesionario, en escritura 
+pública. 
+ 
+CLÁUSULA VIGESIMOSEXTA. Penalidades por Incumplimiento 
+ 
+26.1 Penalidades por demora. 
+ 
+El adjudicatario queda obligado al cumplimiento del plazo de ejecución del 
+contrato fijado por el órgano de contratación según lo señalado en el Pliego de 
+Prescripciones Técnicas.  
+ 
+Cuando el contratista, por causas imputables al mismo, hubiere incurrido en 
+demora respecto al cumplimiento de este plazo, la Administración impondrá penalidades 
+diarias en la proporción de 0,60 euros por cada 1.000 euros del precio del contrato, IVA 
+excluido.  
+ 
+Cada vez que las penalidades por demora alcancen un múltiplo del 5% del 
+precio del contrato, el órgano de contratación estará facultado para proceder a la 
+resolución del mismo o acordar la continuidad de su ejecución con imposición de nuevas 
+penalidades. 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P26 ---
+ 
+ 
+   
+ 
+ 
+26.2 Penalidades por incumplimiento o cumplimiento defectuoso de la 
+prestación 
+ 
+-Conforme a lo prevenido en el artículo 192.1 de la LCSP, cuando el órgano de 
+contratación constate que, por causas imputables al contratista, se está realizando un 
+cumplimiento defectuoso de la prestación objeto del contrato, se impondrán 
+específicamente las penalidades siguientes en función de las circunstancias que 
+asimismo se definen como incumplimiento: 5 por 100 del precio del contrato (IVA 
+excluido) por cumplimiento defectuoso de las tareas recogidas en el pliego de 
+prescripciones técnicas. 
+ 
+-Conforme a lo prevenido en el artículo 192.2 de la LCSP, cuando el órgano de 
+contratación constate que por causas imputables al contratista, se hubiere incumplido 
+parcialmente la ejecución de las prestaciones definidas en el contrato, se impondrán 
+específicamente las penalidades siguientes, en función de las circunstancias que 
+asimismo se definen como incumplimiento: 5 por 100 del precio del contrato (IVA 
+excluido) por incumplimiento parcial de las tareas recogidas en el pliego de 
+prescripciones técnicas. 
+ 
+26.3 Penalidades por incumplimiento de los criterios de adjudicación y de 
+las condiciones especiales de ejecución.  
+ 
+a) Por incumplir criterios de adjudicación: Se impondrán al contratista 
+penalidades por incumplir los criterios de adjudicación en los siguientes términos: 
+ 
+-Si durante la ejecución del contrato o al tiempo de su recepción se aprecia 
+que, por causas imputables al contratista, se ha incumplido alguno o alguno s de los 
+compromisos asumidos en su oferta. Para considerar que el incumplimiento afecta a un 
+criterio de adjudicación será preciso que al descontarse un 25 por 100 de la puntuación 
+obtenida por el contratista en el criterio de adjudicación incumplido, resu ltara que su 
+oferta no habría sido la mejor valorada.  
+ 
+Como regla general, su cuantía será de un 1% del precio del contrato salvo que 
+motivadamente, el órgano de contratación estime que el incumplimiento es grave o muy 
+grave, en cuyo caso podrá alcanzar hasta un 5% o hasta el máximo legal de 10% 
+respectivamente. La reiteración en el incumplimiento podrá tenerse en cuenta para 
+valorar la gravedad. 
+ 
+26.4. Penalidades por incumplimiento de las obligaciones en materia 
+medioambiental, social y laboral.  
+ 
+El incumplimiento de las obligaciones referidas en el primer párrafo del artículo 
+201 de la LCSP y en especial, los incumplimientos o los retrasos reiterados en el pago 
+de los salarios o la aplicación de condiciones salariales inferiores a las derivadas de los 
+convenios colectivos que sea grave y dolosa, dará lugar a la imposición de las 
+penalidades siguientes: 10 por 100 del precio del contrato (IVA excluido). 
+ 
+26.5 Penalidades por incumplir las reglas generales de la 
+subcontratación. El incumplimiento por parte del contratista de las obligaciones 
+establecidas en la cláusula vigesimosegunda en materia de subcontratación, conllevará 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P27 ---
+ 
+ 
+   
+ 
+una penalización del 2,5% del importe de lo subcontratado, siendo su reiteración causa 
+de resolución del contrato. 
+ 
+Las penalizaciones que se impongan al adjudicatario son independientes de la 
+obligación del contratista de indemnizar por los daños y perjuicios que su incumplimiento 
+ocasione al Ayuntamiento o a terceros con derecho a repetir contra el Ayuntamiento. 
+ 
+26.6 Imposición de penalidades 
+ 
+La imposición de penalidades exigirá la instrucción de expediente 
+contradictorio, que se iniciará por el órgano de contratación, de oficio o a instancia de 
+otros órganos o de parte interesada, y comprenderá preceptivamente las actuaciones 
+siguientes: 
+ 
+- Informe del servicio competente. 
+ 
+- Audiencia del contratista. 
+ 
+- Informe del Servicio Jurídico y de la Intervención, en su caso. 
+ 
+- Resolución motivada del órgano de contratación y notificación al contratista. 
+ 
+Los informes indicados, así como el trámite de audiencia se evacuarán en un 
+plazo de cinco días hábiles. 
+ 
+La tramitación del procedimiento de imposición de penalidades no determinará 
+la paralización del contrato, salvo que motivos de interés público lo justifiquen. 
+ 
+En los supuestos de incumplimiento parcial o incumplimiento defectuoso o de 
+demora en la ejecución en que no esté prevista penalidad o en que estándolo la misma 
+no cubriera los daños causados a este Ayuntamiento, se exigirá al contratista la 
+indemnización por daños y perjuicios.  
+ 
+Las penalidades e indemnizaciones impuestas serán inmediatamente 
+ejecutivas y se harán efectivas mediante deducción de los pagos correspondientes que 
+el Ayuntamiento tenga pendientes de abonar al contratista. Si ya no existiesen 
+cantidades pendientes de pago, se podrán hacer efectivas contra la garantía definitiva 
+y si ésta no alcanzase el montante de la penalización, se podrá reclamar por la vía 
+administrativa de apremio por considerarse ingreso de derecho público. 
+ 
+CLÁUSULA VIGESIMOSÉPTIMA. Resolución del Contrato 
+ 
+La resolución del contrato tendrá lugar en los supuestos que se señalan en este 
+Pliego y en los fijados en los artículos 211 y 306 de la Ley 9/2017, de 8 de noviembre, 
+de Contratos del Sector Público, y se acordará por el órgano de contratación, de oficio 
+o a instancia del contratista. 
+ 
+Además, el contrato podrá ser resuelto por el órgano de contratación cuando 
+se produzcan incumplimiento del plazo total o de los plazos parciales fijados para la 
+ejecución del contrato que haga presumiblemente razonable la imposibilidad de cumplir 
+el plazo total, siempre que el órgano de contratación no opte por la imposición de las 
+penalidades de conformidad con la cláusula 26.  
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P28 ---
+ 
+ 
+   
+ 
+ 
+Asimismo, serán causas de resolución del contrato al amparo del artículo 211 
+f) de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público las establecidas 
+como obligaciones esenciales por el órgano de contratación. 
+ 
+Cuando el contrato se resuelva por culpa del contratista, se incautará la 
+garantía definitiva, sin perjuicio de la indemnización por los daños y perjuicios originados 
+a la Administración, en lo que excedan del importe de la garantía. 
+ 
+CLÁUSULA VIGESIMOCTAVA. Responsable del Contrato 
+ 
+El responsable del Contrato será D. José Antonio Diaz Orozco, Jefe del Centro 
+de Procesos de Datos o persona que le sustituya, con las funciones que se prevén en 
+el artículo 62 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, y 
+en concreto las siguientes: 
+ 
+             Será el representante de la Administración contratante, y por tanto, ostentará la 
+delegación de todas las funciones de la Administración contratante en relación al 
+contrato objeto de la licitación. Las decisiones tomadas respecto a los aspectos 
+relacionados con la ejecución del contrato serán vinculantes para el Adjudicatario.  
+ 
+— Realizar el seguimiento material de la ejecución del contrato, para constatar 
+que el contratista cumple sus obligaciones de ejecución en los términos acordados en 
+el contrato. 
+— Verificar el efectivo cumplimiento de las obligaciones del adjudicatario en 
+materia social, fiscal y laboral y en relación con los subcontratistas si los hubiera, así 
+como el cumplimiento de las obligaciones establecidas en el contrato supongan la 
+aportación de documentación o la realización de trámites de tipo administrativo. 
+— Promover las reuniones que resulten necesarias al objeto de solucionar 
+cualquier incidente que surja en la ejecución del objeto del contrato, sin perjuicio de su 
+resolución por el órgano de contratación por el procedimiento contradictorio que 
+establece e l artículo 97 del Reglamento General de la Ley de Contratos de las 
+Administraciones Públicas. 
+— Dar al contratista las instrucciones oportunas para asegurar el efectivo 
+cumplimiento del contrato en los términos pactados, que serán inmediatamente 
+ejecutivas en cuanto puedan afectar a la seguridad de las personas o cuando la demora 
+en su aplicación p ueda implicar que devengan inútiles posteriormente en función del 
+desarrollo de la ejecución del contrato; en los demás casos, y en caso de mostrar su 
+disconformidad el adjudicatario, resolverá sobre la medida a adoptar el órgano de 
+contratación, sin perjuicio de las posibles indemnizaciones que puedan proceder. 
+— Proponer la imposición de penalidades por incumplimientos contractuales. 
+— Informar en los expedientes de reclamación de daños y perjuicios que haya 
+suscitado la ejecución del contrato. 
+ 
+La responsable del contrato podrá solicitar cuantos informes técnicos sean  
+necesarios una vez suministradas e instaladas las licencias de software requeridas, para 
+verificar el cumplimiento de la prestación realizada. 
+ 
+CLÁUSULA VIGESIMONOVENA. Unidad encargada del Seguimiento y 
+Ejecución 
+ 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P29 ---
+ 
+ 
+   
+ 
+De conformidad con lo dispuesto en el artículo 62.1 de la LCSP, la unidad 
+encargada del seguimiento y ejecución ordinaria del contrato será el Centro de Proceso 
+de Datos de este Ayuntamiento.  
+ 
+CLÁUSULA TRIGÉSIMA. Confidencialidad y tratamiento de datos 
+ 
+30.1 Confidencialidad 
+ 
+Se estará a lo dispuesto en el artículo 133 de la LCSP. 
+El contratista deberá respetar el carácter confidencial de aquella información a 
+la que tenga acceso con ocasión de la ejecución del contrato a la que se le hubiese 
+dado el referido carácter en los pliegos o en el contrato, o que por su propia naturaleza 
+deba ser tratada como tal. Este deber se mantendrá durante el plazo de cinco (5) años 
+desde el conocimiento de esta información. 
+No se podrá divulgar la información facilitada por los empresarios que estos 
+hayan designado como confidencial (entre otros, secretos técnicos o comerciales, a los 
+aspectos confidenciales de las ofertas y a cualesquiera otras informaciones cuyo 
+contenido pueda ser utilizado para falsear la competencia, ya sea en el presente 
+procedimiento de contratación o en posteriores) y así haya sido acordado por el órgano 
+de contratación. A estos efectos, los licitadores deberán incorporar en cada uno de los 
+sobres la relación de documentación para los que propongan ese carácter confidencial, 
+fundamentando el motivo de tal carácter. El deber de confidencialidad del órgano de 
+contratación, así como de sus servicios dependientes, no podrá extenderse a todo el 
+contenido de la oferta del adjudicatario ni a todo el contenido de los informes y 
+documentación que, en su caso, genere directa o indirectamente el órgano de 
+contratación en el curso del procedimiento de licitación. Únicamente podrá extenderse 
+a documentos que tengan una difusión restringida, y en ningún caso documentos que 
+sean públicamente accesibles. 
+ 
+30.2 Tratamiento de Datos 
+ 
+En cumplimiento del Reglamento General de Protección de Datos (UE) 
+2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016 y la Ley 
+Orgánica 3/2018 de 5 de diciembre de Protección de Datos Personales y Garantía de 
+los derechos digitales le informamos que los datos por Vd. proporcionados serán objeto 
+de tratamiento por parte de AYUNTAMIENTO DE ANTEQUERA, con CIF P-2901500-E, 
+con domicilio en Antequera, provincia de Málaga, calle Infante don Fernando, 70, con la 
+finalidad de gestionar la ejecució n del presente contrato. Los datos de contacto del 
+Delegado de Protección de Datos es dpo@antequera.es La base legal del tratamiento 
+de sus datos se encuentra en el la ejecución del presente contrato y en una obligación 
+legal. Sus datos no se cederán salvo en los supuestos en los que exista obligación legal. 
+Los datos proporcionados se conservarán durante los plazos legalmente establecidos. 
+Usted tiene derecho a obtener confirmación sobre si en AYUNTAMIENTO DE 
+ANTEQUERA estamos tratando sus datos personales y por tanto tiene derecho a ejercer 
+sus derechos de acceso, rectificación, limitación del tratamiento, portabilidad, oposición 
+al tratamiento y supresión de sus datos mediante escrito dirigido a la dirección postal 
+arriba mencionada o electrónica dpo@antequera.es, adjuntado copia del DNI en ambos 
+casos, así como el derecho a presentar una reclamación ante la Autoridad de Control 
+(aepd.es). 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P30 ---
+ 
+ 
+   
+ 
+Si como consecuencia de la adjudicación que se formaliza en virtud del 
+presente la empresa adjudicataria tuviere acceso a datos de carácter personal de los 
+que es responsable el Ayuntamiento de Antequera tendrá desde ese momento la 
+constatación de encargada de tratamiento y a los efectos de dar cumplimiento a lo 
+prescrito en el artículo 28 del Reglamento General de Protección de Datos (UE) 
+2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 2016 las partes pactan 
+las siguientes estipulaciones:  
+3) Llevar, por escrito, un registro  de todas las categorías de actividades de 
+tratamiento efectuadas por cuenta del responsable, que contenga: 
+1.- El nombre y los datos de contacto del encargado o encargados y de cada 
+responsable por cuenta del cual actúe el encargado. 
+2.- Las categorías de tratamientos efectuados por cuenta de cada responsable. 
+3.- Una descripción general de las medidas técnicas y organizativas de 
+seguridad apropiadas que esté aplicando.  
+4) No comunicar los datos a terceras personas, salvo que cuente con la 
+autorización expresa del responsable del tratamiento, en los supuestos legalmente 
+admisibles. Si el encargado quiere subcontratar tiene que informar al responsable y 
+solicitar su autorización previa. 
+5) Mantener el deber de secreto respecto a los datos de carácter personal a los 
+que haya tenido acceso en virtud del presente encargo, incluso después de que finalice 
+el contrato. 
+6) Garantizar que las personas autorizadas para tratar datos personales se 
+comprometan, de forma expresa y por escrito, a respetar la confidencialidad y a cumplir 
+las medidas de seguridad correspondientes, de las que hay que informarles 
+convenientemente.  
+7) Mantener a disposición del responsable la documentación acreditativa del 
+cumplimiento de la obligación establecida en el apartado anterior. 
+8) Garantizar la formación necesaria en materia de protección de datos 
+personales de las personas autorizadas para tratar datos personales. 
+9) Cuando las personas afectadas ejerzan los derechos de acceso, 
+rectificación, supresión y oposición, limitación del tratamiento y portabilidad de datos 
+ante el encargado de tratamiento, ésta debe comunicarlo por correo electrónico a la 
+dirección que indi que el responsable. La comunicación debe hacerse de forma 
+inmediata y en ningún caso más allá del día laborable siguiente al de la recepción de la 
+solicitud, juntamente, en su caso, con otras informaciones que puedan ser relevantes 
+para resolver la solicitud. 
+Datos del punto de contacto del responsable o del encargado donde se pueda 
+obtener más información. 
+2. Describir las posibles consecuencias de la violación de la seguridad de 
+los datos personales.  
+3) Describir las medidas adoptadas o propuestas por el responsable del 
+tratamiento para poner remedio a la violación de la seguridad de los datos personales, 
+incluyendo, si procede, las medidas adoptadas para mitigar los posibles efectos 
+negativos. 
+e) Poner a disposición del responsable toda la información necesaria para 
+demostrar el cumplimiento de sus obligaciones, así como para la realización de las 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P31 ---
+ 
+ 
+   
+ 
+auditorías o las inspecciones que realicen el responsable u otro auditor autorizado por 
+él. 
+f) Implantar las medidas de seguridad técnicas y organizativas necesarias para 
+garantizar la confidencialidad, integridad, disponibilidad y resiliencia permanentes de los 
+sistemas y servicios de tratamiento. 
+g) Destino de los datos. 
+Devolver al responsable del tratamiento los datos de carácter personal y, si 
+procede, los soportes donde consten, una vez cumplida la prestación. 
+La devolución debe comportar el borrado total de los datos existentes en los 
+equipos informáticos utilizados por el encargado. 
+No obstante, el encargado puede conservar una copia, con los datos 
+debidamente bloqueados, mientras puedan derivarse responsabilidades de la ejecución 
+de la prestación. 
+30.3 Obligaciones del responsable del tratamiento. 
+Corresponde al responsable del tratamiento: 
+1) Entregar al encargado los datos necesarios para que pueda prestar el 
+servicio. 
+2) Velar, de forma previa y durante todo el tratamiento, por el cumplimiento del 
+RGPD por parte del encargado. 
+3) Supervisar el tratamiento 
+La empresa adjudicataria y su personal están obligados a guardar secreto 
+profesional respecto a los datos de carácter personal de los que haya podido tener 
+conocimiento por razón de la prestación del contrato, obligación que subsistirá aún 
+después de la fi nalización del mismo, de conformidad con el artículo 10 de la Ley 
+Orgánica de Protección de Datos de Carácter Personal, de 13 de diciembre de 1999. 
+El adjudicatario deberá formar e informar a su personal de las obligaciones que 
+en materia de protección de datos estén obligados a cumplir en el desarrollo de sus 
+tareas para la prestación del contrato, en especial las derivadas del deber de secreto, 
+respondiendo la empresa adjudicataria personalmente de las infracciones legales en 
+que por incumplimiento de sus empleados se pudiera incurrir. 
+El adjudicatario y su personal durante la realización de los servicios que se 
+presten como consecuencia del cumplimiento del contrato, estarán sujetos al estricto 
+cumplimiento de los documentos de seguridad de las dependencias municipales en las 
+que se desarrolle su trabajo. 
+Si el contrato adjudicado implica el tratamiento de datos de carácter personal 
+se deberá respetar en su integridad la Ley Orgánica 3/2018 de 5 de diciembre de 
+Protección de Datos Personales y Garantía de los derechos digitales y demás normativa 
+nacional y de la Unión Europea, y en la Disposición Adicional vigésima quinta de la 
+LCSP. 
+El régimen jurídico aplicable al tratamiento de datos que pueda derivarse de la 
+adjudicación objeto del presente pliego será el establecido en el Reglamento General 
+de Protección de Datos (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de 
+abril de 2016 y la Ley Orgánica 3/2018 de 5 de diciembre de Protección de Datos 
+Personales y Garantía de los derechos digitales y demás normativa nacional y de la 
+Unión Europea. 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P32 ---
+ 
+ 
+   
+ 
+ 
+CLÁUSULA TRIGESIMOPRIMERA. Prerrogativas de la Administración. 
+ 
+El órgano de contratación, de conformidad con el artículo 190 de la Ley 9/2017 
+de 8 de noviembre de Contratos del Sector Público, ostenta las siguientes prerrogativas: 
+ 
+a) Interpretación del contrato. 
+b) Resolución de las dudas que ofrezca su cumplimiento. 
+c) Modificación del contrato por razones de interés público. 
+d) Acordar la resolución del contrato y determinar los efectos de esta. 
+e) Declarar la responsabilidad imputable al contratista a raíz de la ejecución del 
+contrato. 
+f) Suspender la ejecución del mismo. 
+ 
+ 
+CLÁUSULA TRIGESIMOSEGUNDA. Régimen Jurídico del Contrato 
+ 
+Este contrato tiene carácter administrativo y su preparación, adjudicación, 
+efectos y extinción se regirá por lo establecido en este Pliego, y para lo no previsto en 
+él, será de aplicación la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, 
+por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento 
+Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, el Real 
+Decreto 817/2009, de 8 de mayo, por el que se desarrolla parcialmente la Ley 30/2007, 
+de 30 de octubre, de Contratos del Sector Público, y el Real Decreto 1098/2001, de 12 
+de octubre, por el que se aprueba el Reglamento General de la Ley de Contratos de las 
+Administraciones Públicas y esté vigente tras la entrada en vigor del Real Decreto 
+817/2009; supletoriamente se aplicarán las restantes normas de derecho administrativo 
+y, en su defecto, las normas de derecho privado. 
+ 
+El Orden Jurisdiccional Contencioso-Administrativo será el competente para 
+resolver las controversias que surjan entre las partes en el presente contrato de 
+conformidad con lo dispuesto en el artículo 27.1 Ley 9/2017, de 8 de noviembre, de 
+Contratos del Sector Público. 
+ 
+Los motivos de exclusión son los regulados en el artículo 57, apartado 1, de la 
+Directiva 2014/24/UE. Entre dichos motivos también se encuentra los motivos de 
+exclusión puramente nacionales, que son los establecidos en el artículo 71 de la Ley 
+9/2017, de 8 de noviembre, de Contratos del Sector Público.  
+ 
+Recepción de los recursos: el organismo que actúa como receptor de los 
+recursos es el Excmo. Ayuntamiento de Antequera sito en Calle Infante D. Fernando, 70 
+(CP 29200) Antequera (Málaga). Dirección de email: ljimenez@antequera.es 
+ 
+En Antequera, a fecha y firma electrónica. 
+ 
+EL TENIENTE DE ALCALDE DE DEPORTES Y CONTRATACIÓN 
+ 
+Fdo. D. Juan Rosas Gallardo 
+ 
+ 
+ 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P33 ---
+ 
+  
+ 
+   
+ 
+ANEXO I: MODELO DE DECLARACIÓN RESPONSABLE  
+ 
+_________________________, con domicilio a efectos de notificaciones en 
+_____________, ____________________, n.º ___, con NIF n.º _________, en 
+representación de la Entidad ___________________, con NIF n.º ___________, a efectos de 
+su participación en la licitación del “CONTRATO MIXTO DE SUMINISTRO E INSTALACION 
+DE LICENCIAS DE SOFWARE AUTODESK PARA TRES PUESTOS DEL DEPARTAMENTO 
+DE URBANISMO PARA LA IMPLANTACIÓN DE LA METODOLOGÍA BIM EN EL 
+AYUNTAMIENTO DE ANTEQUERA. 
+ 
+DECLARA BAJO SU RESPONSABILIDAD: 
+ 
+PRIMERO. Que se dispone a participar en la contratación del contrato mixto de 
+suministro y servicios de “SUMINISTRO E INSTALACION DE LICENCIAS DE SOFWARE 
+AUTODESK PARA TRES PUESTOS DEL DEPARTAMENTO DE URBANISMO PARA LA 
+IMPLANTACIÓN DE LA METODOLOGÍA BIM EN EL AYUNTAMIENTO DE ANTEQUERA.” 
+ 
+SEGUNDO. Que D._________________________, / la Empresa_______________, 
+en cuyo nombre actúa, cumple con todos los requisitos previos exigidos por el apartado 
+primero del artículo 140 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, 
+por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento 
+Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014 para ser 
+adjudicatario del contrato precitado y en concreto: 
+□ Que posee capacidad de obrar, habilitación profesional, personalidad jurídica y, en 
+su caso, representación. 
+□ Que la empresa cumple con los requisitos de solvencia económica y financiera y 
+técnica o profesional.  
+□ Que en su caso, está debidamente inscrito en el Registro Oficial de Licitadores y 
+Empresas Clasificadas del Sector Público o cuando proceda de conformidad con lo 
+establecido en el apartado 2 del artículo 96 en el Registro Oficial de la correspondiente 
+Comunidad Autónoma, en la fecha final de presentación de ofertas siempre que no se vea 
+limitada la concurrencia. En el caso de no haber finalizado el procedimiento de inscripción 
+declaro que se ha presentado la solicitud de inscripción en el correspondiente Registro, junto 
+con la documentación preceptiva para ello, siendo la solicitud de fecha anterior a la fecha final 
+de presentación de oferta, para lo que me comprometo a aportar el acuse de recibo de la 
+solicitud emitido por el Registro, para lo que declaro  haber aportado la documentación 
+preceptiva y de no haber recibido requerimiento de subsanación. 
+□ Que D._________________________, / la Empresa_______________, en cuyo 
+nombre actúa y el/los Administrador/es de la misma, no están incursos en ninguna de las 
+causas de prohibición de contratar de las previstas en el artículo 71 de la Ley 9/2017, de 
+Contratos del Sector Público y se halla al corriente del cumplimiento de sus obligaciones 
+tributarias y con la Seguridad Social impuestas por las disposiciones vigentes, en los términos 
+definidos en los artículos 13 y 14 del Real Decreto 1098/2001 de 12 de octubre, por el que se 
+aprueba el Reglamento General de la Ley de Contratos de las Administraciones Públicas y 
+que no tiene deudas de naturaleza tributaria con el Ayuntamiento de Antequera, en los 
+términos previstos en el artículo 13.1 e), del Real Decreto citado anteriormente. 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P34 ---
+ 
+  
+ 
+   
+ 
+□ Que la empresa a la que represento en relación con lo establecido en el artículo 
+42.1 del Código de comercio (márquese lo que proceda): 
+-No pertenece a ningún grupo empresarial 
+-Pertenece al grupo empresarial_____________________ 
+ 
+□ Que se somete a la Jurisdicción de los Juzgados y Tribunales españoles de 
+cualquier orden, para todas las incidencias que de modo directo o indirecto pudieran surgir 
+del contrato, con renuncia, en su caso, al fuero jurisdiccional extranjero que pudiera 
+corresponder al licitador [solo en caso de empresas extranjeras]. 
+□ Que la dirección de correo electrónico en que efectuar notificaciones es 
+________________________________. 
+□ Que la empresa a la que represento emplea a: (márquese lo que proceda): 
+- Menos de 50 trabajadores. 
+-50 o más trabajadores y (marque la casilla que corresponda): 
+-Cumple con la obligación de que entre ellos, al menos, el 2% sean 
+trabajadores con discapacidad, establecida por el RDL 1/2013, de 29 de noviembre, por el 
+que se aprueba el Texto Refundido de la Ley General de Derechos de las personas con 
+discapacidad y de su inclusión social.  
+-Cumple las medidas alternativas previstas en el RD 364/2005, de 8 
+de abril, por el que se regula el cumplimiento alternativo con carácter excepcional de la cuota 
+de reserva a favor de trabajadores con discapacidad.  
+□ Que la empresa a la que representa, cumple con las disposiciones vigentes en 
+materia laboral y social.  
+□ Que la empresa a la que representa: (marque la casilla que corresponda): 
+-Emplea a 50 o más trabajadores y cumple con lo establecido en el apartado 
+2 del artículo 45 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de 
+mujeres y hombres, relativo a la elaboración y aplicación de un plan de igualdad y está inscrito 
+en el registro laboral correspondiente.  
+-Emplea a menos de 50 trabajadores y en aplicación del convenio colectivo 
+aplicable, cumple con lo establecido en el apartado 3 del artículo 45 de la Ley Orgánica 
+3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, relativo a la 
+elaboración y aplicación de un plan de igualdad y está inscrito en el registro laboral 
+correspondiente. 
+-En aplicación del apartado 5 del artículo 45 de la Ley Orgánica 3/2007, de 
+22 de marzo, para la igualdad efectiva de mujeres y hombres, la empresa no está obligada a 
+la elaboración e implantación del plan de igualdad. 
+□ Tienen previsto subcontratar los servidores o los servicios asociados para la 
+realización del tratamiento de datos de carácter personal: 
+(Marcar SI/NO) 
+(En caso afirmativo especificar datos de los subcontratistas): 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P35 ---
+ 
+  
+ 
+   
+ 
+Nombre: 
+………………………………………………………………………………………………………. 
+Perfil empresarial (definido por referencia a las condiciones de solvencia profesional 
+o técnica): 
+TERCERO: Si se presenta en UTE deberá rellenar el siguiente documento: 
+D./D.ª […/…], con DNI […/…], en nombre y representación de […/…], como […/…]; 
+y D./D.ª […/…] con DNI […/…], en nombre y representación de […/…], como […/…], acuerdan 
+constituir una Unión temporal de empresas del art. 69 de la Ley 9/2017, para presentar oferta 
+en el procedimiento de contratación del “SUMINISTRO E INSTALACION DE LICENCIAS DE 
+SOFWARE AUTODESK PARA TRES PUESTOS DEL DEPARTAMENTO DE URBANISMO 
+PARA LA IMPLANTACIÓN DE LA METODOLOGÍA BIM EN EL AYUNTAMIENTO DE 
+ANTEQUERA.” ante el Excmo. Ayuntamiento de Antequera  Y a tal efecto hacen constar, 
+ante el Órgano de contratación, en el procedimiento de referencia: 
+1. Que la UTE […/…] (Unión temporal de empresas) está formada por […/…] y por 
+[…/…], siendo el porcentaje de participación el siguiente: 
+a)[…/ ] […/…] %. 
+b)[…/ ] […/…] %. 
+c)[…/…]. 
+2. Que a los efectos procedentes designan como apoderado único, con poderes 
+bastantes para ejercitar los derechos y cumplir las obligaciones que del contrato se deriven 
+hasta la extinción del mismo, a […/…], con DNI […/…] y domicilio a efecto de notificaciones 
+en […/…]. 
+3. Que ambas empresas quedan obligadas solidariamente, al cumplimiento del 
+contrato. 
+4. Que se comprometen, caso de resultar adjudicatarios, a constituir formalmente en 
+escritura pública, la Unión temporal de empresas. 
+5. Que la UTE se constituye con una duración coincidente con la del contrato hasta 
+su extinción. 
+Lugar y fecha 
+Empresa a) Fdo. por: […/…]Empresa b) Fdo. por: […/…] 
+Fdo.: Apoderado único UTE 
+CUARTO. Que se compromete a acreditar la posesión y validez de los documentos 
+a que se hace referencia en esta declaración, en caso de que sea propuesto como 
+adjudicatario del contrato o en cualquier momento en que sea requerido para ello. 
+Y para que conste, firmo la presente declaración. 
+En ____________, a ___ de ________ de 2026. 
+Firma del declarante. 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 
+
+--- P36 ---
+ 
+  
+ 
+   
+ 
+ 
+ANEXO II. MODELO DE PROPOSICIÓN ECONÓMICA  
+ 
+D____________________, con domicilio a efectos de notificaciones 
+en___________________, c/_________________________, nº________, con DNI 
+nº__________, en nombre propio o en representación de la 
+empresa____________________________, con NIF____________, en c alidad de 
+_______________________, habiendo tenido conocimiento de la licitación por su publicación 
+en el perfil del contratista y enterado de las condiciones y requisitos que se exigen para la 
+adjudicación por procedimiento abierto simplificado del contrato mixto de ““SUMINISTRO E 
+INSTALACION DE LICENCIAS DE SOFWARE AUTODESK PARA TRES PUESTOS DEL 
+DEPARTAMENTO DE URBANISMO PARA LA IMPLANTACIÓN DE LA METODOLOGÍA BIM 
+EN EL AYUNTAMIENTO DE ANTEQUERA”, hago constar que conozco el pliego que sirve 
+de base al contrato y lo acepto íntegramente, comprometiéndome a llevar a cabo el objeto 
+del contrato, con sujeción estricta al pliego y al presupuesto base de licitación, a la oferta 
+económica por el importe de: 
+ 
+ -Suministro de licencias y puesta en funcionamiento: importe de 
+____________euros y _____________ de IVA. 
+ 
+-Servicio anual de mantenimiento y soporte técnico: ______________ euros 
+ANUALES y __________ de IVA.  
+ 
+En Antequera, a ____ de _________ de 2026 
+ 
+CSV: 07EA0037AB0500E6J5T6G6T3C7
+ 
+La autenticidad de este documento
+se puede comprobar con el código
+07EA0037AB0500E6J5T6G6T3C7
+en la web del Ayto. Antequera
+FIRMANTE - FECHA
+JUAN ROSAS GALLARDO-TTE.A. DE DEPORTES Y CONTRATACIÓN  -  12/11/2026
+CN=SELLO AEAD,2.5.4.97=VATES-Q2802923I,O=MINISTERIO DE TRANSFORMACION DIGITAL Y
+FUNCION PUBLICA,L=Madrid,C=ES  -  12/11/2026 11:21:19
+EXPEDIENTE::
+2026CONTRA000112
+Fecha: 09/11/2026
+Hora: 00:00
+Und. reg:REGISTRO
+GENERAL
+ 

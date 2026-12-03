@@ -1,0 +1,295 @@
+--- P1 ---
+COPIA AUTÉNTICA que puede ser comprobada mediante el Código Seguro de
+Verificación en http://sede.ayto-santander.es/validacionDoc/?entidad=SANTANDER
+ 
+ 
+ pág. 1 
+PLIEGO DE PRESCRIPCIONES TÉCNICAS 
+1. Objeto del contrato 
+El objeto del presente pliego es definir las prescripciones técnicas que han de regir la 
+contratación del suministro de licencias DocuWare, incluyendo su renovación, 
+actualización y derechos de uso asociados, para garantizar la continuidad de la plataforma 
+de gestión documental actualmente implantada en la organización. 
+La prestación principal del contrato es el suministro de licencias, suscripciones, 
+actualizaciones y componentes necesarios para mantener operativo el sistema DocuWare 
+existente. Con carácter accesorio al suministro, se incluye una bolsa de horas de 
+consultoría técnica especializada, estimada en 50 horas, des tinada exclusivamente a 
+actuaciones puntuales de actualización, adaptación o migración técnica de la plataforma. 
+Duración: 36 meses. 
+Periodo de ejecución: 1 de enero de 2027-31 de diciembre de 2029. 
+2. Alcance del suministro 
+El suministro objeto del contrato deberá permitir la continuidad de los siguientes ámbitos 
+funcionales ya implantados en DocuWare: 
+• Archivado electrónico mediante archivadores DocuWare. 
+• Captura y autoarchivado de documentos mediante DocuWare Desktop Apps. 
+• Procesamiento automático de documentos. 
+• Indexación automática mediante Autoindex. 
+• Administración de usuarios y control de accesos. 
+• Auditoría y trazabilidad de la actividad. 
+El adjudicatario deberá suministrar las licencias, actualizaciones y componentes 
+necesarios para garantizar la continuidad y compatibilidad con las configuraciones 
+actuales. 
+3. Arquitectura y entorno técnico 
+El sistema de gestión documental DocuWare se encuentra implantado en un entorno on-
+premise, siendo este un requisito obligatorio y no sustituible del presente contrato. 
+El suministro deberá ser compatible con la arquitectura actualmente implantada, 
+compuesta, entre otros, por los siguientes elementos: 
+• DocuWare Server. 
+• Workflow Server. 
+• Bases de datos diferenciadas para contenidos, autenticación, registros de auditoría 
+y notificaciones. 
+• Ubicaciones de almacenamiento configuradas por tipología documental. 
+• Integración con directorio corporativo (LDAP / Active Directory). 
+El adjudicatario deberá garantizar, mediante las licencias y actualizaciones suministradas: 
+• La continuidad del modelo on-premise, sin migraciones a modelos cloud o SaaS. 
+• La compatibilidad con la infraestructura tecnológica existente. 
+• La correcta ejecución de actualizaciones dentro del entorno on-premise. 
+• La conservación de las funcionalidades actualmente disponibles. 
+4. Archivadores documentales 
+4.1 Requisitos funcionales 
+B0000098a3190d09d0907ea0bc0a0e28k
+Documento firmado por: Santander,Cargo:
+ALEJANDRO HERRAN BARCENA Jefe de Servicio Informática 14/10/2026 10:05
+
+--- P2 ---
+COPIA AUTÉNTICA que puede ser comprobada mediante el Código Seguro de
+Verificación en http://sede.ayto-santander.es/validacionDoc/?entidad=SANTANDER
+ 
+ 
+ pág. 2 
+Las licencias suministradas deberán permitir el mantenimiento y uso de archivadores 
+electrónicos que posibiliten: 
+• Almacenamiento seguro de documentos electrónicos. 
+• Definición de campos de índice de distintos tipos (texto, numérico, fecha, listas, 
+etc.). 
+• Búsqueda avanzada por metadatos y contenido. 
+• Control de versiones de documentos. 
+• Relación entre documentos. 
+• Aplicación de políticas de conservación y eliminación documental. 
+4.2 Organización documental 
+Los archivadores deberán permitir la segmentación funcional por áreas administrativas, 
+tales como: 
+• Nóminas. 
+• Tesorería y mandamientos. 
+• Servicios Sociales. 
+• Multas y recaudación. 
+• Otras unidades administrativas. 
+5. DocuWare Desktop Apps y autoarchivado 
+El suministro deberá incluir o mantener las licencias necesarias para la utilización de las 
+aplicaciones de escritorio DocuWare que permitan: 
+• Captura automática de documentos desde carpetas de red. 
+• Monitorización de directorios de origen. 
+• Envío automático de documentos al sistema documental. 
+• Asociación de configuraciones específicas por tipo documental. 
+Estas funcionalidades deberán permitir el autoarchivado sin intervención ma nual, 
+garantizando la fiabilidad del proceso dentro de la plataforma existente. 
+6. Procesamiento de documentos 
+Las licencias suministradas deberán permitir el uso del módulo de procesamiento de 
+documentos, con capacidad para: 
+• Análisis automático de documentos entrantes. 
+• Clasificación documental basada en reglas. 
+• Separación de documentos múltiples. 
+• Preparación de documentos para su indexación automática. 
+Este módulo deberá poder configurarse y adaptarse a los distintos flujos documentales 
+existentes, sin alterar la naturaleza principal de suministro del contrato. 
+7. Indexación automática (Autoindex) 
+El suministro deberá contemplar la continuidad del motor de indexación automática 
+Autoindex, permitiendo: 
+• Asignación automática de metadatos. 
+• Indexación basada en contenido del documento. 
+• Indexación basada en el nombre del archivo. 
+• Consulta a bases de datos externas. 
+• Integración con directorios corporativos. 
+• Asignación automática de archivador y campos de índice. 
+La indexación automática deberá reducir la intervención manual y garantizar la 
+B0000098a3190d09d0907ea0bc0a0e28k
+Documento firmado por: Santander,Cargo:
+ALEJANDRO HERRAN BARCENA Jefe de Servicio Informática 14/10/2026 10:05
+
+--- P3 ---
+COPIA AUTÉNTICA que puede ser comprobada mediante el Código Seguro de
+Verificación en http://sede.ayto-santander.es/validacionDoc/?entidad=SANTANDER
+ 
+ 
+ pág. 3 
+homogeneidad de los datos. 
+8. Administración de usuarios y seguridad 
+8.1 Gestión de usuarios 
+Las licencias y componentes suministrados deberán permitir: 
+• Administración centralizada de usuarios. 
+• Integración con directorio corporativo (LDAP / Active Directory). 
+• Sincronización automática de usuarios y grupos. 
+• Asignación de roles y permisos granulares. 
+8.2 Control de accesos 
+El sistema deberá garantizar, a través de las funcionalidades licenciadas: 
+• Control de acceso por usuario y grupo. 
+• Aplicación del principio de mínimo privilegio. 
+• Restricción de acciones (consulta, archivo, modificación, eliminación, exportación). 
+9. Auditoría y trazabilidad 
+El suministro deberá manten er disponibles los mecanismos de auditoría de DocuWare 
+que permitan: 
+• Registro de accesos a documentos. 
+• Registro de acciones realizadas por los usuarios. 
+• Obtención de informes de auditoría. 
+Estas funcionalidades deberán facilitar el cumplimiento de la  normativa vigente en 
+materia de seguridad de la información y protección de datos. 
+10. Integraciones y servicios 
+Las licencias suministradas deberán mantener las capacidades de integración de la 
+plataforma mediante: 
+• Servicios web. 
+• Webhooks. 
+Deberán seguir estando disponibles las siguientes integraciones: 
+• La aplicación de control de presencia actualmente desplegada. 
+• Integración y funcionalidad idéntica a la existente con la aplicación de Servicios  
+Sociales 
+Estas integraciones deberán permitir la e volución futura del sistema sin necesidad de 
+cambios estructurales ni sustitución de la plataforma implantada. 
+11. Actualizaciones, mantenimiento de fabricante y soporte asociado a las licencias 
+El suministro de licencias DocuWare deberá incluir los derech os de actualización, 
+mantenimiento de fabricante y soporte técnico asociado a dichas licencias durante la 
+vigencia del contrato, garantizando la continuidad operativa del sistema actualmente 
+implantado. 
+Estas prestaciones se entienden vinculadas al suministro de licencias y no constituyen un 
+servicio independiente, sino las actuaciones necesarias para asegurar la vigencia, 
+compatibilidad, seguridad y correcto funcionamiento de la plataforma licenciada. 
+El alcance asociado al suministro comprenderá: 
+• Acceso a actualizaciones y parches del producto DocuWare. 
+B0000098a3190d09d0907ea0bc0a0e28k
+Documento firmado por: Santander,Cargo:
+ALEJANDRO HERRAN BARCENA Jefe de Servicio Informática 14/10/2026 10:05
+
+--- P4 ---
+COPIA AUTÉNTICA que puede ser comprobada mediante el Código Seguro de
+Verificación en http://sede.ayto-santander.es/validacionDoc/?entidad=SANTANDER
+ 
+ 
+ pág. 4 
+• Mantenimiento de la vigencia de las licencias y suscripciones contratadas. 
+• Soporte técnico especializado vinculado al correcto uso de las licencias 
+suministradas. 
+• Corrección de incidencias relaciona das con las licencias, componentes o 
+actualizaciones suministradas. 
+• Mantenimiento de las integraciones actualmente existentes entre DocuWare y 
+otras aplicaciones corporativas, en aquello que resulte necesario para conservar 
+la compatibilidad de la plataforma licenciada. 
+11.1 Actualizaciones de producto y versión 
+El suministro incluirá las actualizaciones del producto DocuWare y de sus distintos 
+componentes, incluyendo cambios de versión, cuando resulten necesarias para: 
+• Mantener el soporte oficial del fabricante. 
+• Garantizar la seguridad y estabilidad del sistema. 
+• Corregir vulnerabilidades. 
+• Asegurar la compatibilidad con la infraestructura tecnológica existente. 
+• Incorporar mejoras funcionales del producto incluidas en las licencias suministradas. 
+Dichas actuaciones formarán parte del alcance natural del suministro y se ejecutarán 
+garantizando en todo caso la continuidad del servicio y la conservación de las 
+funcionalidades existentes. 
+12. Cumplimiento normativo 
+El sistema y las prestaciones asociad as al suministro deberán cumplir con la normativa 
+vigente en materia de protección de datos, seguridad de la información y administración 
+electrónica, así como con las políticas internas del Ayuntamiento. 
+En particular, el adjudicatario deberá garantizar principios de confidencialidad, integridad, 
+disponibilidad, trazabilidad y control de accesos, aplicables a la documentación gestionada 
+por DocuWare. 
+13. Requisitos del adjudicatario: calidad, seguridad, experiencia y vinculación al fabricante 
+13.1 Certificaciones 
+El adjudicatario deberá disponer y mantener vigentes, durante toda la ejecución del 
+contrato, las siguientes certificaciones: 
+• ISO/IEC 27001 (Sistema de Gestión de Seguridad de la Información) o equivalente. 
+• ISO 9001 (Sistema de Gestión de la Calidad) o equivalente. 
+La acreditación de dichas certificaciones deberá aportarse mediante certificados vigentes 
+emitidos por entidad acreditada. 
+13.2 Acreditación como partner DocuWare 
+Con el fin de asegurar la continuidad operativa del sistema implantado y el correcto 
+suministro de licencias, actualizaciones y componentes oficiales, el adjudicatario deberá 
+estar acreditado como partner oficial de DocuWare (nivel Gold o equivalente) y contar 
+con experiencia demostrable en suministro, implantación o mantenim iento de entornos 
+DocuWare. 
+La acreditación se realizará mediante certificación o documentación oficial del fabricante. 
+13.3 Disponibilidad de soporte del fabricante y exclusividad 
+B0000098a3190d09d0907ea0bc0a0e28k
+Documento firmado por: Santander,Cargo:
+ALEJANDRO HERRAN BARCENA Jefe de Servicio Informática 14/10/2026 10:05
+
+--- P5 ---
+COPIA AUTÉNTICA que puede ser comprobada mediante el Código Seguro de
+Verificación en http://sede.ayto-santander.es/validacionDoc/?entidad=SANTANDER
+ 
+ 
+ pág. 5 
+Cuando resulte necesario para garantizar el acceso a actualizaciones, parch es, 
+componentes, licencias o soporte oficial del fabricante, el adjudicatario deberá acreditar 
+su capacidad de actuación como partner oficial y, en su caso, aportar la documentación 
+que habilite o garantice dicha capacidad, como carta del fabricante o docu mento 
+equivalente. 
+14. No regresión funcional y sujeción al pliego 
+La ejecución del contrato no podrá suponer, en ningún caso, una pérdida de las 
+funcionalidades actualmente implantadas en el sistema DocuWare. 
+Cualquier suministro, actualización o intervención técnica accesoria se realizará con plena 
+sujeción a lo establecido en el presente Pliego de Prescripciones Técnicas, al que el 
+adjudicatario quedará vinculado durante toda la vigencia del contrato. 
+Deberá garantizarse, en todo momento: 
+• La conservación íntegra de los archivadores existentes. 
+• El mantenimiento de las configuraciones de Autoindex y procesamiento de 
+documentos. 
+• La continuidad de los procesos de autoarchivado mediante DocuWare Desktop 
+Apps. 
+• La preservación de la estructura de usuarios, permisos y roles. 
+• La compatibilidad con la infraestructura municipal existente. 
+15. Presupuesto estimado del suministro de licencias y bolsa de horas accesoria 
+A efectos de planificación y control presupuestario, el contrato deberá contempla r el 
+suministro, renovación y mantenimiento de licencias conforme al presupuesto de 
+referencia aportado, con el siguiente desglose anual: 
+ 
+Concepto Base imponible IVA 21 % Total con IVA 
+Licencias 2027 5.600,00 € 1.176,00 € 6.776,00 € 
+Licencias 2028 5.720,00 € 1.201,20 € 6.921,20 € 
+Licencias 2029 5.850,00 € 1.228,50 € 7.078,50 € 
+Bolsa de horas (50 horas)  6.000,00 € 1.260,00 € 7.260,00 € 
+Total 23.170,00 € 4.865,70 € 28.035,70 € 
+ 
+Estas cuantías se entienden referidas principalmente al suministro de  licencias y/o 
+suscripciones vinculadas al sistema DocuWare objeto del contrato. La bolsa de horas 
+indicada tiene carácter accesorio y estará vinculada exclusivamente a actuaciones 
+técnicas concretas necesarias para la actualización, adaptación o migración  de la 
+plataforma. 
+16. Bolsa de horas para actuaciones técnicas de actualización, adaptación o migración de 
+plataforma 
+Con carácter accesorio al suministro de licencias DocuWare, el contrato incluirá una bolsa 
+de horas de consultoría técnica especializada, estimada en 50 horas, destinada a realizar 
+actuaciones puntuales necesarias para la actualización, adaptación, mejora o migración 
+técnica de la plataforma DocuWare actualmente implantada. 
+B0000098a3190d09d0907ea0bc0a0e28k
+Documento firmado por: Santander,Cargo:
+ALEJANDRO HERRAN BARCENA Jefe de Servicio Informática 14/10/2026 10:05
+
+--- P6 ---
+COPIA AUTÉNTICA que puede ser comprobada mediante el Código Seguro de
+Verificación en http://sede.ayto-santander.es/validacionDoc/?entidad=SANTANDER
+ 
+ 
+ pág. 6 
+Dicha bolsa de horas podrá destinarse, entre otras actuaciones, a: 
+• Actualizaciones técnicas de versión o componentes de la plataforma DocuWare. 
+• Trabajos de migración o adaptación de la plataforma dentro del entorno municipal. 
+• Ajustes derivados de cambios en la infraestructura tecnológica existente. 
+• Revisión y adaptación d e configuraciones de archivadores, Autoindex, 
+procesamiento documental y usuarios. 
+• Soporte técnico puntual relacionado con integraciones existentes con 
+aplicaciones corporativas. 
+• Verificaciones posteriores a la actualización o migración para asegurar la 
+continuidad del servicio. 
+La bolsa de horas no tendrá por objeto la prestación de un servicio ordinario y continuado 
+de mantenimiento, sino la ejecución de actuaciones técnicas concretas vinculadas a la 
+correcta evolución de la plataforma licenciada. 
+La bo lsa de horas estará disponible durante toda la vigencia del contrato, pudiendo 
+utilizarse en cualquier momento de dicho periodo, de forma continuada o fraccionada, 
+según las necesidades del Ayuntamiento. No existirá obligación de distribuir las horas por 
+anualidades, pudiendo concentrarse su consumo en un único año o distribuirse a lo largo 
+de toda la duración del contrato, hasta agotar las horas contratadas. 
+Las horas se consumirán únicamente cuando sean requeridas por el Ayuntamiento, previa 
+validación de los trabajos a realizar, y deberán justificarse mediante parte de trabajo o 
+documento equivalente. 
+ 
+B0000098a3190d09d0907ea0bc0a0e28k
+Documento firmado por: Santander,Cargo:
+ALEJANDRO HERRAN BARCENA Jefe de Servicio Informática 14/10/2026 10:05

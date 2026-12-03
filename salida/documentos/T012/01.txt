@@ -1,0 +1,3139 @@
+--- P1 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+1 
+  
+PLEC DE CLÀUSULES ADMINISTRATIVES PARTICULARS QUE HA DE REGIR EL CONTRACTE, 
+PER PROCEDIMENT OBERT SIMPLIFICAT ABREUJAT, SUBMINISTRAMENT DE LA PLATA-
+FORMA DE GESTIÓ DE TÍQUETS (GLPI) PER LA DIPUTACIÓ DE TARRAGONA 
+ 
+ 
+ 
+QUADRE RESUM 
+ 
+ 
+ 
+A. PODER ADJUDICADOR 
+ 
+ADMINISTRACIÓ CONTRACTANT DIPUTACIÓ DE TARRAGONA 
+UNITAT ENCARREGADA DEL SEGUIMENT DEL 
+CONTRACTE TECNOLOGIA MUNICIPAL 
+RESPONSABLE DEL CONTRACTE 
+Josep Espasa Canadell, tècnic de la secció 
+de Tecnologia Municipal de l’Àrea d’Innova-
+ció i Tecnologia 
+ADREÇA DE L’ÒRGAN DE CONTRACTACIÓ,  
+ 
+CORREU ELECTRÒNIC 
+Passeig de Sant Antoni, núm. 100. 
+43003 – TARRAGONA 
+ 
+contractacio@dipta.cat 
+ 
+PERFIL DE CONTRACTANT  
+ 
+ 
+ 
+ 
+https://contractaciopublica.cat/ca/perfils-
+contractant/detall/DIPTA 
+ 
+PLATAFORMA DE CONTRACTACIÓ 
+ELECTRÒNICA DE LA DIPUTACIÓ DE 
+TARRAGONA 
+pdc.diputaciodetarragona.cat 
+LICITACIÓ ELECTRÒNICA ( X )  SÍ   (  )  NO   
+ 
+ 
+B. DEFINICIÓ DE L’OBJECTE DEL CONTRACTE 
+ 
+L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS 
+(Software as a Service ), model de distribució on les aplicacions informàtiques s’allotgen al núvol i 
+s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteni-
+ment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres 
+de l’Ebre i Baix Penedès. 
+ 
+Els ODS afectats al contracte són: 
+ 
+9. Indústria, innovació i infraestructura 
+ 
+9.1 Desenvolupar infraestructures fiables, sostenibles, resilients  i de qualitat, incloses 
+infraestructures regionals i transfrontereres, per donar suport al desenvolupament eco-
+nòmic i el benestar humà, fent especial èmfasi en l'accés assequible i equitatiu per a 
+tothom. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P2 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+2 
+  
+9.4 D'aquí al 2030, modernitzar la infraestructura i reconvertir les indústries perquè siguin sostenibles, 
+utilitzant els recursos amb més eficàcia i promovent l'adopció de tecnologies i processos industrials 
+nets i ambientalment racionals, i aconseguint que tots els països prenguin mesures d'acord amb el s 
+seus capacitats respectives. 
+ 
+ 16. Pau, justícia i institucions sòlides 
+ 
+16.6 Crear a tots els nivells institucions eficaces i transparents que rendeixin comptes. 
+16.7 Garantir l'adopció a tots els nivells de decisions inclusives, participatives i represen-
+tatives que responguin a les necessitats. 
+16.10 Garantir l'accés públic a la informació i protegir les llibertats fonamentals, de con-
+formitat amb les lleis nacionals i els acords internacionals 
+ 
+El detall i condicions del contracte es defineixen i fixen en el Plec de prescripcions tècniques. 
+CPV 08_48.331000-7 Paquets de software de gestió de projectes 
+Tipus de 
+contracte Subministrament 
+Lots    
+(  )  SI.  Veure Annex I               
+(X)  NO .  Justificació: No es divideix el contracte en lots perquè el software 
+GLPI i els seus connectors formen un sistema integrat en modalitat SaaS. Les 
+llicències, l'hostatge i el manteniment tècnic han de ser gestionats de forma 
+coordinada per un proveïdor autoritzat, i la divisió del contracte podria dificultar 
+la correcta execució de les prestacions i comportar un increment dels recursos 
+i del temps de coordinació necessari per garantir la prestació continuada del 
+servei 
+Possibilitat d'adjudicar a una 
+oferta integradora 
+(   )  SI                 ( X )  NO   
+ 
+ 
+Tractament de dades personals 
+SÍ (  X ) 
+Finalitat per la qual la Diputació de Tarragona cedeix les dades 
+personals: La finalitat del tractament de les dades personals 
+per part de l'adjudicatari serà la de la prestació dels serveis 
+compresos al contracte. L'ús de les dades personals per a fi-
+nalitats 
+diferents de les indicades anteriorment suposarà un incompli-
+ment per part de l'adjudicatari, cosa que podrà donar lloc a la 
+resolució del contracte. 
+ 
+Nivell de seguretat de l’ENS: MIG (en cas de tractament de 
+dades caldrà aportar la documentació indicada en l'apartat Y 
+del quadre resum) 
+NO (   ) 
+ 
+ 
+C. CONTRACTE RESERVAT 
+ 
+(   )  SI Lot o part del contracte: .............. 
+(   )  Centres especials de treball. 
+(   )  Centres d’inserció social. 
+(   )  Altres ...... (especificar organització) 
+( X  )  NO 
+ 
+ 
+D. PROCEDIMENT D’ADJUDICACIÓ I TRAMITACIÓ DE L’EXPEDIENT 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P3 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+3 
+  
+ 
+PROCEDIMENT D’ADJUDICACIÓ  OBERT SIMPLIFICAT ABREUJAT 
+TRAMITACIÓ 
+ ORDINÀRIA (X  ) 
+ URGENT (  ) 
+CRITERIS D'ADJUDICACIÓ (veure Annex XII) CRITERI ÚNIC ( ) 
+PLURALITAT DE CRITERIS (X) 
+ 
+ 
+E. PRESSUPOST BASE DE LICITACIÓ 
+ 
+Pressupost base de licitació 
+(IVA exclòs) 
+Tipus d’IVA aplicable: ( 21 % ) 
+Import IVA 
+Pressupost base de licitació 
+(IVA inclòs) 
+ 
+57.600,00 € 12.096,00 € 69.696,00 €  
+SISTEMA DE DETERMINACIÓ DEL PREU: Veure l'Annex II i la Memòria justificativa de la necessitat 
+de contractar, publicada en el Perfil de contractant  
+Contracte amb preus unitaris: (  )  SI, veure Annex X          (  x ) NO  
+Pagament mitjançant lliurament de bens:   (  )  SI      (  x )   NO  
+Aplicació pressupostària: 9070-4910-21600  
+ 
+ 
+F. VALOR ESTIMAT 
+ 
+ TOTAL 
+Import de la despesa 57.600,00 € 
+Import de les prorrogues ------------ 
+Import de les modificacions previstes ( 4  %) 2.304,00 € 
+Increment d'unitats d'execució ----------- 
+VALOR ESTIMAT DEL CONTRACTE 59.904,00 € 
+ 
+ 
+G. CONTRACTACIÓ CONJUNTA 
+ 
+(  )  SI     ( x )   NO 
+ 
+ 
+H. RÈGIM DE FINANÇAMENT 
+ 
+Cofinançat   (  )  SI     ( x )   NO 
+ 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P4 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+4 
+  
+I. ANUALITATS I APLICACIONS PRESSUPOSTÀRIES 
+ 
+2027;2028;2029;2030 
+ 
+J. LLOC DE LLIURAMENT 
+ 
+Diputació de Tarragona (Àrea IT) 
+ 
+ 
+K. TERMINI DE LLIURAMENT 
+ 
+La data prevista d'inici és l’1 de gener de 2027. En el cas de que la data de formalització sigui posterior 
+a aquesta data, la data d'inici serà la data de formalització.  
+ 
+ 
+L. TERMINI EXECUCIÓ 
+ 
+4 anys 
+Pròrroga 
+(  )  SI     
+( x )  NO 
+ 
+ 
+M. TERMINI DE GARANTIA 
+ 
+6 mesos 
+ 
+ 
+N. MANTENIMENT 
+ 
+(   )   SI      ( X )  NO 
+ 
+ 
+O. ADMISSIBILITAT DE VARIANTS 
+ 
+(   )  SI, veure Annex XI                (  x  )  NO 
+ 
+ 
+P . CONDICIONS ESPECIALS D’EXECUCIÓ DEL CONTRACTE 
+ 
+D’acord amb l'article 202 LCSP: 
+ 
+▪ Social i/o ètic: Veure la clàusula 3.2 
+▪ Innovació: --- 
+▪ Mediambientals: Veure la clàusula 3.2 
+▪ Protecció de dades de caràcter personals: Veure la clàusula 3.2. 
+ 
+− En els supòsits de tractament de dades personals el compliment de la normativa aplicable i la 
+falta de comunicació de qualsevol canvi que es produeixi en la ubicació dels servidors i serveis 
+associats, que es recull en la declaració responsable de l'Annex XXI del present plec. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P5 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+5 
+  
+ 
+ 
+Q. REVISIÓ DE PREUS 
+ 
+(  )  SI ......... (Fórmula)                              ( X )  NO 
+ 
+ 
+R. GARANTIA DEFINITIVA 
+ 
+(   )    SI                                             ( X )  NO 
+(   )    5 % de l’import de l’import de l’adjudicació, IVA exclòs 
+(   )    5 % del pressupost base de licitació, IVA exclòs  
+(   )    Admesa constitució mitjançant retenció de preu 
+COMPLEMENTÀRIA 
+(   )  SI   ....   % 
+( X ) NO  
+ 
+S. CAPACITAT I SOLVÈNCIA 
+ 
+Veure Annex VI 
+ 
+T. ADSCRIPCIÓ OBLIGATÒRIA DE MITJANS 
+ 
+(  )   SI, veure Annex VII                      (  x  )  NO 
+ 
+ 
+U. SUBCONTRACTACIÓ 
+ 
+( X ) SI   (   ) NO 
+(   )   Condicions de subcontractació per a prestacions parcials. Veure Annex VIII 
+(   )   Treballs crítics que NO admeten subcontractació. Veure Annex VIII 
+( X )   Obligació d’indicar en la proposició la part del contracte que es tingui previst subcontractar 
+ 
+ 
+V. CESSIÓ DEL CONTRACTE 
+ 
+( x ) SI   (  ) NO 
+(   ) Condicions de cessió addicionals a les establertes a l'article 214.2 LCSP . Veure Annex VIII 
+ 
+ 
+W. MODIFICACIONS CONTRACTUALS PREVISTES 
+ 
+( x )   SI, veure Annex XVI                         (  )    NO 
+ 
+X. FORMA DE PAGAMENT I DADES DE FACTURACIÓ 
+ 
+Forma de pagament: 
+Pel que fa a les subscripcions dels productes en modalitat Cloud, es 
+realitzaran pagaments anuals un cop aquestes s’activin i s’hagin efec-
+tuat les corresponents comprovacions per part dels tècnics de la Dipu-
+tació. Pagaments anuals a l’inici de la subscripció de la llicència, 2027, 
+2028, 2029 i 2030. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P6 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+6 
+  
+Facturació: Les factures hauran de ser emeses electrònicament en format Facturae mitjançant el punt 
+general d'entrada de factures electròniques de la seu electrònica de la Diputació o mitjançant el servei 
+e.Fact del Consorci d’Administració Oberta de Catalunya (CAOC). Han de constar les següents dades: 
+Ens amb competències en 
+comptabilitat pública i 
+contractació 
+DIPUTACIÓ DE TARRAGONA 
+Unitat responsable de la 
+contractació: TECNOLOGIA MUNICIPAL 
+CODI DIR 3 
+Oficina comptable: L02000043 
+Òrgan gestor: L02000043 
+Unitat tramitadora GE0017682 
+Núm. exp. contractació   8004330008-2026-0011604 
+ 
+Y. ALTRA DOCUMENTACIÓ NECESSÀRIA PRÈVIA A L'ADJUDICACIÓ 
+ 
+En el cas que el desenvolupament de l'objecte del contracte suposi tractament de dades de caràcter 
+personal, i així estigui indicat en l'apartat B del present quadre resum, a les quals tingui accés el 
+proposat com adjudicatari, aquell presentarà una declaració responsable on manifestarà el 
+compromís de respectar la normativa vigent en matèria de protecció de dades. Veure Annex XXI. 
+ 
+ 
+Z. RÈGIM DE RECURSOS CONTRA ELS PLECS 
+ 
+Recurs contenciós administratiu davant el Tribunal d'Instància de Tarragona, Secció contenciosa 
+administrativa. 
+o 
+Recurs potestatiu de reposició davant de la Presidència de la Diputació.           
+ 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P7 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+7 
+  
+ 
+ 
+ÍNDEX DEL CLAUSULAT 
+ 
+1. RÈGIM JURÍDIC DEL CONTRACTE I PROCEDIMENT D'ADJUDICACIÓ ............................. 10 
+2. CLÀUSULES  ADMINISTRATIVES ......................................................................................... 10 
+2.1. Disposicions Generals......................................................................................................... 10 
+2.1.1. Objecte i necessitat del contracte ................................................................................... 10 
+2.1.2. Valor estimat del contracte ............................................................................................... 11 
+2.1.3. Pressupost base de licitació ............................................................................................ 11 
+2.1.4. Preu del contracte ............................................................................................................ 11 
+2.1.5. Existència de crèdit .......................................................................................................... 11 
+2.1.6. Termini i lloc d'execució del contracte ............................................................................. 12 
+2.1.7. Perfil de contractant ........................................................................................................ 12 
+2.1.8. Notificacions ................................................................................................................... 12 
+2.2. Clàusules especials de licitació ........................................................................................... 13 
+2.2.1. Presentació de proposicions ........................................................................................... 13 
+2.2.2. Documents i dades dels licitadors de caràcter confidencial. ........................................... 13 
+2.2.3. Esmena de documents ................................................................................................... 14 
+2.2.4. Contingut de les proposicions ......................................................................................... 14 
+2.2.5. Efectes de la presentació de proposicions ...................................................................... 16 
+2.2.6. Òrgan competent per a la qualificació de la documentació administrativa i valoració 
+d'ofertes 16 
+2.2.7. Obertura i examen de les proposicions ........................................................................... 16 
+2.2.8. Valoració de les ofertes ................................................................................................... 17 
+2.2.9. Ofertes amb valors anormalment baixos ........................................................................ 17 
+2.3. Adjudicació .......................................................................................................................... 17 
+2.3.1. Classificació de les ofertes i proposta d'adjudicació ....................................................... 17 
+2.3.2. Presentació de la documentació justificativa del compliment dels requisits previs pel 
+licitador que hagi presentat la millor oferta .................................................................................... 18 
+2.3.3. Decisió de no adjudicar o de no formalitzar el contracte  i desistiment del procediment 
+d'adjudicació per l'Administració .................................................................................................... 20 
+2.3.4. Adjudicació ..................................................................................................................... 20 
+2.4. Formalització del Contracte ................................................................................................. 20 
+3. DRETS I OBLIGACIONS DE LES PARTS .............................................................................. 21 
+3.1. Abonaments al contractista ................................................................................................. 21 
+3.2. Obligacions del contractista ................................................................................................ 21 
+3.2.1. Obligacions laborals, socials, i fiscals. ............................................................................ 22 
+3.2.2. Obligacions del contractista en supòsits de subcontractació .......................................... 22 
+3.2.3. Obligacions relatives a la gestió de permisos, llicències i autoritzacions ........................ 22 
+3.2.4. Protecció ambiental ........................................................................................................ 22 
+3.2.5. Obligacions de transparència ......................................................................................... 23 
+3.2.6. Principis ètics i regles de conducta per licitadors i contractistes. .................................... 23 
+3.2.7. Protecció de dades personals: ........................................................................................ 24 
+3.2.8. Ús del català ................................................................................................................... 25 
+3.3. Despeses i tributs ................................................................................................................ 25 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P8 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+8 
+  
+3.4. Revisió de preus ................................................................................................................. 26 
+3.5. Cessió del contracte ............................................................................................................ 26 
+4. EXECUCIÓ DEL CONTRACTE ............................................................................................... 26 
+4.1. Execució de la prestació. .................................................................................................... 26 
+4.2. Condicions especials d'execució del contracte ................................................................... 26 
+4.3. Responsable del contracte .................................................................................................. 26 
+4.4. Condicions d’instal·lació i prestacions complementàries del subministrament.................... 26 
+4.5. Programa de treball ............................................................................................................. 27 
+4.6. Avaluació de riscos professionals ....................................................................................... 27 
+4.7. Penalitats ............................................................................................................................ 27 
+4.7.1. Penalitats per demora ..................................................................................................... 27 
+4.7.2. Altres penalitats .............................................................................................................. 28 
+4.8. Manteniment ....................................................................................................................... 28 
+5. RECEPCIÓ I LIQUIDACIÓ ...................................................................................................... 28 
+5.1. Recepció ............................................................................................................................. 28 
+5.2. Termini  de garantia ............................................................................................................. 28 
+6. RESOLUCIÓ DEL CONTRACTE ............................................................................................ 29 
+7. PRERROGATIVES DE L’ADMINISTRACIÓ ............................................................................ 29 
+8. MODIFICACIONS .................................................................................................................... 30 
+8.1. Modificacions previstes ....................................................................................................... 30 
+8.2. Modificacions no previstes .................................................................................................. 30 
+9. RÈGIM DE RECURSOS CONTRA LA DOCUMENTACIÓ QUE REGEIX LA CONTRACTACIÓ
+ 30 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P9 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+9 
+  
+ÍNDEX D’ANNEXOS 
+ 
+ 
+ANNEX II: PRESSUPOST BASE DE LICITACIÓ I SISTEMA DE DETERMINACIÓ DEL PREU .......... 32 
+ANNEX III: DECLARACIÓ RESPONSABLE DE COMPLIR AMB LES CONDICIONS ESTABLERTES 
+LEGALMENT PER CONTRACTAR AMB L’ADMINISTRACIÓ .............................................................. 33 
+ANNEX IV: DECLARACIÓ RESPONSABLE DE COMPLIR AMB LES CONDICIONS ESTABLERTES 
+LEGALMENT PER CONTRACTAR AMB L’ADMINISTRACIÓ PER UNIONS TEMPORALS D'EMPRESA
+.............................................................................................................................................................. 35 
+ANNEX V: DECLARACIÓ RESPONSABLE SOBRE PLENA VIGÈNCIA DE LES DADES INCLOSES EN 
+EL REGISTRE OFICIAL DE LICITADORS. .......................................................................................... 38 
+ANNEX VI: CAPACITAT I SOLVÈNCIA ECONÒMICA, FINANCERA, I TÈCNICA ............................... 39 
+ANNEX IX: MODEL D’OFERTA  ECONÒMICA .................................................................................... 40 
+ANNEX XII: CRITERIS D'ADJUDICACIÓ ............................................................................................. 41 
+ANNEX XIII: CONDICIONS ESPECIALS D'EXECUCIÓ DEL CONTRACTE ....................................... 46 
+ANNEX XV: OBLIGACIONS ESSENCIALS DEL CONTRACTE........................................................... 47 
+ANNEX XVI: MODIFICACIONS CONTRACTUALS PREVISTES......................................................... 48 
+ANNEX XVII: CAUSES ESPECÍFIQUES DE RESOLUCIÓ CONTRACTUAL ...................................... 49 
+ANNEX XVIII: DECISIÓ DE NO ADJUDICAR O NO FORMALITZAR EL CONTRACTE I DESISTIMENT 
+DEL PROCEDIMENT D’ADJUDICACIÓ ............................................................................................... 50 
+ANNEX XIX: COMPOSICIÓ DE LA UNITAT TÈCNICA ........................................................................ 51 
+ANNEX XX: CLÀUSULA INFORMATIVA DE PROTECCIÓ DE DADES DE CARÀCTER PERSONAL 52 
+ANNEX XXI: DECLARACIÓ RESPONSABLE PEL COMPLIMENT DE LA NORMATIVA DE PROTECCIÓ 
+DE DADES PERSONALS .................................................................................................................... 53 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P10 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+10 
+  
+ 
+ 
+1. RÈGIM JURÍDIC DEL CONTRACTE I PROCEDIMENT D'ADJUDICACIÓ 
+ 
+El contracte que s'adjudiqui seguint el present plec de clàusules administratives particulars tindrà 
+caràcter administratiu i li serà aplicable la normativa sobre contractació de les administracions públiques. 
+ 
+Es qualifica de subministraments, d’acord amb el que determina l’article 16 de la Llei 9/2017, de 8 de 
+novembre, de Contractes del Sector Públic (en endavant LCSP). 
+ 
+El present plec i el plec de prescripcions tècniques tindran caràcter contractual. En cas de discordança 
+entre el present plec i qualsevol altra documentació contractual, prevaldrà aquest plec. 
+ 
+El desconeixement de les clàusules del contracte en qualsevol dels seus termes, dels altres documents 
+contractuals, i de les instruccions o de la norma tiva que resultin d'aplicació en l'execució del pactat, no 
+eximeix a l'adjudicatari de l'obligació de complir-les. 
+ 
+L'adjudicació es realitzarà mitjançant procediment obert simplificat amb la tramitació abreujada a la que 
+es refereix l'article 159.6  de la LCSP . 
+ 
+El contracte es regirà per la següent normativa: 
+ 
+− Directiva 2014/24/UE, del Parlament Europeu i del Consell, de 26 de febrer de 2014, sobre 
+contractació pública i per la qual es deroga la Directiva 2004/18/CE. 
+− Llei 9/2017, de 8 de novembre, de cont ractes del sector públic, per la qual es transposen a 
+l’ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 2014/23/UE i 
+2014/24/UE, de 26 de febrer de 2014. 
+− Reial Decret 817/2009, de 8 de maig, pel que es desenvolupa parcialment  la Llei 30/2007, de 
+contractes del sector públic. 
+− Reial decret 1098/2001,  de 12 d’oc tubre, pel qual s’aprova el Reglament General de  la Llei de 
+contractes de les administracions públiques (RGLCAP), modificat en alguns dels seus articles 
+pel Reial decret 773/2015, de 28 d'agost, en tot allò que no s’oposi a la LCSP . 
+− Llei 7/1985, de 2 d'abril, reguladora de les bases de règim local. 
+− Text refós de la Llei municipal i de règim local de Catalunya, aprovat per Decret Legislatiu 2/2003, 
+de 28 de abril. 
+− Reglament general de protecció de dades RGPD (Reglament UE) 2016/679 del Parlament 
+Europeu i del Consell, de 27 d'abril de 2016. 
+− Llei orgànica 3/2018, de 5 de desembre, de protecció de dades personals i garantia dels drets 
+digitals (en endavant LOPDGDD). 
+− Supletòriament, s’apliquen  les  restants  normes de dret  administratiu, en defecte d’aquests, la 
+normativa de dret privat. 
+ 
+2. CLÀUSULES  ADMINISTRATIVES 
+2.1. Disposicions Generals 
+2.1.1. Objecte i necessitat del contracte 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P11 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+11 
+  
+L'objecte del contracte a què es refereix el present plec és l'assenyalat a l'apartat B del quadre-resum, 
+d'acord amb les condicions establertes en el Plec de Prescripcions Tècniques i, si escau, les 
+modificacions que puguin acordar-se. 
+ 
+Si així s'assenyal a a l'apartat B del quadre -resum hi haurà la possibilitat de licitar per lots. Les 
+limitacions en l'adjudicació dels mateixos s'indicaran, en el seu cas, a l'Annex I, d'acord amb els criteris 
+allà indicats. Totes les referències efectuades en el present plec al contracte o a l’adjudicatari s'entendran 
+fetes a cada lot en què es divideixi l'objecte del contracte, si escau. 
+ 
+Si així s'assenyala a l'apartat C del quadre-resum, la participació a tot el contracte, o per lots, segons 
+l’indicat a l'Annex I, quedarà reservada a les entitats allí indicades. 
+ 
+Les necessitats a satisfer mitjançant el contracte són les contingudes en la memòria justificativa de 
+l’expedient publicada al Perfil de contractant. 
+ 
+2.1.2. Valor estimat del contracte 
+ 
+El valor estimat del contracte, recollit a l'apartat F del quadre -resum, s'ha tingut en compte per 
+determinar el procediment de licitació aplicable a aquest contracte, la publicitat a la qual s'ha de sotmetre 
+i el règim de recursos aplicable. 
+ 
+Si el sistema de determinació del preu es realitza mitjançant unitats d'execució, es podrà incrementar el 
+nombre d'unitats fins al percentatge del 10 per cent del preu del contracte, sense que calgui tramitar el 
+corresponent expedient de modificació, recollint-se en la liquidació del contracte. 
+ 
+2.1.3. Pressupost base de licitació 
+ 
+L'import del pressupost base de licitació del contracte és l'assenyalat com a màxim en l'apartat E del 
+quadre-resum, d’acord amb el desglossament que es recull a l'Annex II. 
+ 
+Quan s'indiqui en l’apartat E del quadre-resum que el sistema de determinació del preu sigui per preus 
+unitaris i les prestacions estiguin subordinades a les necessitats de l'Administració, el pressupost base 
+de licitació tindrà caràcter estimatiu de màxim. 
+ 
+Si el sistema de determinació del preu del contracte indicat a l'apartat E del quadre -resum és el de 
+preus unitaris, els preus màxims unitaris de licitació dels béns a subministrar, IVA exclòs, seran els que 
+estableix l'Annex X. 
+ 
+2.1.4. Preu del contracte 
+ 
+El preu del contracte serà el que resulti de l'adjudicació del mateix i haurà d'indicar com a partida 
+independent l'IVA. 
+En el preu del contracte es consideraran inclosos els tributs, taxes i cànons de qualsevol índole que 
+siguin d'aplicació, així com totes les despeses que s'originin per a l'adjudicatari com a conseqüència del 
+compliment de les obligacions contemplades en el plec. 
+ 
+2.1.5. Existència de crèdit 
+ 
+Existeix crèdit suficient fins l'import màxim del pressupost fixat per la Diputació. 
+ 
+En els expedients que es tramiten anticipadament l'adjudicació queda sotmesa a la condició suspensiva 
+d'existència de crèdit adequat i suficient per a garantir les obligacions derivades del contracte en 
+l'exercici corresponent. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P12 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+12 
+  
+ 
+En els contractes plurianuals, l'a utorització i el compromís de les despeses de caràcter plurianua l se 
+subordinaran al crèdit que per a cada exercici es consigni en els respectius pressupostos. 
+ 
+2.1.6. Termini i lloc d'execució del contracte 
+ 
+El termini d'execució, parcial o total del contracte, serà el que figuri  a l'apartat L del quadre -resum. 
+Aquest termini començarà a comptar a partir de la formalització del contracte o des de la data fixada en 
+el document contractual. 
+ 
+Els terminis de lliurament, parcials o totals, del contracte seran els que figuren a l'apartat K del quadre 
+– resum. 
+ 
+No obstant això, el termini d’execució o lliurament del contracte podrà ser, si així es preveu en el present 
+plec, el que figura en l’oferta de l’adjudicatari.  
+ 
+El contracte podrà ser prorrogat per l 'òrgan de contractació, sent la pròrroga obligatòria per al 
+contractista, sempre que el seu preavís es produeixi almenys amb l'antelació prevista en l'apartat L del 
+quadre resum, que no podrà ser inferior al termini general de dos mesos, respecte de la finalització del 
+termini de durada del contracte. 
+ 
+El lloc d’execució o lliurament del contracte serà l'assenyalat a l'apartat J del quadre – resum. 
+ 
+El termini de manteniment del contracte, si escau, serà el que s'assenyali a l 'apartat N del quadre - 
+resum. 
+ 
+2.1.7. Perfil de contractant  
+ 
+La informació relativa al present contracte que, d'acord amb el que disposa aquest Plec, hagi de ser 
+publicada a través del perfil de contractant pot ser consultada en la següent url: 
+https://contractaciopublica.cat/ca/perfils-contractant/detall/DIPTA 
+ 
+Les persones interessades en el procediment de licitació poden dirigir -se a l’òrgan de contractació per 
+sol·licitar informació addicional i/o aclariments del que estableixen els plecs o la resta de documentació, 
+a través de l’apartat de “Preguntes i respostes” del tauler d’avisos de l’espai virtual de la licitació al Perfil 
+de contractant. Els aclariments els plecs publicats el perfil de contractant tindran caràcter vinculant. 
+ 
+Així mateix, determinades comunicacions que s’hagin de fer amb ocasió o com a conseqüència del 
+procediment de licitació i d’adjudicació del present contracte es realitzaran mitjançant el tauler d’avisos 
+associat a l’espai virtual de licitació d’aquesta licitació al perfil de contractant. 
+ 
+2.1.8. Notificacions 
+ 
+Les notificacions es podran realitzar mitjançant adreça electrònica habilitada o mitjançant 
+compareixença electrònica. Els terminis a comptar des de la notificació es compu taran des de la data 
+d'enviament de la mateixa o de l'avís de notificació, si fos mitjançant compareixença electrònica, sempre 
+que l'acte objecte de notificació s'hagi publicat el mateix dia en el Perfil de contractant. En cas contrari, 
+els terminis es computaran des de la recepció de la notificació per l'interessat. 
+ 
+El termini per considerar rebutjada la notificació electrònica, amb els efectes previstos en l'article 41.5 
+de la Llei 39/2015  d’1 d’octubre de procediment administratiu comú de les administra cions públiques 
+(en endavant LPAC) , serà de deu dies naturals computats des que es tingui constància de la seva 
+posada a la disposició de l'interessat sense que s'accedeixi al seu contingut, tret que d'ofici o a instàncies 
+del destinatari es comprovi la impossibilitat tècnica o material de l'accés. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P13 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+13 
+  
+L'adreça electrònica utilitzada per a les notificacions i comunicacions electròniques d'aquest expedient 
+serà la informada pels licitadors al sobre electrònic de presentació d'ofertes, i serà, en qualsevol cas la 
+mateixa que consti a la Declaració responsa ble presentada. En cas d’identificar -se dues adreces 
+diferents, les notificacions i comunicacions es realitzaran a l’adreça informada al sobre electrònic de 
+presentació d’ofertes. 
+ 
+2.2. Clàusules especials de licitació 
+2.2.1. Presentació de proposicions 
+La presentació de proposicions es durà a terme utilitzant mitjans electrònics, de conformitat amb els 
+requisits establerts en la Disposició addicional quinzena de la LCSP , tret que concorri alguna de les 
+circumstàncies previstes a l'apartat 3 de la citada Disposició add icional o així s'assenyali a l'apartat A 
+del quadre-resum. 
+ 
+Les ofertes electròniques s'hauran de presentar mitjançant el sobre electrònic que estarà 
+disponible a la Plataforma de contractació electrònica de la Diputació de Tarragona,  a l’adreça 
+https://pdc.diputaciodetarragona.cat/. 
+ 
+El termini de presentació de proposicion s no serà inferior a l’establert a l’art. 159 de la LCSP i es 
+concretarà la data  i hora en l’anunci de licitació publicat en el perfil de contractant. 
+ 
+Per a la presentació de l'oferta electrònica cal que els licitadors estiguin donats d'alta prèviament e n el 
+Registre de licitadors de la Plataforma de contractació electrònica de la Diputació  i que s'hagin 
+descarregat el programari de presentació de sobres electrònics accessible en la mateixa plataforma. 
+ 
+Les instruccions per donar-se d'alta al registre i per presentar les ofertes electròniques a la plataforma 
+de la Diputació es detallen a la Guia de licitació electrònica de la Diputació accessible des del portal de 
+contractació de la Diputació. 
+  
+La informació i les especificacions tècniques necessàries per a la presentació electrònica de les 
+proposicions, inclòs el xifrat i la validació de la data, s'indiqu en en la Plataforma de contractació 
+electrònica de la Diputació. 
+ 
+L'enviament per mitjans electrònics de les ofertes podrà fer -se en dues fases, trametent primer 
+l’empremta electrònica de l'oferta, amb la recepció de la qual , es considerarà efectuada la seva 
+presentació amb caràcter general, i després l'oferta pròpiament dita en un termini màxim de 24 hores. 
+De no efectuar -se aquesta segona tramesa en el termini indicat, es considerarà que l'oferta ha estat 
+retirada. 
+ 
+ 
+Les còpies electròniques dels documents que hagin d'incorporar-se a l'expedient hauran de complir amb 
+l'establert a aquest efecte a la legislació vigent en matèria de procediment administratiu comú, assortint 
+els efectes establerts en la mateixa. 
+ 
+Cada licitador no podrà presentar més d'una proposició. Tampoc podrà subscriure una proposició en 
+unió temporal amb altres empreses si ho ha fet individualment o constar en més d'una UTE. 
+L'incompliment d'aquest principi donarà lloc a l'exclusió de totes les presentades. 
+ 
+2.2.2. Documents i dades dels licitadors de caràcter confidencial. 
+ 
+Els licitadors hauran d’identificar clarament quins documents o quines dades de les ofertes tenen la 
+consideració de «confidencials», assenyalant a més els motius que justifiquen aque sta consideració, 
+sense que resultin admissibles les declaracions genèriques de confidencialitat de tots els documents o 
+dades de l'oferta. No es consideraran confidencials documents que no hagin estat expressament 
+qualificats com a tals pels licitadors. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P14 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+14 
+  
+ 
+2.2.3. Esmena de documents 
+ 
+Els serveis dependents de l'òrgan de contractació o la Mesa requeriran als licitadors l’esmena de la 
+declaració responsable del compliment dels requisits de participació, quan aquesta no s'hagués 
+presentat o no estigués adequadament emplenada. 
+ 
+Igualment, el proposat com adjudicatari podrà esmenar la falta o incompleta presentació dels documents 
+acreditatius del compliment dels requisits de participació que li siguin requerits amb caràcter previ a 
+l'adjudicació del contracte. 
+ 
+En tots dos casos es concedirà al licitador un termini de tres dies, a comptar des del següent al de la 
+recepció del requeriment d'esmena. 
+ 
+Si no s'esmena en el termini requerit, l'òrgan o la Mesa de contractació entendran que el licitador 
+desisteix en la seva oferta. 
+ 
+2.2.4. Contingut de les proposicions 
+ 
+Els licitadors hauran de presentar la proposició en el sobre electrònic per a la presentació d'ofertes que 
+estarà disponible a la Plataforma de contractació electrònica de la Diputació , amb la documentació 
+que s’indica en els apartats següents. El programari de presentació del sobre electrònic indica  cada 
+un dels documents que s’han d’incloure en cada apartat i permet als licitadors incloure qualsevol 
+documentació addicional. 
+ 
+En cas que algun document presentat per les empreses licitadores estigui malmès, en blanc o sigui 
+il·legible o estigui afectat per algun virus informàtic,  l'òrgan o la Mesa de contractació valorarà, en funció 
+de quina sigui la documentació afectada, les conseqüències jurídiques respecte de la participació 
+d’aquesta empresa en el procediment, que s’hagin de derivar de la i mpossibilitat d’accedir al contingut 
+d’algun dels documents de l’oferta. En cas de tractar -se de documents imprescindibles per conèixer o 
+valorar l’oferta,  l'òrgan o la Mesa podrà acordar l’exclusió de l’empresa. 
+ 
+Les empreses licitadores podran presentar  una còpia de seguretat dels documents electrònics 
+presentats en suport físic electrònic, que serà sol·licitada en cas de necessitat, per tal de poder accedir 
+al contingut dels documents en cas que estiguin malmesos. En aquest sentit, cal recordar la importància 
+de no manipular aquests arxius per tal de no variar -ne l’empremta electrònica, que és la que es 
+comprovarà per assegurar la coincidència dels documents de la còpia de seguretat, tramesos en suport 
+físic electrònic, i dels tramesos en l’oferta, a través del sobre electrònic. 
+ 
+Els límits de pes de la documentació a annexar i els valors parametritzats per a la validació dels 
+documents signats en els sobres electrònics seran els següents: 
+ 
+− En els fitxers que es signen en format PAdES (format de signatura  PDF i que són els més 
+habituals), la mida màxima del fitxer està configurat en 30720 Kb (aprox. 30Mb) 
+ 
+− En els fitxers que es signen en format CAdES, la mida màxima del fitxer està configurat 
+igualment en 30720 Kb 
+ 
+− En els fitxers que es signen en format XAdES, la mida màxima del fitxer està configurat en 
+7168 Kb 
+ 
+D'altra banda, la mida màxima de fitxer admès (sense firmes) és de 102400 Kb (aprox. 100Mb). 
+ 
+Les proposicions constaran de la documentació que a continuació s'indica signada pel licitador o 
+persona que el representa. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P15 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+15 
+  
+ 
+ 
+Les persones interessades en el procediment de licitació podran sol·licitar informació addicional sobre 
+els plecs i la resta de documentació complementària que es facilitarà en el termini màxim assenyalat 
+en l’anunci de licitació. 
+ 
+La documentació pot presentar-se en qualssevol de les llengües oficials a Catalunya: català o castellà. 
+ 
+Les proposicions constaran d'un sobre ÚNIC  amb la següent documentació: 
+ 
+1. DECLARACIÓ RESPONSABLE del signant respecte de complir tots els requisits estab lerts per 
+contractar amb la Diputació, segons el model de l'Annex III. En cas de presentar -se en Unió 
+temporal d'empreses, el model a presentar és el que consta a l'Annex IV. 
+ 
+2. ESPECIALITATS EN LA DOCUMENTACIÓ QUE HAN DE PRESENTAR ELS EMPRESARIS 
+ESTRANGERS 
+ 
+Els empresaris estrangers hauran de presentar, a més de la documentació assenyalada anteriorment, 
+la documentació específica que a continuació es detalla: 
+ 
+Totes les empreses no espanyoles han d'aportar: 
+ 
+▪ Declaració de submissió a la jurisdicció dels Jutjats i Tribunals Espanyols de qualsevol 
+ordre, per a totes les incidències que de manera directa o indirecta puguin sorgir del contracte, 
+renunciant si és el cas, al fur jurisdiccional estranger que pogués c orrespondre al licitant 
+(article 140.1 f. LCSP). 
+ 
+Les empreses d'Estats que no siguin membres de la Unió Europea o signataris de l'Acord sobre 
+l'Espai Econòmic Europeu han d'aportar: 
+ 
+▪ Informe que acrediti la capacitat d'obrar expedit per la missió diplomàtica permanent o 
+oficina consular de l’Estat del lloc del domicili de l'empresa , en el qual es faci constar, 
+prèvia acreditació per l'empresa, que figuren inscrites en el Registre local professional, 
+comercial o anàleg o, si no que actuen amb habitualment e n el tràfic local en l'àmbit de les 
+activitats a les que s'estén l'objecte del contracte. 
+▪ Informe de reciprocitat a què es refereix l'article 68 LCSP . 
+ 
+3. PROPOSICIÓ ECONÒMIICA 
+ 
+ S'haurà d'incloure l’OFERTA ECONÒMICA i la resta de documents relatius als criteris d'adjudicació, 
+de conformitat amb el que indica l'Annex XII. 
+L‘OFERTA ECONÒMICA serà formulada conforme al model que s'adjunta com a Annex IX . Les 
+ofertes dels licitadors hauran d'indicar, com a partida independent, l'import de l'Impost sobre el 
+Valor Afegit que hagi de ser repercutit. 
+ 
+La proposició es presentarà en caràcters clars i no s'acceptaran aquelles que tinguin omissions, 
+errors o ratllades que impedeixin conèixer, clarament, el que l'entitat contractant estimi fonamental 
+per a considerar l'oferta. 
+ 
+4. REFERÈNCIES TÈCNIQUES 
+ Així mateix, el licitador haurà de presentar tots els documents que s'indiquin expressament en el 
+plec de prescripcions tècniques i que permetin verificar que l'oferta compleix amb les 
+especificacions tècniques requerides, però que no han de ser objecte de valoració. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P16 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+16 
+  
+Comprovació de la veracitat de les declaracions responsables. 
+ 
+Els serveis de l'òrgan de contractació o la Mesa de contractació podran, en qualsevol moment, 
+sol·licitar la justificació documental del compliment de les condicions sobre les quals els licitadors 
+haguessin declarat responsablement el seu compliment. 
+ 
+El licitador haurà de presentar la documentació requerida en el termini concedit, amb un màxim de 
+cinc dies hàbils a comptar de l'enviament del requeriment. De no complimentar -se adequadament el 
+requeriment en el termini assenyalat, s'entendrà que el licitador ha retirat la seva oferta i serà exclòs 
+del procediment. 
+ 
+Variants 
+ 
+En el cas que segons l'apartat O del quadre-resum s'admeti la presentació de variants, els licitadors 
+podran oferir alternatives en la forma establerta a l'Annex XI i amb els requisits, modalitats i 
+característiques tècniques fixades en el plec de prescripcions tècniques i resumides en l'esmentat 
+Annex sense que puguin superar el pressupost base de licitació. C ada licitador en la proposició que 
+presenti haurà d'incloure obligatòriament la solució al projecte base. 
+ 
+2.2.5. Efectes de la presentació de proposicions 
+ 
+La presentació de proposicions suposa per part de l'empresari l'acceptació incondicional de les clàusules 
+d'aquest Plec i la declaració responsable que reuneix totes i cadascuna de les condicions exigides per 
+contractar amb l'Administració. 
+ 
+2.2.6. Òrgan competent per a la qualificació de la documentació administrativa i valoració 
+d'ofertes 
+ 
+De conformitat amb l'article 326 de la LCSP , la constitució de la mesa de contractació en aquest 
+procediment, és potestativa. 
+Mesa de Contractació: En cas que es constitueixi mesa de contractació, aquesta serà l'òrgan competent 
+per qualificar la documentació aportada pels licitadors i per efectuar la valoració de les ofertes. 
+Unitat Tècnica: En cas d'optar per no constituir Mesa, l'òrgan de contractació serà el competent per a 
+admetre o excloure els licitadors, prèvia qualificació de la documentació aportada. La unitat tè cnica 
+designada per l'òrgan de contractació és competent per rebre les proposicions i auxiliar a l'òrgan de 
+contractació a efectuar la valoració de les ofertes. 
+La composició de la unitat tècnica o de la Mesa, estarà prevista en l'annex XIX del present plec, que es 
+publicarà a través del perfil de contractant en publicar l'anunci de licitació o, en cas contrari, la seva 
+composició es farà pública amb caràcter previ a la seva constitució a través d'un anunci específic en el 
+citat perfil. 
+ 
+2.2.7. Obertura i examen de les proposicions 
+ 
+Finalitzat el termini de presentació d'ofertes, la Unitat tècnica o la Mesa de contractació, en cas que 
+s'hagi optat per constituir -la, procedirà a l'obertura de les proposicions presentades pels licitadors en 
+temps i forma, i verificarà que consten els documents exigits o, en cas contrari, iniciarà el tràmit d'esmena. 
+ 
+Per a l'obertura dels sobres electrònics que contenen les proposicions presentades pels licitadors, la 
+secretària de la mesa o en cas de no constituir -se, un mem bre de la Unitat tècnica designada, 
+complimentarà i signarà el document "Sol·licitud d'obertura de sobre electrònic". La signatura d'aquest 
+document comporta la desencriptació dels sobres electrònics i permet l'accés al contingut de les ofertes. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P17 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+17 
+  
+Les propostes que no compleixin les condicions exigides en els plecs no seran objecte de valoració, 
+quedant excloses del procediment. 
+ 
+Es determinaran les empreses admeses a la licitació, les rebutjades i les causes del seu rebuig. 
+ 
+El resultat dels actes de qualificació, admissió o exclusió de les ofertes es publicarà en el perfil de 
+contractant, sense perjudici de la necessària comunicació o notificació, segons procedeixi, als licitadors 
+afectats. 
+ 
+L'acte d'exclusió d'un licitador serà notificat a aquest, amb indicació dels recursos que siguin procedents 
+contra aquesta decisió. 
+ 
+2.2.8. Valoració de les ofertes 
+ 
+Els criteris d'adjudicació de les propostes estan assenyalats a l'anunci de licitació i en l'annex XII . 
+ 
+Les propostes que no compleixin les prescripcions tècniques exigides no seran objecte de valoració. 
+ 
+2.2.9. Ofertes amb valors anormalment baixos 
+ 
+Per determinar si les ofertes contenen valors anormals s’han d’aplicar els paràmetres objectius previstos 
+a l’annex XII. 
+ 
+Quan s’identifiqui una proposició que pugui s er considerada anormal es donarà audiència al licitador 
+que l’hagi presentat perquè justifiqui la valoració de l’oferta i precisi les condicions de la mateixa, en un 
+termini no superior a 5 dies hàbils des de l’enviament del requeriment de la justificació. 
+ 
+En tot cas, l’òrgan de contractació rebutjarà les ofertes si comproven que són anormalment baixes 
+perquè vulneren la normativa sobre subcontractació o no compleixen les obligacions aplicables en 
+matèria mediambiental, social o laboral, nacional o internacional, incloent l'incompliment dels convenis 
+col·lectius sectorials vigents. 
+ 
+S'entendrà en tot cas que la justificació no explica satisfactòriament el baix nivell dels preus o costos 
+proposats pel licitador, quan aquesta sigui incompleta o es fona menti en hipòtesi o pràctiques 
+inadequades des del punt de vista tècnic, jurídic o econòmic. 
+ 
+En cas de no justificar l’oferta es considerarà com una retirada injustificada de la proposició, que podria 
+donar lloc a la prohibició de contractar prevista a l’article 71.2 de la LCSP . 
+ 
+2.3. Adjudicació 
+2.3.1. Classificació de les ofertes i proposta d'adjudicació 
+ 
+Un cop valorades les ofertes, la Mesa de contractació o la unitat tècnica designada, realitzarà la 
+corresponent proposta de classificació i d'adjudicació, en la qu al figuraran ordenades les ofertes de 
+forma decreixent, incloent la puntuació atorgada a cadascuna de les ofertes admeses per aplicació dels 
+criteris indicats a l'annex XII i identificant la oferta millor puntuada. 
+ 
+Quan es produeixi empat entre ofertes, s'aplicaran els criteris que preveu l'Annex XII. A aquest efecte, 
+els serveis corresponents de l'òrgan de contractació requeriran la documentació pertinent a les 
+empreses afectades. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P18 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+18 
+  
+2.3.2. Presentació de la documentació jus tificativa del compliment dels requisits previs pel 
+licitador que hagi presentat la millor oferta 
+ 
+La Mesa de Contractació o, si no s'ha constituït, la Unitat de Contractació i Expropiacions, requerirà al 
+licitador que hagi presentat la millor oferta perqu è, en el termini de 7 dies hàbils a comptar des  de 
+l'enviament de la comunicació, lliuri la documentació relacionada a continuació, per a la seva valoració 
+i qualificació:  
+ 
+1. Empreses no inscrites en el Registre Electrònic d’Empreses Licitadores (RELI) de la 
+Generalitat de Catalunya o en el Registre oficial de licitadors i empreses classificades del Sector 
+Públic (ROLECSP). 
+ 
+− Documents que acreditin la personalitat de l'empresari i el seu àmbit d'activitat . Si 
+l'empresa fos persona jurídica la personalitat s'acreditarà mitjançant la presentació de 
+l'escriptura de constitució o modificació, si és el cas, degudament inscrita en el Registre 
+Mercantil quan aquest requisit sigui exigible segons la legislació mercantil aplicable. Si aquest 
+requisit no fos exigible, l'acreditació de la capacitat d'obrar es realitzarà mitjançant l'escriptura 
+o document de constitució, estatuts o acta fundacional, en què constin les normes per les quals 
+es regula la seva activitat, inscrits, si s'escau, en el corresponent  Registre oficial. Si es tracta 
+d'un empresari individual, s'acreditarà amb el Document Nacional d'Identitat (DNI). 
+ 
+− Documents que acreditin, si s'escau, la representació. Els que compareguin o signin 
+proposicions en nom d'un altre presentaran poder bastant a l'efecte, prèviament validat per un 
+lletrat de la Diputació de Tarragona. 
+ 
+La validació de poders està subjecta al pagament de la taxa aprovada de 16,30 euros i es pot 
+efectuar en el mateix moment de presentar les pliques. 
+ 
+Si l'empresa fos persona jur ídica el poder haurà de figurar inscrit, si s'escau, al Registre 
+Mercantil. Si es tracta d'un poder per acte concret no és necessària la inscripció en el Registre 
+Mercantil, d'acord amb l'article 94.5 del Reglament del Registre Mercantil. 
+ 
+− Compliment de no rmes de garantia de la qualitat i de gestió mediambiental. Si així es 
+preveu a l'Annex VI, apartat 2, el licitador haurà d'aportar els certificats allà indicats, que 
+operaran com a criteri de solvència a acreditar, fins i tot quan s'aporti el certificat acreditatiu de 
+la classificació. 
+ 
+− Habilitació empresarial o professional per a la realització de la prestació objecte de 
+contracte. Si resulta legalment exigible com a condició d'aptitud per a contractar, haurà 
+d'aportar la documentació que acrediti la corre sponent habilitació empresarial o professional 
+per a la realització de la prestació que constitueixi l'objecte del present contracte, d'acord amb 
+el que s'estableix a l'Annex VI. 
+ 
+Si el contracte està reservat, conforme a l'apartat C del quadre -resum, haurà d'aportar el 
+certificat oficial que acrediti la seva condició com a centre especial de treball, empresa 
+d'inserció social, o acreditar les condicions d'organització qualificada d'acord amb la Disposició 
+Addicional Quaranta-vuitena LCSP . 
+ 
+− Quan s'exerceixin activitats subjectes a l'Impost sobre Activitats Econòmiques : Alta, 
+referida a l'exercici corrent, o últim rebut, juntament amb una declaració responsable de no 
+haver-se donat de baixa en la matrícula del citat impost i, si és el cas, declaració responsable 
+de trobar-se exempt. 
+ 
+− Documents acreditatius de l'efectiva disposició dels mitjans que, en el seu cas, 
+s'haguessin compromès a dedicar o adscriure a l'execució del cont racte. (Quan així 
+s'assenyali en l'apartat T del quadre-resum). 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P19 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+19 
+  
+− Documentació acreditativa de la subcontractació amb aquelles empreses amb les quals 
+l'adjudicatari tingui previst subcontractar, d'acord amb l'apartat U del quadre -resum. 
+Haurà d'aportar sego ns correspongui, una declaració que indiqui la part del contracte que té 
+previst subcontractar, assenyalant l'import, i el nom o el perfil empresarial, definit per referència 
+a les condicions de solvència professional o tècnica, dels subcontractistes als quals es disposi 
+a encomanar la seva realització, signada per ambdues parts juntament amb la resta de 
+documentació que se sol·liciti per l'Administració. 
+ 
+− Documentació justificativa d’estar al corrent de les seves obligacions tributàries, també 
+les referides als subcontractistes (certificat de contractistes i subcontractistes), i amb la 
+Seguretat Social. 
+ 
+− Declaració responsable conforme respectarà la normativa vigent en matèria de protecció 
+de dades  personals . Quan així s’assenyali en l’apartat B del quadr e-resum. (Model Annex 
+XXI) 
+ 
+ 
+ 
+2. Empreses inscrites en el Registre oficial de licitadors i empreses classificades del Sector 
+Públic (ROLECSP) o en el Registre Electrònic d’Empreses Licitadores (RELI) de la Generalitat 
+de Catalunya. 
+ 
+D'acord amb els articles article 96 de la LCSP i 19 del Reial Decret 817/2009, de 8 de maig, pel que 
+es desenvolupa parcialment la LCSP , la inscripció en el Registre oficial de licitadors i empreses 
+classificades del Sector Públic (ROLECSP) acredita davant de tots els òrgans de contractació del 
+sector públic, segons el que hi està reflectit i llevat que hi hagi una prova en contra, les condicions 
+d’aptitud de l’empresari quant a la seva personalitat i capacitat d’obrar, representació, habilitació 
+professional o empresarial, solvè ncia econòmica i financera i tècnica o professional, classificació i 
+demés circumstàncies inscrites, així com la concurrència o no -concurrència de les prohibicions de 
+contractar. 
+ 
+La inscripció en el Registre Electrònic d’Empreses Licitadores (RELI) de la Generalitat de Catalunya, 
+regulat en el Decret 107/2005, de 31 de maig, gestionat per la Secretaria Tècnica de la Junta 
+Consultiva de Contractació Administrativa (Passeig de Gràcia, 19, 5a planta, 08007 - Barcelona, 935 
+528 136 i 935 528 098; http://www.gencat.cat/economia/jcca), acredita les mateixes circumstàncies 
+a efectes de la contractació a la Diputació de Tarragona. 
+ 
+Les empreses inscrites en qualsevol dels dos registres oficials hauran de presentar la documentació 
+següent: 
+ 
+  
+− Certificat d'inscripció en el Registre oficial de licitadors i Empreses classificades del 
+sector públic (ROLECSP) o en el Registre Electrònic d’Em preses Licitadores (RELI) de 
+la Generalitat de Catalunya, acompanyat d'una declaració responsable de vigència de 
+les dades que en ell s'acrediten (model annex V). 
+ 
+− Documentació acreditativa de les dades incloses en els registres oficials que no estiguin 
+vigents, si és el cas. 
+ 
+− Compliment de normes de garantia de la qualitat i de gestió mediambiental. Si així es 
+preveu a l'Annex VI, apartat 2, el licitador haurà d'aportar els certificats allà indicats, que 
+operaran com a criteri de solvència a acreditar, fins i tot quan s'aporti el certificat acreditatiu de 
+la classificació. 
+ 
+− Documents acreditatius de l'efectiva disposició dels mitjans que, en el seu cas, 
+s'haguessin compromès a dedicar o adscriure a l'execució del contracte . (Quan així 
+s'assenyali en l'apartat T del quadre-resum). 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P20 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+20 
+  
+ 
+− Documentació acreditativa de la subcontractació amb aquelles empreses amb les quals 
+l'adjudicatari tingui previst subcontractar, d'acord amb l'apartat U del quadre -resum. 
+Haurà d'aportar segons correspongui, una declaració que indiqui la part del contracte  que té 
+previst subcontractar, assenyalant l'import, i el nom o el perfil empresarial, definit per referència 
+a les condicions de solvència professional o tècnica, dels subcontractistes als quals es disposi 
+a encomanar la seva realització, signada per ambd ues parts juntament amb la resta de 
+documentació que se sol·liciti per l'Administració. 
+ 
+− Documentació justificativa d’estar al corrent de les seves obligacions tributàries, també 
+les referides als subcontractistes (Certificat de contractistes i subcontract istes), i amb 
+la Seguretat Social. 
+ 
+− Declaració responsable conforme respectarà la normativa vigent en matèria de protecció 
+de dades  personals . Quan així s’assenyali en l’apartat B del quadre-resum. (Model annex 
+XXI) 
+ 
+Si no és presentés de forma adequada tota la documentació indicada en els apartats anteriors i en el 
+termini indicat, s'entendrà que el licitador ha retirat la seva oferta, i es procedirà a exigir -li el 3% del 
+pressupost de licitació (IVA exclòs). En aquest cas es demanarà la mateixa  documentació al licitador 
+següent, per l'ordre en què hagin quedat classificades les ofertes. 
+ 
+2.3.3. Decisió de no adjudicar o de no formalitzar el contracte  i desistiment del procediment 
+d'adjudicació per l'Administració 
+ 
+La decisió de no celebrar o no adjudic ar el contracte i el desistiment del procediment ha de determinar 
+la compensació als licitadors per les despeses en què haguessin incorregut en els termes que assenyala 
+l'Annex XVIII o d'acord amb els principis generals que regeixen la responsabilitat de l'Administració. 
+ 
+2.3.4. Adjudicació 
+ 
+L'adjudicació del contracte haurà de ser motivada, es notificarà als licitadors i es publicarà en el perfil 
+de contractant. La notificació contindrà la informació necessària que permeti als interessats interposar 
+recurs suficientment fonamentat contra la decisió d'adjudicació. 
+ 
+L'òrgan de contractació haurà d'adjudicar el contracte dins dels cinc dies següents a la recepció de la 
+documentació a què es refereix la clàusula 2.3.2 
+ 
+2.4. Formalització del Contracte 
+ 
+El contracte es perf ecciona amb la formalització. En cap cas podrà iniciar -se l'execució del contracte 
+sense la seva prèvia formalització. 
+La formalització del contracte es podrà efectuar mitjançant la signatura de l'acceptació del contractista 
+de la resolució de l'adjudicació. 
+El contracte també es podrà formalitzar en document administratiu, que s’ajusti amb exactitud a les 
+condicions de la licitació. Aquest document serà títol suficient per accedir a qualsevol registre públic.  
+Tanmateix, l’adjudicatari pot sol·licitar que el contracte s’elevi a escriptura pública essent al seu càrrec 
+les despeses corresponents. 
+En el cas que l’adjudicatari sigui una Unió temporal d’empreses haurà de presentar davant l’òrgan de 
+contractació, amb caràcter previ a la signatura del contract e, l’escriptura  pública  de  constitució  de  la  
+unió  temporal  en  la  qual consti  el  nomenament  de  representant  o  apoderat  únic  de  la  UTE  amb 
+poders suficients 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P21 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+21 
+  
+Especialitat per a les empreses no comunitàries - Per celebrar el contracte d'obres serà necessari, 
+a més, que aquestes empreses acreditin tenir oberta sucursal a l’Estat Espanyol, amb designació 
+d'apoderats o representants per a les seves operacions, i que estiguin inscrites en el Registre Mercantil. 
+ 
+La formalització del contracte s’haurà d’efectuar en el termini dels 15 dies hàbils següents a aquell en 
+què el licitador rebi la notificació de l’adjudicació. 
+ 
+Quan per causes imputables a l'adjudicatari no s'hagués formalitzat el contracte dins del termini indicat 
+se li exigirà l'import del 3% del pressupost base de licitació, IVA exclòs, en concepte de penalitat, que es 
+farà efectiu en primer lloc contra la garantia definitiva, si s'hagués constituït, sense  perjudici de la seva 
+consideració com a causa de prohibició per contractar. En tal cas, el contracte s'adjudicarà al següent 
+licitador per l'ordre en què haguessin quedat classificades les ofertes, prèvia presentació de la 
+documentació acreditativa del compliment dels requisits previs, en els terminis abans assenyalats. Si les 
+causes de la no formalització fossin imputables a l'Administració, s'indemnitzarà al contractista dels danys 
+i perjudicis que la demora li pogués ocasionar. No podrà procedir -se a l' execució del contracte amb 
+caràcter previ a la seva formalització, llevat dels contractes que es tramitin per emergència. 
+ 
+La formalització dels contractes es publicarà en el Perfil de contractant. 
+ 
+Un cop formalitzat el contracte, es comunicarà al Registr e Públic de Contractes de la Generalitat de 
+Catalunya, per mitjans electrònics, informàtics o telemàtics, per la  inscripció de les seves dades 
+bàsiques. Posteriorment, si s’escau, es comunicaran les modificacions, les pròrrogues, les variacions 
+de terminis o de preus, l’import final i l’extinció del contracte. 
+ 
+3. DRETS I OBLIGACIONS DE LES PARTS 
+ 
+3.1. Abonaments al contractista 
+ 
+El pagament del subministrament s'efectuarà una vegada sigui lliurat i rebut de conformitat, prèvia 
+presentació  de la factura degudament conformada, que podrà comprendre un o diversos lliuraments, i 
+de l’acta de Recepció quan sigui procedent. 
+ 
+Les factures han de contenir les dades corresponents al DIR 3 segons apareixen en l'apartat X del 
+quadre-resum i s'han de presentar en for mat electrònic en els supòsits que fixa Llei 25/2013, de 27 de 
+desembre, d'Impuls a la Factura Electrònica i Creació del Registre comptable de Factures del Sector 
+Públic. 
+ 
+A cada factura caldrà adjuntar el certificat d'estar al corrent de deutes amb la Tresoreria General 
+de la Seguretat Social.  
+ 
+Igualment, la Diputació de Tarragona podrà exigir, prèviament al tràmit de cada factura, que l'empresa 
+contractant presenti documentació acreditativa del compliment de les seves obligacions laborals amb el 
+personal adscrit a l’execució del contracte, com poden ser els documents RLC (Relació liquidació 
+cotitzacions) i RNT (Relació nominal treballadors) del mes anterior o el justificant de la transferència de 
+les nòmines. 
+ 
+El contractista podrà transmetre els drets de cobrament en els termes i condicions establerts en l’article 
+200 de la LCSP . 
+ 
+3.2. Obligacions del contractista 
+ 
+A més de les obligacions generals derivades del règim jurídic del present cont racte, són obligacions 
+específiques del contractista les següents: 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P22 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+22 
+  
+3.2.1. Obligacions laborals, socials, i fiscals. 
+  
+El personal que l'empresa adjudicatària hagi de contractar per atendre les seves obligacions dependrà 
+exclusivament d'aquesta, sense que a l'extinció del contracte pugui produir-se en cap cas la consolidació 
+de les persones que hagin realitzat els treballs com a personal de l'òrgan contractant. 
+ 
+El contractista estarà obligat al compliment de les disposicions vigents en matèria fiscal, laboral, de  
+seguretat social, d'integració social de persones amb discapacitat, de prevenció de riscos laborals i de 
+protecció del medi ambient que s'estableixin tant en la normativa vigent com en els plecs que regeixen 
+la present contractació. 
+ 
+En especial, el contr actista haurà de tenir en compte la coordinació d’activitats empresarials amb 
+caràcter previ a l’inici de l’execució del contracte així com, si escau, durant l’execució del mateix. 
+ 
+El contractista resta obligat al compliment de les condicions salarials dels treballadors conforme al 
+conveni col·lectiu sectorial d’aplicació. 
+ 
+Els contractistes estan obligats a conèixer i a complir el Protocol per a la prevenció i l’abordatge de 
+l’assetjament en l’àmbit laboral  en qualsevol de les seves modalitats, aprovat per la Diputació de 
+Tarragona el 26 d’octubre de 2012 i modificat per darrera vegada per acord de ple de 28 de gener de 
+2022. 
+ 
+En particular, el contractista ha de promoure condicions de treball que evitin l’assetjament sexual i per 
+raó de sexe i ha d’adoptar mesures específiques per  prevenir aquest tipus d’assetjament, d’acord amb 
+el que disposa la Llei orgànica 3/2007, de 22 de març, per a la igualtat efectiva d’homes i dones i la Llei 
+17/2015, de 21 de juliol, d’igualtat efectiva de dones i homes. 
+ 
+L'òrgan de contractació pot assenyalar en el plec de prescripcions tècniques l'organisme o organismes 
+dels quals els licitadors poden obtenir la informació pertinent relativa a les esmentades obligacions. 
+ 
+3.2.2. Obligacions del contractista en supòsits de subcontractació 
+ 
+El contractista podrà concertar la realització parcial de la prestació amb els requisits i abast que 
+s'estableixin a l'annex VIII. 
+ 
+La celebració de subcontractes pel contractista estarà sotmesa al compliment dels requisits que 
+estableix l'article 215 LCSP . 
+ 
+Per a la celebració  de subcontractes per part del contractista serà necessari que aquest comuniqui a 
+l'òrgan de contractació, en tot cas, de forma anticipada i per escrit, la intenció de celebrar els 
+subcontractes, juntament amb la documentació que justifiqui l'aptitud del subcontractista per executar la 
+part de la prestació que es pretén subcontractar, i una declaració responsable del subcontractista de no 
+incórrer en prohibicions de contractar amb l'Administració. 
+ 
+3.2.3. Obligacions relatives a la gestió de permisos, llicències i autoritzacions 
+ 
+El contractista estarà obligat, llevat que l'òrgan de contractació decideixi encarregar-se directament i així 
+li ho faci saber de forma expressa, a gestionar els permisos, llicències i autoritzacions establertes en les 
+ordenances municipals i en les normes de qualsevol altre organisme públic o privat que siguin 
+necessàries per a l'inici, execució i lliurament del treball o subministrament, sol·licitant de l'Administració 
+els documents que per a això siguin necessaris. 
+ 
+3.2.4. Protecció ambiental 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P23 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+23 
+  
+El contractista haurà d’adoptar les pràctiques de treball que prioritzin procediments segurs, respectuosos 
+o menys perjudicials per a la salut de les persones i el medi ambient. 
+ 
+El contractista vetllarà per la reducció i minimització de residus i del consum de recursos (aigua, 
+electricitat, matèries primeres, etc.), adaptant el seu sistema de treball per a millorar la seva eficiència i 
+respectar el compliment de la legislació mediambiental, principalment en matèria de residus, emissions 
+i abocaments, preveient qualsevol tipus de molèstia a l’entorn. A més, haurà de col·laborar amb les 
+recomanacions i compromisos de la Diputació en aquesta matèria. 
+ 
+El contractista haurà de minimitzar, fins on sigui possible tècnica i econòmicament, l’emissió de sorolls i 
+vibracions en la realització d’activitats de l’objecte del contracte. En tot cas, haurà de poder acreditar el 
+compliment de la legislació vigent en aquest àmbit. 
+ 
+El contractista assumeix plenament la responsabilitat per les emissions, abocaments i residus generats 
+durant l’execució del contracte, o com a conseqüència d’accidents o incidents. Qualsevol possible cost 
+que es generi per aquesta raó a la Diputació li serà repercutit per tots els conceptes. 
+ 
+3.2.5. Obligacions de transparència 
+ 
+L’adjudicatari està obligat a subministrar a l’Administració, previ requeriment, tota la informació que sigui 
+necessària per al compliment de les obligacions sobre transparència. L’incompliment per l’adjudicatari 
+d’aquesta obligació serà sancionat d’acord amb la legislació sobre transparència. 
+ 
+L'adjudicatari està obligat al compliment de les obligacions pròpies en matèria de transparència que li 
+siguin aplicables. 
+ 
+3.2.6. Principis ètics i regles de conducta per licitadors i contractistes. 
+ 
+D’acord amb el  que estableixen els articles 55.2 i 3.5 de la Llei 19/2014, de 29 de desembre, de 
+transparència, els licitadors i els contractistes han d’adoptar una conducta èticament exemplar, abstenir-
+se de realitzar, fomentar, proposar o promoure qualsevol mena de pr àctica corrupta i posar en 
+coneixement dels òrgans competents qualsevol manifestació d’aquestes pràctiques que, al seu parer, 
+sigui present o pugui afectar el procediment o la relació contractual. Particularment s’abstindran de 
+realitzar qualsevol  acció que pugui vulnerar els principis d’igualtat d’oportunitats i de lliure concurrència. 
+ 
+Amb caràcter general, els licitadors i els contractistes, en l’exercici de la seva activitat, assumeixen les 
+obligacions següents: 
+ 
+− Observar els principis, les normes i el s cànons ètics propis de les activitats, els oficis i/o les 
+professions corresponents a les prestacions objectes dels contractes. 
+− No realitzar accions que posin en risc l’interès públic en l’àmbit del contracte o de les 
+prestacions a licitar. 
+− Denunciar les situacions irregulars que es puguin presentar en els processos de contractació 
+pública o durant l’execució dels contractes. 
+ 
+En particular, els licitadors i els contractistes assumeixen les obligacions següents: 
+ 
+− Comunicar immediatament a l’ò rgan de contractació les possibles situacions de conflicte 
+d’interessos. Constitueixen en tot cas situacions de conflicte d’interessos les contingudes  a 
+l’article 24 de la Directiva 2014/24/UE. 
+− No sol·licitar, directament o indirectament, que un càrrec o empleat públic influeixi en 
+l’adjudicació del contracte. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P24 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+24 
+  
+− No oferir ni facilitar a càrrecs o empleats públics avantatges per a ells mateixos o per a  terceres 
+persones amb la voluntat d’incidir en un procediment contractual. 
+− Respectar els principis de lliure mercat i de concurrència competitiva i abstenir -se de realitzar 
+conductes que tinguin per objecte o puguin produir l’efecte d’impedir, restringir o falsejar la 
+competència, com per exemple els comportaments col·lusoris o de competència fraudulenta 
+(ofertes de resguard, eliminació d’ofertes, assignació de mercats, rotació d’ofertes, etc).   
+− No utilitzar informació confidencial, coneguda mitjançant el contracte i/o durant la licitació,  per  
+obtenir, directament o indirectament, un avantatge o benefici. 
+− Col·laborar amb  l’òrgan de contractació en les actuacions que aquest realitzi per al seguiment  
+i/o l’avaluació del compliment del contracte, particularment facilitant la informació que li sigui 
+sol·licitada per a aquestes finalitats. 
+− Complir les obligacions de facilitar informació que la legislació de transparència i els contractes 
+del sector públic  imposen als adjudicataris en relació amb l’Administració o administracions de 
+referència, sens perjudici del compliment de les obligacions de transparència que els pertoquin 
+de forma directa per previsió legal. 
+− Denunciar els actes dels quals tingui coneixement i que puguin comportar una infracció de les 
+obligacions contingudes en aquesta clàusula. 
+ 
+3.2.7. Protecció de dades personals: 
+Compliment normatiu 
+ 
+L’adjudicatari en el desenvolupament de l'objecte del contracte té l’obligació de respectar la normativa 
+vigent en matèria de protecció de dades personals, principalment: 
+ 
+− Reglament general de protecció de dades (Reglament UE) 2016/679 del Parlament Europe u i 
+del Consell, de 27 d’abril de 2016 (En endavant RGPD) 
+− Llei orgànica 3/2018, de 5 de desembre, de protecció de dades 
+personals i garantia dels drets digitals (En endavant LOPDGDD) 
+ 
+Encarregat de tractament 
+ 
+En el cas que el desenvolupament de l’objecte del contracte suposi el tractament de dades de caràcter 
+personal, l’adjudicatari tindrà la consideració d’encarregat de tractament, i haurà de: 
+ 
+1. Tractar les dades personals únicament seguint instruccions documentades de la Diputació de 
+Tarragona (en endavant el responsable), fins i tot en relació amb les transferències de dades 
+personals a un tercer país o a una organització internacional, tret que hi estigui obligat en virtut 
+del dret de la Unió o dels estats membres al qual està subjecte l'encarregat. En aquest cas, 
+l'encarregat ha d’informar el responsable d'aquesta exigència legal prèvia al tractament, tret 
+que aquest dret ho prohibeixi per raons importants d'interès públic. 
+ 
+2. Garantir que les persones de la seva empresa que s’autoritzin per tractar dades  personals 
+s'han compromès a respectar-ne la confidencialitat. 
+ 
+3. Prendre totes les mesures necessàries, de conformitat amb l'article 32 RGPD 
+ 
+4. Assistir al responsable sempre que sigui possible, d’acord amb la naturalesa del tractament i 
+mitjançant les mesure s tècniques i organitzatives adequades, sempre que sigui possible, 
+perquè pugui complir amb l’obligació de respondre les sol·licituds que tinguin per objecte 
+l'exercici dels drets dels interessats establerts en el capítol III del RGPD. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P25 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+25 
+  
+5. Ajudar al responsable a garantir el compliment de les obligacions que estableixen els articles 
+32 a 36 del RGPD, tenint en compte la naturalesa del tractament i la informació a disposició de 
+l'encarregat. 
+ 
+6. A elecció del responsable, suprimir o retornar totes les dades personals, una vegada finalitzada 
+la prestació dels serveis de tractament, i ha de suprimir les còpies existents, tret que sigui 
+necessari conservar les dades personals en virtut del dret de la Unió o dels estats membres. 
+ 
+7. Ha de posar a disposició del responsable tota la informació necessària per demostrar que 
+compleix les obligacions que estableix aquesta clàusula. Així mateix, ha de permetre i contribuir 
+a la realització d’auditories, incloses inspeccions, per part del responsable o d’un altre auditor  
+autoritzat per aquest responsable. 
+ 
+8. Si considera que una instrucció del responsable infringeix el RGPD o altres disposicions en 
+matèria de protecció de dades de la Unió o dels estats membres, n’ha d’informar 
+immediatament el responsable. 
+ 
+9. L’adjudicatari ha de respectar les condicions establertes als apartats 2 i 4 de l’article 28 del 
+RGPD per recórrer a un subcontracte d’encarregat del tractament. 
+ 
+10. Al llarg de la vida del contracte, l’adjudicatari s’obliga a comunicar qualsevol canvi que es 
+produeixi en relació a la informació presentada en la seva declaració responsable en relació a 
+la ubicació dels servidors i des d’on es prestaran els serveis associats al servidors. 
+ 
+3.2.8. Ús del català 
+L’empresa contractista ha d’emprar el català en les seves relacions amb la  Diputació derivades de 
+l’execució de l’objecte d’aquest contracte. Així mateix, l’empresa contractista i, si escau, les empreses 
+subcontractistes han d’emprar, almenys, el català en els rètols, les publicacions, els avisos i en la resta 
+de comunicacions d e caràcter general que es derivin de l’execució de les prestacions objecte del 
+contracte. 
+ 
+L’empresa contractista ha de lliurar els treballs objecte d’aquest contracte, almenys, en català. 
+Específicament, l’empresa contractista ha de redactar en llengua catalana la documentació del projecte 
+i les llegendes dels plànols i documentació tècnica annexa, tant en paper com en suport digital, que 
+s’obtingui com a resultat de la realització dels treballs segons les determinacions del clausurat específic 
+del plec de prescripcions tècniques particulars. 
+ 
+Així mateix, l’empresa contractista assumeix l’obligació de destinar a l’execució del contracte els mitjans 
+i el personal que resultin adients per assegurar que es podran realitzar les prestacions objecte del servei 
+en català. A aquest efecte, l’empresa adjudicatària haurà d’adoptar les mesures de formació del seu 
+personal necessàries per garantir que el personal que, si escau, pugui relacionar-se amb el públic, tingui 
+un coneixement suficient de la llengua catalana pe r desenvolupar les tasques d’atenció, informació i 
+comunicació de manera fluida i adequada. 
+ 
+En tot cas, l’empresa contractista i, si escau, les empreses subcontractistes, queden subjectes en 
+l’execució del contracte a les obligacions derivades de la Llei 1/1998, de 7 de gener, de política lingüística 
+i de les disposicions que la desenvolupen.  
+ 
+ 
+3.3. Despeses i tributs 
+El  contractista  s’ha  de  fer  càrrec  de  qualsevol despesa que resulti d’aplicació segons les disposicions 
+vigents, en la forma i condicions que aquestes assenyalin. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P26 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+26 
+  
+Tant en les ofertes que formulin els licitadors com en les propostes d'adjudicació, s'entendran compresos, 
+a tots els efectes, els tributs de qualsevol índole que gravin els diversos conceptes, excepte l'Impost 
+sobre el Valor Afegit, que serà repercutit com a partida independent d'acord amb la legislació vigent. 
+ 
+En el cas de la divisió en lots de l'objecte del contracte, tots els adjudicataris intervinents en el mateix 
+estaran obligats al pagament dels tributs que els corresponguin en la forma assenyalada en el paràgraf 
+precedent tenint en compte les següents particularitats 
+ 
+3.4. Revisió de preus 
+Si procedís la revisió s'ha d'indicar en l'apartat Q del quadre-resum que recollirà la fórmula aplicable. 
+ 
+3.5. Cessió del contracte 
+Els drets i obligacions derivats del contracte podran ser objecte de cessió pel contractista a un tercer en 
+els termes de l'article 214 LCSP , quan així s'hagués establert en l'apartat V del quadre-resum i d'acord 
+amb les condicions addicionals que s'estableixin a l'Annex VIII. 
+ 
+4. EXECUCIÓ DEL CONTRACTE 
+4.1. Execució de la prestació. 
+El contracte s'executarà amb estricta subjecció a les clàusules estipulades en aquest Plec i en el Plec 
+de Prescripcions Tècniques aprovats per l'òrgan de contractació i d'acord amb les i nstruccions que, en 
+interpretació tècnica d'aquest donés al contractista l'òrgan de contractació o el responsable del contracte. 
+ 
+La valoració dels subministraments es realitzarà, d'acord amb el sistema de determinació de preus fixats 
+a l'apartat E del quadre-resum, en els venciments que s'haguessin establert en els plecs, i si aquest 
+fos de tracte successiu i no s'hagués disposat una altra cosa, es realitzarà mensualment. 
+ 
+Podran realitzar -se valoracions parcials per subministraments efectuats abans que  es produeixi el 
+lliurament parcial dels mateixos, sempre que es sol·liciti per part del contractista i siguin autoritzats per 
+l'òrgan de contractació. 
+ 
+Si el sistema de determinació del preu es realitza mitjançant preus unitaris, es podrà incrementar el 
+nombre d’unitats a subministrar fins el percentatge del 10 per cent del preu del contracte, sense que 
+sigui precís tramitar el corresponent expedient de modificació, sempre que s’hagi acreditat el 
+corresponent finançament a l’expedient originari del contracte. 
+ 
+4.2. Condicions especials d'execució del contracte 
+Les condicions especials d'execució es descriuran a l'Annex XIII i el seu incompliment tindrà les 
+conseqüències que en el mateix s'estableixin. Així mateix, es podran preveure a l'Annex XIV penalitats 
+per l'incompliment de les mateixes. 
+ 
+4.3. Responsable del contracte 
+L'òrgan de contractació designarà un responsable del contracte amb facultats de supervisió i capacitat 
+per a dictar instruccions sobre l'execució del contracte. 
+ 
+4.4. Condicions d’instal·lació i prestacions complementàries del subministrament 
+L’adjudicatari vindrà obligat a realitzar a càrrec seu tota mena d’operacions inherents a les instal·lacions 
+requerides pel subministrament, incloent els elements auxiliars necessaris que per  la seva escassa 
+entitat i dificultat de definició prèvia no figurin expressament en la definició d’aquell, llevat que al Plec de 
+Prescripcions Tècniques estableixi una altre cosa. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P27 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+27 
+  
+Si així s’estableix al Plec de Prescripcions Tècniques, l’adjudicatari por tarà a terme els cursos de 
+formació o altres prestacions complementàries que siguin necessàries per l’adequada utilització dels 
+bens subministrats. Tot això, sense cost algun per l’òrgan de contractació. 
+ 
+4.5. Programa de treball 
+Si la Diputació estima convenient exigir un Programa de Treball, aquest serà presentat per l'empresari 
+per a la seva aprovació per l'Administració al mateix temps que s'aprovin els documents de la solució 
+escollida, fixant-se els terminis parcials corresponents. 
+ 
+Cada vegada que es modifiquin les condicions contractuals, el contractista queda obligat a l'actualització 
+i posada al dia d'aquest Programa, seguint les instruccions que, a aquests efectes, rebi. 
+ 
+4.6. Avaluació de riscos professionals 
+El contractista en tot cas haurà de realitzar l a corresponent avaluació de riscos laborals i a més estarà 
+obligat a posar a disposició del contracte els recursos preventius adequats, d'acord amb l'article 22.bis 
+del Reial Decret 39/1997, de 17 de gener, pel qual s'aprova el Reglament de Serveis de Prevenció. 
+ 
+En la prevenció de riscos laborals també s’ha de considerar el compliment de les disposicions vigents 
+en matèria de riscos psico-socials. 
+ 
+En funció de les prestacions contractades, haurà d'adequar -se la coordinació d'activitats empresarials 
+que co rrespongui, d'acord amb el Reial Decret 171/2004, de 30 de gener, pel qual es desenvolupa 
+l'article 24 de la Llei 31/1995, de 8 de novembre, de Prevenció de Riscos Laborals. 
+ 
+4.7. Penalitats 
+4.7.1. Penalitats per demora 
+L'adjudicatari queda obligat al compliment del t ermini d'execució del contracte i dels terminis parcials 
+fixats per l'Administració. En cas de sobrepassar -se el termini establert o en el cas d'incompliment de 
+terminis parcials per causes imputables al contractista, s'estarà al que disposen els articles 193 i 195 
+LCSP . 
+ 
+Si atenent a les especials característiques del contracte es considera necessari per a la correcta 
+execució l'establiment de penalitats distintes a les esmentades en el paràgraf anterior, aquestes 
+s'especificaran a l'annex XIV del present plec. 
+ 
+Si l’empresa contractista incorregués en demora respecte del compliment dels terminis total o parcials, 
+per causes que li siguin imputables, l’Administració podrà optar, ateses les circumstàncies del cas, per 
+la resolució del contracte o per la imposició de les penalitats, en la forma i condicions establertes a 
+l'annex XIV del present Plec. 
+ 
+En la tramitació de l’expedient, es donarà audiència al contractista perquè pugui formular al·legacions, i 
+l’òrgan de contractació resoldrà. 
+ 
+L’import de la penalitat contractual es farà efectiu mitjançant la reducció de la base imposable de la 
+factura o factures relatives al contracte que siguin necessàries fins assolir dit import. Per assolir aquest 
+objectiu, el responsable del contracte pot e xigir al contractista, bé l’emissió d’una factura rectificada de 
+la part ja facturada del contracte per l’import de la penalitat o bé la reducció de la base imposable de 
+diverses factures posteriors pel concepte de penalitats contractuals fins assolir l’im port de les penalitats 
+imposades. 
+ 
+En aquesta actuació l’IVA és neutral ja que la reducció de l’import de la base imposable comportarà 
+automàticament l’ajustament de l’import de l’IVA.  
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P28 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+28 
+  
+4.7.2. Altres penalitats 
+ 
+El compliment defectuós de les prestacions objecte del contracte, l'incompliment dels compromisos 
+d'adscripció de mitjans, o de les condicions especials d'execució del contracte, o d'algun dels criteris 
+que van servir de base per a l'adjudicació de les ofertes, donarà lloc a la imposició de les penalitats 
+previstes en els articles 192 i 194 de la LCSP i/o  quan així s'indiqui a l'annex XIII d'aquest plec i en la 
+forma en ell prevista. 
+ 
+En la tramitació de l’expedient, es donarà audiència al contractista perquè pugui formular al·legacions, i 
+l’òrgan de contractació resoldrà. 
+ 
+ 
+4.8. Manteniment 
+Quan així s’estableixi en l'apartat N del quadre -resum l’adjudicatari realitzarà el manteniment dels 
+béns objecte de subministrament en les condicions que es recullen en el plec de Prescripcions 
+Tècniques. 
+ 
+En qualsevol cas, si l’objecte del contracte és la compra d’equips o sistemes per al tractament de la 
+informació, el manteniment inclourà les revisions preventives, reparacions d’avaries de les màquines o 
+dispositius de les mateixes, reposició de peces i substitució de l’equip avariat mitjançant altre de reserva 
+i actualització o adaptació de programes. 
+ 
+5. RECEPCIÓ I LIQUIDACIÓ 
+ 
+5.1. Recepció 
+El contractista haurà de lliurar els bens a subministrar dins el termini estipulat, efectuant -se pel 
+responsable del contracte un examen de la documentació presentada o de la prestació realitzada i 
+proposarà que es dugui a terme la recepció. 
+ 
+La recepció o conformitat es manifestarà en un acte formal i positiu dins el mes següent a la realització 
+de l'objecte del contracte o en el termini que s'estableixi en el Plec de Prescripcions Tècniques en funció 
+de les característiques del contracte. Així mateix, podran efectuar recepcions parcials sobre aquelles 
+parts del contracte susceptibles de ser utilitzades de forma independent. 
+ 
+En cas de contractes l’execució dels quals sigui de tracte successiu, la recepció es realitzarà a 
+l'acabament de la prestació contractada o al terme del termini contractual. 
+ 
+5.2. Termini  de garantia 
+ 
+El termini de garantia serà l'establert en l'apartat M del quadre -resum o, en el seu cas, l'ofertat per 
+l'adjudicatari. 
+ 
+El termini de garantia començarà a computar a partir de la finalització del contracte. 
+ 
+Si durant el termini de garantia s’acredita l’existèn cia de vicis o defectes en els béns subministrats, la 
+Diputació té dret a reclamar al contractista la reposició dels que siguin inadequats o la seva reparació si 
+és suficient. 
+ 
+Si l’òrgan de contractació estima, durant el termini de garantia, que els béns subministrats no són aptes 
+per al fi pretès, com a conseqüència dels vicis o defectes que s’hi han observat i que són imputables al 
+contractista i existeix la presumpció que la reposició o reparació dels béns no són suficients per 
+aconseguir aquell fi, abans d’expirar el termini esmentat, pot rebutjar els béns i de ixar-los a compte del 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P29 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+29 
+  
+contractista, i queda exempt de l’obligació de pagament, o té dret, si escau, a la recuperació del preu 
+satisfet. 
+ 
+Transcorregut aquest termini sense que l'Administració hagi formalitzat cap objecció, el contractista 
+quedarà rellevat de tota responsabilitat per raó de la prestació efectuada. 
+ 
+6. RESOLUCIÓ DEL CONTRACTE 
+Seran causa de resolució del contracte, a més de les legalment establertes, les que preveu l'Annex XVII 
+del present Plec. La resolució contractual es tramitarà d'acord amb el procediment detallat a l'article 109 
+i següents del RGLCAP en el termini de 8 mesos comptats des de la data d'incoació del procediment de 
+resolució. 
+ 
+Les causes i els efectes de resolució  del  contracte són les assenyalades  als articles 211 a 213, 306 
+i 307 de la LCSP .   
+ 
+Són causes de resolució del contracte també les assenyalades en aquest Plec, concretament:  
+ 
+ 
+▪ Incompliment del contractista de les seves obligacions laborals essencials (abonament 
+de salaris, incompliment de deure d’afiliació i alta dels treballadors i cotitzacions).  
+▪ L’incompliment de les obligacions del contractista en relació als principis ètics i regles de 
+conductes recollides en aquest Plec.  
+▪ L’incompliment  de  l’obligació  del contractista  de  guardar  secret  respecte  les  dades  o  
+antecedents  que  no  essent públics o notoris estiguin relacionats amb l’objecte del contracte. 
+▪ La infracció de les condicions establertes per a procedir a la subcontractació, així com la falta 
+d’acreditació d’aptitud del subcontractista. 
+▪ L'incompliment de les obligacions en matèria de protecció de dades personals recollides a la 
+normativa aplicable i en aquest plec. 
+En el supòsit d'UTE, quan alguna de les integrants es trobi compresa en el supòsit de l'article 211 a) i b) 
+LCSP , l'Administració estarà facultada per exigir el compliment de les obligacions contractuals a la resta 
+de les empreses que constitueixin la unió temporal o acordar la resolució del contracte. 
+ 
+L'incompliment dels compromisos d'adscripció de mitjans personals o materials a l'execució del 
+contracte recollits en l' Annex VII podrà ser causa de resolució del contracte quan així es det ermini 
+expressament en el dit Annex o donarà lloc, si escau, a la imposició de les penalitats que s'assenyalen 
+en l'Annex XIV. 
+ 
+7. PRERROGATIVES DE L’ADMINISTRACIÓ 
+L'òrgan de contractació ostenta la prerrogativa d'interpretar els contractes administratius, re soldre els 
+dubtes que ofereixin la seva conformitat, modificar -los per motius d'interès públic, declarar la 
+responsabilitat imputable al contractista a conseqüència de l'execució del contracte, suspendre 
+l'execució del contracte, acordar la seva resolució i determinació dels efectes d'aquesta. 
+ 
+Igualment, l'òrgan de contractació ostenta les facultats d'inspecció de les activitats desenvolupades pels 
+contractistes durant l'execució del contracte, en els termes i amb els límits establerts en aquesta Llei per 
+a cada tipus de contracte. En cap cas aquestes facultats d'inspecció podran implicar un dret general de 
+l'òrgan de contractació per a inspeccionar les instal·lacions, oficines i altres llocs en què el contractista 
+desenvolupi les seves activitats, excepte que aquests llocs i les seves tècniques de condicions siguin 
+determinants per al desenvolupament de les prestacions objecte del contracte. En aquest cas, l'òrgan 
+de contractació ha de justificar-lo de forma expressa i detallada en l'expedient administratiu. 
+ 
+Cada vegada que es modifiquin les condicions contractuals, el Contractista queda obligat a l'actualització 
+del Programa de Treball. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P30 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+30 
+  
+ 
+8. MODIFICACIONS 
+Un cop perfeccionat el contracte. L'òrgan de contractació només podrà introduir modificacions en el 
+mateix per raons d'interès públic, quan així es prevegi en l' apartat W del quadre resum  i en l'Annex  
+XVI o en els supòsits i amb els límits legalment previstos. Aquestes modificacions hauran de ser 
+acordades per l'òrgan de contractació prèvia tramitació d el procediment oportú, formalitzar -se en 
+document administratiu, i publicar-se en el perfil de contractant . 
+ 
+Cada vegada que es modifiquin les condicions contractuals, el contractista queda obligat a l'actualització 
+del Programa de Treball. 
+ 
+8.1. Modificacions previstes 
+Aquestes modificacions seran en tot cas obligatòries pel contractista. 
+ 
+El procediment per a acordar aquestes modificacions inclourà un tràmit d'audiència al contractista per 
+un termini de fins a 5 dies, així com la resta de tràmits que resultin preceptius. 
+ 
+En cas de preveure modificacions, l'Annex XVI ha d'especificar les circumstàncies, les condicions, abast 
+i els límits, indicant expressament el percentatge del preu d'adjudicació del contracte al que com a màxim 
+puguin afectar, així com el procediment a seguir. En cas de preveure diverses causes de modificació, 
+les circumstàncies, condicions, abast, límits i percentatge hauran de quedar referits a cadascuna d'elles. 
+ 
+En els contractes els quals l'empresari s'obligui a lliurar una pluralitat de bens de forma successiva i per 
+preu unitari, sense que el nombre total de lliuraments es defineixi amb exactitud al temps de celebrar 
+aquest, per estar subordinades les mateixes a les necessitats de l'Administració, en el cas que, dins de 
+la vigència del contracte, les necessitats reals fossin superiors a les estimades inicialment, s’haurà de 
+tramitar la corresponent modificació abans que s'esgoti el pressupost màxim inicialment aprovat, 
+reservant a tal fi el crèdit necessari per cobrir l'import màxim de les noves necessitats. 
+ 
+8.2. Modificacions no previstes 
+Només es poden introduir modificacions diferents de les que preveu l'apartat anterior per raons d'interès 
+públic, quan es justifiqui suficientment la concurrència d'algun o diversos dels supòsits taxats de l'article 
+205 LCSP . 
+ 
+En el contracte de subministraments en què la determinació del preu es realitzi mitjançant preus unitaris, 
+es podrà incrementar el nombre d'unitats a executar fins al percentatge del 10 per cent del preu del 
+contracte sens e que calgui tramitar el corresponent expedient de modificació, sempre que s'hagi 
+acreditat el corresponent finançament en l'expedient originari del contracte. 
+ 
+Aquestes modificacions seran obligatòries per als contractistes quan impliquin, aïllada o conju ntament, 
+una alteració en la seva quantia que no excedeixi del 20 per cent del preu inicial del contracte, IVA exclòs. 
+Quan, per raó del seu import, la modificació no sigui obligatòria per al contractista, aquesta modificació 
+exigirà la conformitat expressa del contractista. 
+ 
+9. RÈGIM DE RECURSOS CONTRA LA DOCUMENTACIÓ QUE REGEIX LA CONTRACTACIÓ 
+El present Plec de clàusules administratives, el plec de prescripcions tècniques que descrigui les 
+prestacions, així com la resta de documents contractuals que hagi de  regir la contractació, podran ser 
+impugnats mitjançant el recurs indicat en l'apartat Z del quadre – resum. 
+ 
+La interposició de recurs potestatiu de reposició contra els plecs que regeixen la licitació s'interposarà 
+davant la presidenta de la Diputació, en el termini d'un mes a comptar de la seva publicació al perfil de 
+contractant i la seva tramitació s'ajustarà al que disposen els articles 112 i següents de la Llei 39/2015. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P31 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+31 
+  
+Alternativament, al recurs de reposició, podrà interposar recurs contenciós administratiu davant el 
+Tribunal d'Instància de Tarragona, Secció contenciosa administrativa  en el termini de dos mesos a 
+comptar de la seva publicació en el Perfil de contractant 
+ 
+ 
+ 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P32 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+32 
+  
+ 
+ 
+ANNEX II: PRESSUPOST BASE DE LICITACIÓ I SISTEMA DE DETERMINACIÓ DEL PREU 
+Article 100.2 LCSP 
+ 
+ 
+ 
+PRESSUPOST BASE DE LICITACIÓ: 
+ 
+Pressupost base de licitació 
+(IVA exclòs) 
+Tipus d’IVA aplicable: 
+( 21 % ) 
+Import IVA 
+Pressupost base de licitació 
+(IVA inclòs) 
+57.600,00€ 12.096,00€ 69.696,00€ 
+ 
+ 
+SISTEMA DE DETERMINACIÓ DEL PREU: 
+ 
+La valoració econòmica s’ha realitzat tenint en compte els preus de mercat actuals, incloent -hi el cost 
+de les llicències del programari i del hosting necessari corresponent durant el període contractual. 
+ 
+Segons la tarifa publicada a la pàgina web de GLPI  (https://www.glpi-project.org/en/pricing/) el cost 
+d’aquesta llicència GLPI Network Standard és de 300 €/mes. 3.600 € anuals. 
+ 
+Per altra part el hosting suposa 4.800 € anuals. 
+ 
+La llicència de manteniment avançat representa 6.000 € anuals. 
+ 
+Tot això representa un total anual de 14.400,00€ (sense IVA). 
+ 
+Aquest pressupost base de licitació s’adequa als preus de mercat, de conformitat amb l’article 100.2 de 
+la Llei de Contractes del Sector Públic. 
+ 
+ 
+Concepte Cost anual (€) Durada 
+(anys) Import total (€) 
+Llicència GLPI Network Standard 3.600,00 4 14.400,00 
+Hosting 4.800,00 4 19.200,00 
+Llicència de manteniment avançat 6.000,00 4 24.000,00 
+Total 14.400,00 4 57.600,00 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P33 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+33 
+  
+ANNEX III: DECLARACIÓ RESPONSABLE DE COMPLIR AMB LES CONDICIONS ESTABLERTES 
+LEGALMENT PER CONTRACTAR AMB L’ADMINISTRACIÓ 
+ 
+....................................................................................., amb DNI núm. ......................... ., en 
+representació de l'empresa ............................. ......., de la qual actua en qualitat 
+de ..........................................., amb domicili a .........................................................................., i número 
+d’identificació fiscal  ...................................... 
+  
+DECLARO SOTA LA MEVA RESPONSABILITAT 
+ 
+1. Que el representant o societat que represento està facultada per establir un contracte amb el sector 
+públic, ja que compleix amb les condicions establertes legalment per a co ntractar amb l’Administració, 
+té capacitat d’obrar i no es troben en cap de les prohibicions per contractar, d’acord al que està regulat 
+al capítol II, Títol II del Llibre I de la Llei 9/2017, de 8 de novembre, de Contractes del Sector Públic, per 
+la qual es transposen a l'ordenament jurídic espanyol les Directives del Parlament Europeu i del Consell 
+2014/23 / UE i 2014/24 / UE, de 26 de febrer de 2014. 
+ 
+2. Que compleix tots els requisits de capacitat i solvència establerts per a aquest contracte. 
+ 
+3. Que està donat/da d’alta a l’epígraf de l’IAE corresponent a l’objecte del contracte i que està al corrent 
+de les obligacions tributàries i de la Seguretat Social, d’acord amb el que estableixen els articles 13 i 14 
+del Reglament general de la Llei de contractes de les Administracions Públiques, aprovat pel Reial decret 
+1098/2001, de 12 d’octubre, i que no té cap deute amb la Diputació de Tarragona. 
+ 
+4. Que dels òrgans de govern i administració d’aquesta empresa, no forma part cap de les persones a 
+qui es refereix la Llei 5/2006, de 10 d’abril, de regulació dels conflictes d’interessos dels membres del 
+Govern i dels d’alts càrrecs de l’Administració General de l’Estat. 
+Igualment, que ni aquesta empresa, ni cap dels membres dels òrgans de govern i administració, e stan 
+compresos en les causes d’incapacitat i incompatibilitat per contractar amb la Diputació de Tarragona. 
+ 
+5. Que compleix tots els requisits i obligacions que exigeix la normativa vigent pel que fa a l’obertura, la 
+instal·lació i el funcionament legal de l’empresa. 
+ 
+6. Que l’empresa a la qual represento 
+És una PIME1:    SI ( )  NO ( ) 
+Pertany al Tercer Sector2:  SI ( )  NO ( ) 
+ 
+7. Que l'empresa a la qual represento: 
+ 
+(  )  NO conforma grup empresarial. 
+ 
+(  )  SÍ conforma grup empresarial, segons allò previst en l’article 42 del Codi de Comerç. El Grup es 
+denomina: “..............................................” i el conformen les entitats 
+següents:................................... ............................. 
+ 
+1 Empreses que ocupen menys de 250 persones i amb un volum de negocis anual que no excedeix de 50 milions 
+d'euros o que el balanç general anual de les quals no excedeix de 43 milions d'euros. 
+ 
+2  Organitzacions de caràcter privat, sorgides de la in iciativa ciutadana o social, sota diferents modalitats, que 
+responen a criteris de solidaritat i de participació social, amb finalitats d'interès general i absència d'ànim de lucre, 
+que impulsen el reconeixement i l'exercici dels drets civils,  així com dels drets econòmics, socials o culturals de les 
+persones i grups que pateixen condicions de vulnerabilitat o que es troben en risc d' exclusió social. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P34 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+34 
+  
+ 
+8. Que l'empresa a la qual repres ento compleix les obligacions establertes per la normativa vigent en 
+matèria d'igualtat efectiva entre dones i homes, especialment les previstes a la Llei orgànica 3/2007, de 
+22 de març, per a la igualtat efectiva de dones i homes, modificada pel Reial dec ret llei 6/2019, d'1 de 
+març, així com al Reial decret 901/2020, de 13 d'octubre, pel qual es regulen els plans d'igualtat i el seu 
+registre. 
+(   ) SÍ, l'empresa disposa d'un Pla d'Igualtat vigent i inscrit en el registre laboral corresponent. 
+(   ) NO, l'empresa no està obligada a elaborar i implantar un Pla d'Igualtat, en no trobar-se en cap dels 
+supòsits legalment previstos que en determinen l'obligatorietat. 
+ 
+9.Que autoritzo a la Diputació de Tarragona a sol·licitar a la Agència Estatal d’Administració 
+Tributària (AEAT) i a la Tresoreria General de la Seguretat Social (TGSS) , les dades relatives al 
+compliment de les seves obligacions tributàries, també respecte els subcontractistes, i en 
+matèria de seguretat social, per tal de comprovar el compliment dels requisits establerts en la LCSP i 
+demés normativa de desenvolupament, per participar en el procediment de contractació administrativa 
+i durant la vigència del contracte de l’expedient núm.  8004330008-2026-0011604. 
+ 
+ 
+10. Que la persona de  contacte durant el tràmit de la licitació és el/la 
+Sr./Sra. .................................................... i que l’adreça de correu electrònic on realitzar les 
+comunicacions durant la tramitació és ........................................ 
+ 
+ 
+11. Que l’empresa a la qual represento té previst subcontractar les següents parts del contracte: 
+ 
+.................................................................... 
+ 
+previsiblement amb les següents empreses : 
+ 
+.....................................................................   
+ 
+12. Perquè es tingui en compte en el cas d’empat de proposicions, que l’empresa a la qual represento: 
+ 
+(  )  En el moment d’acreditar la solvència tècnica, té _____ %  de treballadors amb discapacitat integrats 
+en la plantilla. 
+ 
+(  )  Compleix mesures destinades a promoure la igualtat d’oportunitats entre dones i homes en el mercat 
+de treball establertes de conformitat amb el que preveu l’article 34 de la Llei orgànica 3/2007, de 22 de 
+març, per a la igualtat efectiva de dones i homes. 
+ 
+(  )  És una empresa dedicada específicament a la promoció i inserció regulades a les lleis 44/2007, de 
+13 de setembre, per a la regulació del règim de les empreses d’inserció, i 27/2002, de 20 de desembre, 
+sobre mesures legislatives per regular les empreses d’inserció sociolaboral. 
+ 
+(  )  És una entitat reconeguda com a organització de comerç just per al subministrament de productes 
+relacionats amb l’objecte del contracte. 
+ 
+ 
+I, perquè consti, a efectes de poder contractar amb la Diputació de Tarragona, signo aquesta declaració, 
+sota la meva responsabilitat. 
+ 
+ 
+ 
+Signatura electrònica 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P35 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+35 
+  
+ 
+ANNEX IV: DECLARACIÓ RESPONSABLE DE COMPLIR AMB LES CONDICIONS ESTABLERTES 
+LEGALMENT PER CONTRACTAR AMB L’ADMINISTRACIÓ PER UNIONS TEMPORALS 
+D'EMPRESA 
+ 
+....................................................................................., amb DNI núm. ......................... ., en 
+representació de l'empresa ...................................., amb domicili 
+a .........................................................................., i número d’identificació fiscal  ...................................... 
+i, 
+....................................................................................., amb DNI núm. ......................... ., en 
+representació de l'empresa ..................................., amb domicili 
+a ........................................................................., i número d’identificació fiscal ...................................... 
+ 
+ 
+ 
+DECLAREN SOTA LA SEVA RESPONSABILITAT 
+ 
+ 
+1. Que les empreses a les quals representen concorren a aquesta licitació presentant oferta conjunta 
+com a Unió Temporal d'Empreses, amb la següent participació de les empreses en la UTE: 
+...............................................     .......% 
+...............................................     .......% 
+ 
+2. Que en cas de resultar adjudicataris d'aquest contracte , assumeixen el compromís de constituir -se 
+formalment en unió temporal d'empreses. 
+ 
+3. Que les societats a les quals representen estan facultades per establir un contracte amb el sector 
+públic, ja que compleixen amb les condicions establertes legalment per a contractar amb l’Administració, 
+tenen capacitat d’obrar i no es troben en cap de les prohibicions per contractar, d’acord al que està 
+regulat al capítol II, Títol II del Llibre I, de la  Llei 9/2017, de 8 de novembre, de contractes del sector 
+públic . 
+ 
+4. Que compleixen tots els requisits de capacitat i solvència establerts en els plecs de clàusules 
+administratives particulars que regeixen aquest contracte. 
+ 
+5. Que estan donades d’alta a l’epígraf de l’IAE corresponent a l’objecte del contracte i que est an al 
+corrent de les obligacions tributàries i de la Seguretat Social, d’acord amb el que estableixen els articles 
+13 i 14 del Reglament general de la Llei de contractes de les Administracions Públiques, aprovat pel 
+Reial decret 1098/2001, de 12 d’octubre, i que no tenen cap deute amb la Diputació de Tarragona. 
+ 
+6. Que dels òrgans de govern i administració de les empreses, no forma part cap de les persones a qui 
+es refereix la Llei 13/2005, de 27 de desembre, del règim d’incompatibilitats dels alts càrrecs al servei 
+de la Generalitat, ni la Llei 5/2006, de 10 d’abril, de regulació dels conflictes d’interessos dels membres 
+del Govern i dels alts càrrecs de l’Administració General de l’Estat. 
+ 
+Igualment, que ni aquestes empreses, ni cap dels membres dels òrgans de govern i administració, estan 
+compresos en les causes d’incapacitat i incompatibilitat per contractar amb la Diputació de Tarragona. 
+ 
+7. Que compleixen tots els requisits i obligacions que exigeix la normativa vigent pel que fa a l’obertura, 
+la instal·lació i el funcionament legal de l’empresa. 
+ 
+8.  Que les empreses a les quals representen 
+ 
+EMPRESA ........... 
+Són PIMES3:    SI ( )  NO ( ) 
+Pertanyen al Tercer Sector4:   SI ( )  NO ( ) 
+ 
+3 Empreses que ocupen menys de 250 persones i amb un volum de negocis anual que no excedeix de 50 milions 
+d'euros o que el balanç general anual de les quals no excedeix de 43 milions d'euros. 
+ 
+4  Organitzacions de caràcter privat, sorgides de la iniciativa ciutadana o social, sota diferents modalitats, que 
+responen a criteris de solidaritat i de partici pació social, amb finalitats d'interès general i absència d'ànim de lucre, 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P36 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+36 
+  
+EMPRESA ........... 
+Són PIMES1    SI ( )  NO ( ) 
+Pertanyen al Tercer Sector2:   SI ( )  NO ( ) 
+ 
+9. Que les empreses a les quals representen, 
+ 
+EMPRESA ........... 
+(  )    NO conformen grup empresarial. 
+(  )  SÍ conformen grup empresarial, segons allò previst en l’article 42 del Codi de Comerç. El 
+Grup es denomina: “..............................................” i el conformen les entitats 
+següents:................................... ............................. 
+EMPRESA ........... 
+(  )  NO conformen grup empresarial. 
+(  )  SÍ conformen grup empresarial, segons allò previst en l’article 42 del Codi de Comerç. El 
+Grup es denomina: “..............................................” i el conformen les entitats 
+següents:................................... ............................. 
+ 
+10. Que les empreses a les quals representem compleixen les obligacions establertes per la normativa 
+vigent en matèria d'igualtat efectiva entre dones i homes, especialment les previstes a la Llei  orgànica 
+3/2007, de 22 de març, per a la igualtat efectiva de dones i homes, modificada pel Reial decret llei 6/2019, 
+d'1 de març, així com al Reial decret 901/2020, de 13 d'octubre, pel qual es regulen els plans d'igualtat 
+i el seu registre. 
+ 
+EMPRESA ........... 
+(   ) SÍ, l'empresa disposa d'un Pla d'Igualtat vigent i inscrit en el registre laboral corresponent. 
+(   ) NO, l'empresa no està obligada a elaborar i implantar un Pla d'Igualtat, en no trobar-se en cap dels 
+supòsits legalment previstos que en determinen l'obligatorietat. 
+ 
+EMPRESA ........... 
+(   ) SÍ, l'empresa disposa d'un Pla d'Igualtat vigent i inscrit en el registre laboral corresponent. 
+(   ) NO, l'empresa no està obligada a elaborar i implantar un Pla d'Igualtat, en no trobar-se en cap dels 
+supòsits legalment previstos que en determinen l'obligatorietat. 
+ 
+11. Que autoritzen a la Diputació de Tarragona a sol·licitar a la Agència Estatal d’Administració 
+Tributària (AEAT) i a la Tresoreria General de la Seguretat Social (TGSS) , les dades re latives al 
+compliment de les seves obligacions tributàries, també respecte els subcontractistes, i en 
+matèria de seguretat social, per tal de comprovar el compliment dels requisits establerts en la LCSP i 
+demés normativa de desenvolupament, per participar en el procediment de contractació administrativa 
+i durant la vigència del contracte de l’expedient núm.   8004330008-2026-0011604. 
+ 
+12. Que la persona de contacte durant el tràmit de la licitació és el/la 
+Sr./Sra. .................................................... i que l’adreça de correu electrònic on realitzar les 
+comunicacions durant la tramitació és ........................................ 
+ 
+13. Que les empreses a les quals representem tenen previst subcontract ar les següents parts del 
+contracte: 
+ 
+ 
+que impulsen el reconeixement i l'exercici dels drets civils,  així com dels drets econòmics, socials o culturals de les 
+persones i grups que pateixen condicions de vulnerabilitat o que es troben en risc d' exclusió social. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P37 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+37 
+  
+.................................................................... 
+ 
+previsiblement amb les següents empreses : 
+ 
+.....................................................................   
+ 
+14.  Perquè es tingui en compte  en el cas d’empat de proposicions, que  les empreses a les quals 
+representem: 
+ 
+(  )   En el moment d’acreditar la solvència tècnica, té _____ %  de treballadors amb discapacitat 
+integrats en la plantilla. 
+ 
+(  )   Compleix mesures destinades a promoure la ig ualtat d’oportunitats entre dones i homes en el 
+mercat de treball establertes de conformitat amb el que preveu l’article 34 de la Llei orgànica 
+3/2007, de 22 de març, per a la igualtat efectiva de dones i homes. 
+ 
+(  )   És una empresa dedicada específicament a la promoció i inserció regulades a les lleis 44/2007, 
+de 13 de setembre, per a la regulació del règim de les empreses d’inserció, i 27/2002, de 20 
+de desembre, sobre mesures legislatives per regular les empreses d’inserció sociolaboral. 
+ 
+(  )  És una entitat reconeguda com a organització de comerç just per al subministrament de 
+productes relacionats amb l’objecte del contracte. 
+ 
+ 
+I, perquè consti, a efectes de poder contractar amb la Diputació de Tarragona, signem aquesta 
+declaració, sota la nostra responsabilitat. 
+ 
+ 
+Signatures electròniques 
+ 
+ 
+ 
+ 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P38 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+38 
+  
+ 
+ 
+ANNEX V: DECLARACIÓ RESPONSABLE SOBRE PLENA VIGÈNCIA DE LES DADES INCLOSES 
+EN EL REGISTRE OFICIAL DE LICITADORS. 
+ 
+ 
+......................................................................................, amb DNI núm.........................., en nom propi, o 
+com a representant de l’empresa......................................................................., amb domic ili 
+a .............................................................................., i número d’identificació 
+fiscal ...................................... 
+ 
+ 
+DECLARO SOTA LA MEVA RESPONSABILITAT 
+ 
+Que les dades que consten en el Registre oficial de licitadors i empreses classificades de l’Estat/Registre 
+de Licitadors de la Generalitat de Catalunya són plenament vigents (en el supòsit que no sigui així, 
+indicar quines dades són vigents i quines no ho  són, aportant els documents de les dades no 
+vigents). 
+ 
+ 
+ 
+I, perquè consti, a efectes de poder contractar amb la Diputació de Tarragona, signo aquesta declaració, 
+sota la meva responsabilitat. 
+ 
+ 
+Signatura electrònica 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P39 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+39 
+  
+ 
+ANNEX VI: CAPACITAT I SOLVÈNCIA ECONÒMICA, FINANCERA, I TÈCNICA 
+ 
+1. CAPACITAT I HABILITACIÓ PROFESSIONAL 
+ 
+El/s contractista/es han de disposar de l’habilitació empresarial o professional que, si s’escau, sigui 
+exigible per dur a terme les prestacions que constitueixin l’objecte del contracte. 
+ 
+2. SOLVÈNCIA 
+Els licitadors hauran de comptar amb la solvència econòmica i financera i tècnica o  professional, mínima 
+per executar el contracte que es determina en els criteris de selecció marcats a continuació. No obstant, 
+l’acreditació documental dels requisits de solvència no serà exigible per tractar -se d’un procediment 
+obert simplificat abreujat,  d’acord amb el previst a l’article 159.6 LCSP 
+ 
+• SOLVÈNCIA ECONÒMICA I FINANCERA (ARTICLE 87 LCSP) 
+ 
+(X)  a) 
+Volum anual de negoci, o bé  volum anual de negoci a l’àmbit a què es refereixi el 
+contracte, referit al millor exercici dins dels tres últims disponibles en funció de les 
+dates de constitució o d’inici d’activitats de l’empresari i de presentació de les 
+ofertes. 
+ 
+Criteris de selecció: El licitador, referit a l'any de major volum de negocis dels tres últims 
+conclosos, haurà de poder acreditar almenys el següent import de volum anual de negocis: 
+21.600,00 € 
+ 
+S'acreditarà mitjançant: El volum anual de negocis s'acredi tarà per mitjà dels comptes 
+anuals aprovats i dipositats en el .registre mercantil o en el registre oficial que correspongui. 
+ 
+• SOLVÈNCIA TÈCNICA (ARTICLE 89 LCSP) 
+* En els contractes no subjectes a regulació harmonitzada, les empreses de nova creació acreditaran la 
+seva solvència tècnica amb altres mitjans previstos diferents del establerts a la lletra a) 
+ 
+(  X  ) a) 
+Relació dels subministraments principals efectuats de la mateixa naturalesa o similar 
+que els que constitueixen l’objecte del contracte en el curs de, com a màxim, els tres 
+últims anys 
+ 
+Criteris de selecció: L’import anual acumulat de subministraments de característiques sem-
+blants a les de l’objecte del contracte referit a l’any de major execució dels últims tres con-
+closos haurà de ser igual o superior a 10.080,00 €  
+ 
+S'acreditarà mitjançant: certificats expedits o visats per l'òrgan competent quan el destinatari 
+sigui un ens del sector públic. Quan el destinatari sigui un subjecte privat, mitjançant un 
+certificat expedit pel mateix o mitjançant declaració de l'empresari acompanyada dels 
+documents que acreditin la realització de la prestació. 
+ 
+1.- Acreditació del compliment de normes de gestió mediambiental i de qualitat, el licitador haurà 
+d'aportar els certificats següents (articles 93 i 94 LCSP): (   ) SI (  X ) NO 
+ 
+2.- Un mateix empresari podrà concórrer per completar la solvència de més d'u n licitador: ( X  ) SI (   ) 
+NO 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P40 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+40 
+  
+ANNEX IX: MODEL D’OFERTA  ECONÒMICA 
+ 
+......................................................... amb DNI núm. ........................... en nom5 .......................      
+amb CIF núm. i amb domicili fiscal a ............................................... assabentat de les condicions i 
+requisits que s'exigeixen per a l'adjudicació del contracte de  subministrament de la plataforma GLPI 
+per la Diputació de Tarragona (Exp. 8004330008-2026-0011604), em comprometo, a prendre al meu 
+càrrec l'execució del mateix, amb estricta subjecció als expressats requisits i condicions, per la 
+quantitat de6 ....................................................................... IVA inclòs, amb el següent desglossament: 
+ 
+Preu sense IVA € 
+Tipus IVA (…….%) € 
+Preu del contracte € 
+ 
+I ofereixo realitzar l’objecte del contracte amb les següents prestacions tècniques: 
+ 
+Disponibilitat de la plata-
+forma  
+Nivell Alt                (  ) Sí          (  )  No 
+Nivell Avançat       (  ) Sí          (  )  No 
+Nivell Excel·lent    (  ) Sí          (  )  No 
+Millores de manteniment 
+Ampliació de l’horari de manteniment base 
+ 
+(   ) Opció A     (   ) Opció B    (   ) Opció C 
+Minimització de l’efecte de les aturades de manteniment 
+ 
+(   ) Opció A     (  ) Opció B     (  ) Opció C 
+Millores en la política de còpies de seguretat 
+ 
+(   ) Opció A     (  ) Opció B     (  ) Opció C 
+Plugins addicionals submi-
+nistrats  
+Connexió de connexió remota integrada   (   ) Sí    (   )  No 
+Eines avançades   (   ) Opció A   (   ) Opció B    (   ) Opció C 
+Explotació de dades e inte-
+gració amb eines de la Di-
+putació 
+Millora de l’explotació de dades i analítica integrada 
+ 
+ (   )  Sí    (    )  No 
+Integració amb SITMUN   (   )Sí    (  )  No 
+Integració avançada i ac-
+cessibilitat en dispositius 
+mòbils 
+Sistema de notificacions en temps real   (  ) Sí    (   )  No 
+Gestió documental integrada a la mobilitat (   ) Sí    (  )  No 
+ 
+S’adjunta tota la documentació exigida i em comprometo a presentar la documentació que se’m pugui 
+requerir en el supòsit de presentar l’oferta més avantatjosa. 
+ 
+   Signatura electrònica 
+ 
+ 
+ 
+5 Indicar si l'oferta es realitza en nom propi o de l'empresa que representa 
+6 L’oferta econòmica es formularà en xifres i en lletres, prevalent  aquesta darrera en cas de discordança entre els 
+imports indicats. 
+ 
+En el supòsit que la quantitat del desglossament no coincideixi amb la quantitat a dalt indicada prevaldrà la del 
+desglossament. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P41 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+41 
+  
+ 
+ANNEX XII: CRITERIS D'ADJUDICACIÓ 
+ 
+ 
+ 
+CRITERIS D' ADJUDICACIÓ AUTOMÀTICS                                                                              
+ 
+ 
+1 - CRITERI: Oferta econòmica, fins a 20 punts 
+ 
+Les ofertes econòmiques superiors a l’import base de licitació estaran excloses. 
+ 
+L’oferta amb una baixa major sobre el l’import base de licitació tindrà la puntuació màxima (20 punts) 
+ 
+Tots els imports contemplats alhora d’obtenir la valoració econòmica, és consideraran SENSE IVA. 
+ 
+Pv = [1 − (Ov − Om
+IL ) × ( 1
+VP)] × P 
+ 
+On:  
+ 
+VP= 1 
+IL = 57.600,00 € 
+ 
+ 
+2 - CRITERI: Millores, fins a  80 punts 
+ 
+2.1.Millora de la disponibilitat de la plataforma ....... ........................................................ de 0 a 10 
+punts 
+ 
+Es puntuarà el compromís de l'empresa licitadora d'oferir un percentatge de disponibilitat mensual su-
+perior al mínim obligatori del 99,00%. L’assignació de punts el realitzarà de manera automàtica segons 
+el document oficial aportat: 
+ 
+− Nivell Alt (2 punts): S’aporta un document oficial del proveïdor de núvol on es demostra i 
+certifica una disponibilitat de la infraestructura d’entre el 99,01% i el 99,49%. 
+− Nivell Avançat (5 punts): S’aporta un document oficial del proveïdor de núvol on es de-
+mostra i certifica una disponibilitat de la infraestructura d’entre el 99,50% i el 99,74%. 
+− Nivell Excel·lent (10 punts): S’aporta un document oficial del proveïdor de núvol on es 
+demostra i certifica una disponibilitat de la infraestructura igual o superior al 99,75%. 
+ 
+2.2.Millores de mantenimen t .............................................. ............................................... de 0 a 15 
+punts 
+ 
+Es valoraran les millores que superin les prestacions mínimes del PPT fins a un màxim de 15 punts, a 
+raó de 5 punts per apartat. L’assignació de punts es realitzarà de manera automàtica segons el compro-
+mís adquirit pels licitadors a la seva declaració: 
+ 
+I. Ampliació de l’horari de manteniment base: màxim 5 punts 
+ 
+Es puntuarà l’extensió de la franja horària de l’atenció al client i suport tècnic, triant una de les 
+opcions següents (no acumulables): 
+ 
+- Opció A (2 punts): Ampliació del suport a les tardes de dilluns a dijous de 8.30h fins 
+a les 17.30h i els divendres de 08.30h a 15.00h de forma ininterrompuda. 
+- Opció B (3,5 punts): Ampliació del suport de dilluns a divendres (de 8.30h a 17.30h) 
+i matins de dissabte (de 09.00h a 14.00h). 
+- Opció C (5 punts): Suport ampliat de dilluns a divendres (de 08.00h a 20.00h) i dis-
+sabtes complets (de 9.00h a 18.00h). 
+ 
+II. Minimització de l’efecte de les aturades de manteniment: màxim 5 punts 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P42 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+42 
+  
+Es valorarà que les aturades per manteniment programat que provoquin la indisponiblitat tempo-
+ral de la plataforma es restringeixin a franges de menor impacte sobre l’horari laboral dels ajun-
+taments i Consells Comarcals, triant una de les opcions següents (no acumulables): 
+- Opció A (2 punts): Realitzar el manteniment a partir de les 17.00h i fins les 6.00h. 
+- Opció B (3,5 punts): Compromís de realitzar les aturades exclusivament de nit (de 20.00h a 
+6.00h) de dilluns a divendres o en dissabtes al matí (fins les 14.00h). 
+- Opció C (5 punts): Compromís de realitzar les aturades exclusivament durant el cap de set-
+mana (des de dissabte a les 14.00h fins diumenge a les 22.00h), garantint zero afectació en 
+dies laborables o dissabtes al matí. 
+ 
+III. Millores en la política de còpies de seguretat: màxim 5 punts 
+ 
+Es valorarà l’increment de la freqüència i les garanties de conservació de dades ( backups), triant 
+una de les opcions següents (no acumulables): 
+ 
+- Opció A (2 punts): Realitzar una còpia de seguretat completa al dia i establir una retenció 
+quinzenal (15 dies naturals). 
+- Opció B (3,5 punts): Realitzar dues (2) còpies de seguretat completes al dia (cada 12 
+hores) amb retenció mensual (30 dies). 
+- Opció C (5 punts): Realitzar dues (2) còpies completes al dia seguint el principi de l’ es-
+tàndard d’or (Regla 3-2-1) i augmentar la retenció de les dades fins als seixanta (60) dies 
+naturals. 
+Regla 3-2-1: 
+• 3 còpies de dades (l’original més dues còpies de seguretat) 
+• 2 suports diferents (per exemple: un disc local NAS o un altre servidor) 
+• 1 còpia fora de línia (al núvol o en una ubicació física diferent per protecció contra 
+incendis o ransomware) 
+ 
+2.3.Plugins addicionals subministrats ..................... ........................................................ de 0 a 30 
+punts 
+ 
+La inclusió de mòduls addicionals i capacitats d'Intel·ligència Artificial orientades a  optimitzar la gestió 
+del helpdesk, l'inventari i l'atenció als usuaris, obtindrà una puntuació (fins a un màxim de 30 punts), que 
+s'assignarà sumant els punts dels apartats següents als  quals el licitador es comprometi a la seva de-
+claració. 
+ 
+I. Connexió de connexió remota integrada: 10 punts 
+ 
+Es valorarà que l’empresa licitadora pugui implementar la integració d’un sistema de  control i 
+assistència remota dins del mateix entorn de GLPI (tipus plugin per als programaris de Remote 
+Management com AnyDesk, TeamViewer, RustDesk, Apache Guacamole o similars). 
+ 
+Una eina amb integració nativa avançada en l’ent orn GLPI que permeti obrir una  sessió d’es-
+criptori remot amb l’usuari final, sense necessitat de cap programa  específic de control remot 
+instal·lat a l’ordinador personal. Ha de permetre als tècnics  llançar la sessió de control remot 
+directament des de la fitxa del tiquet o de l’actiu inventariat. 
+ 
+II. Eines avançades 
+ 
+II.a) Automatització del helpdesk i tiquets: 10 punts 
+ 
+Es valorarà la inclusió de motors d’Intel·ligència Artificial per a la classificació i l’enrutament 
+automàtic de les incidències entrants. El sistema ha de ser capaç de llegir el text o correu de 
+l’usuari, categoritzar la incidència, assignar -li una prioritat inicial i adreçar-la al grup de suport 
+corresponent sense intervenció humana. 
+ 
+II. b) Assistent virtual i respostes intel·ligents: 5 punts 
+ 
+Es valorarà la implementació d’un assistent virtual interactiu (Chatbot) basat en IA generativa 
+o en models de llenguatge integrat a la interfície d’usuari o canals corporatius. 
+ 
+II. c) Manteniment predictiu d'actius i anàlisi de riscos: 5 punts 
+ 
+Es valorarà la inclusió d’un mòdul d’anàlisi de dades avançat aplicat a l’inventari tecnològic de 
+la plataforma. El sistema ha de creuar l’històric de tiquets amb els actius  per preveure quins 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P43 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+43 
+  
+servidors o equips tenen més risc de fallada a curt termini, així com generar alertes proactives 
+de substitució o revisions. 
+ 
+2.4.Explotació de dades i integració amb eines de Diputació....................................de 0 a 15 punts 
+ 
+I. Millora de l’explotació de dades i analítica integrada: 10 punts 
+ 
+II. Integració amb SITMUN: 5 punts 
+ 
+Es valorarà l’aportació d’una API o mecanisme d’integració per tal que el SITMUN, el sistema d’in-
+formació territorial municipal de Diputació de Tarragona, pugui reflectir la informació de l’inventari 
+del GLPI en les diverses capes, visualitzar-la i reflectir-la segons diferents paràmetres de consulta. 
+ 
+ 
+2.5.Integració avançada i accessibilitat en dispositius mòbils.................................de 0 a 10 punts 
+ 
+ 
+Es valorarà positivament que l'oferta inclogui mecanismes d'integració avançada per a mobilitat, com-
+plementaris a la interfície web (que tot i ser responsive no dota els dispositius d’algunes funcionalitats), 
+dissenyada per als tècnics de suport. 
+ 
+- Sistema de notificacions en temps real: 7 punts 
+ 
+L'adjudicatari haurà d'implementar un mòdul, connector o desenvolupament que enviï notificacions 
+(tipus push) als terminals dels  tècnics davant d'esdeveniments com alta de tiquets d'alta prioritat, 
+assignacions o canvis d'estat. 
+ 
+S'admetran sistemes basats en aplicacions mòbils natives o bé passarel·les d'integració directa 
+amb les eines de xat comunes (com per exemple Microsoft Teams, Slack, canals de Whatsapp, 
+Telegram o similars). 
+ 
+- Gestió documental integrada a la mobilitat …….. 3 punts 
+ 
+Es puntuarà la inclusió de mòduls o aplicacions complementàries que permetin als tècnics de camp 
+realitzar accions natives des del dispositiu mòbil, tals com: 
+ 
+o Captura fotogràfica des de la càmera i adjunt automàtic al tiquet 
+o Consulta i aportació de fitxers al gestor documental 
+o Consulta de manuals tècnics o documents de procediments i resolucions allotjats a la  
+base de coneixement 
+ 
+Nota: Totes les llicències d'ús de l'A PP de gestió i dels mòduls mòbils per als usuaris i tècnics 
+hauran d'estar incloses en el preu ofer t, garantint el seu correcte funcionament i l'actualització de 
+versions durant tota la vigència del contracte. 
+ 
+ 
+DOCUMENTACIÓ A PRESENTAR: 
+ 
+1. Proposta econòmica detallada. 
+2. Document acreditatiu del proveïdor del núvol on hi figuri el valor de percentatge de disponibilitat 
+del hosting i declaracions responsables corresponents a cada ítem a valorar. 
+ 
+PARÀMETRES PER DETERMINAR EL CARÀCTER ANORMALMENT BAIX DE L'OFERTA EN EL 
+SEU  CONJUNT: 
+ 
+La determinació de les ofertes que presentin uns valors anormalment baixos s’ha de dur a terme en 
+funció dels límits i els paràmetres objectius establerts a continuació. 
+• Si concorre una empresa licitadora, es considera que l’oferta és anormal si compleix els dos 
+criteris següents: 
+ 
+o Que l’oferta econòmica sigui un 25% més baixa que el pressupost de licitació. 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P44 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+44 
+  
+o Que la puntuació que li correspongui en la resta de criteris d’adjudicació diferents del 
+preu sigui superior al 80% de la puntuació total. 
+ 
+• Si concorren dues empreses licitadores, es considera oferta anormal la que compleixi el criteri 
+següent: 
+ 
+o Que la puntuació total que li correspongui en la suma de punts de tots els criteris 
+d’adjudicació sigui superior en més d’un 20% a la puntuació total més baixa. 
+ 
+• Si concorren tres o més empreses licitadores, es considera oferta anormal la que compleixi un 
+dels dos criteris següents: 
+ 
+o Quan no hi ha cap puntuació per sota del 90% de la mitjana aritmètica de totes les 
+puntuacions: que la puntuació de la oferta sigui superior en més d’un 10% a la mitjana 
+aritmètica de totes les puntuacions. 
+ 
+o Quan hi ha puntuacions per sota del 90% de la mitjana aritmètica de totes les 
+puntuacions: Que, un cop excloses les puntuacions inferiors al 90% de la mitjana 
+aritmètica de totes les puntuacions, la puntuació de la oferta sigui superior en més 
+d’un 10% a la mitjana aritmètica de les puntuacions que no han estat excloses. 
+ 
+ 
+CRITERIS ESPECÍFICS PER RESOLDRE ELS EMPATS DE LA PUNTUACIÓ FINAL: 
+ 
+En cas d'empat  en la puntuació obtinguda per les empreses licitadores després de l'avaluació dels 
+diferents criteris, la preferència en l'adjudicació serà per a la que presenti l'oferta més econòmica, i si 
+persisteix l'empat s’aplicaran el criteris socials següents (tindrà preferència en l’adjudicació del contracte, 
+aquest ordre): 
+ 
+1. La proposició presentada per aquelles empreses que, al venciment del termini de presentació 
+d’ofertes, tinguin en la seva plantilla un percentatge de treballadors amb discapacitat superior al que els 
+imposi la normativa. Si diverses empreses licitadores de les que hagin empatat quant a la proposició 
+més avantatjosa acrediten tenir relació laboral amb persones amb discapacitat en un percentatge 
+superior al que els imposi la normativa, tindrà preferència en l’adjudicació del contracte l’empresa 
+licitadora que disposi del percentatge més alt de treballadors fixos amb discapacitat en la seva plantilla. 
+ 
+2. La proposició presentada per les empreses d’inserció que regula la Llei 44/2007, de 13 de desembre, 
+per a la regulació del règim de les empreses d’inserció, que compleixin els requisits que estableix 
+aquesta normativa per tenir dita consideració. 
+ 
+3. La proposició presentada per empreses que, al venciment del termini de presentació d’ofertes, 
+incloguin mesures de caràcter social i laboral que afavoreixin la igualtat d’oportunitats entre dones i 
+homes. 
+ 
+4. La proposició d’entitats reconegudes com a organitzacions de comerç just per a l’adjudicació dels 
+contractes que tinguin com a objecte productes en els quals hi hagi alternativa de comerç just. 
+ 
+La documentació acreditativa dels criteris de desempat serà aportada pels licitadors en el 
+moment en què es produeixi l’empat, no amb caràcter previ. 
+ 
+Si persisteix l’empat, es resoldrà per sorteig. 
+ 
+Documentació acreditativa dels criteris de desempat: 
+ 
+- Acreditació del   %  de treballadors amb discapacitat integrats en la plantilla. 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P45 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+45 
+  
+- Acreditació del compliment mesures destinades a promoure la igualtat d’oportunitats entre dones i 
+homes en el mercat de treball establertes de conformitat amb el que preveu l’article 34 de la Llei orgànica 
+3/2007, de 22 de març, per a la igualtat efectiva de dones i homes. 
+ 
+- Certificat d’inscripció en un registre d’empreses dedicades específicament a la promoció i inserció 
+regulades a les lleis 44/2007, de 13 de setembre, per a la regulació del règim de les empreses d’inserció, 
+i 27/2002, de 20 de desembre, sobre mesures legislatives per regular les empreses d’inserció 
+sociolaboral. 
+ 
+- Certificació dels productes de comerç just. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P46 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+46 
+  
+ANNEX XIII: CONDICIONS ESPECIALS D'EXECUCIÓ DEL CONTRACTE 
+(article 202 LCSP) 
+ 
+ 
+ 
+Condicions especials d'execució del contracte d'acord amb l'article 202 LCSP . 
+ 
+• Social i/o ètic: Veure la clàusula 3.2 
+• Mediambientals: Veure la clàusula 3.2. 
+• Protecció de dades de caràcter personals: Veure la clàusula 3.2 
+ 
+ 
+L'incompliment de les mateixes tindrà la consideració de: 
+ 
+ ( x )  Causa de resolució del contracte. 
+ 
+ (   ) Infracció greu a l'efecte d'imposició de penalitats (les generals previstes a la LCSP) 
+ 
+ 
+( x  ) Altres : 
+ 
+- És requisit imprescindible que l’adjudicatari sigui com a mínim Silver Partner de GLPI. Haurà 
+d’aportar la certificació acreditativa corresponent.  
+ 
+- Així mateix, cal acreditar l’adequació a l’Esquema Nacional de Seguretat (ENS), aportant la 
+certificació de conformitat de Nivell ALT. 
+ 
+ 
+L'incompliment de les mateixes tindrà la consideració de: 
+ 
+ ( X ) Causa de resolució del contracte. 
+ 
+ (  )  Infracció greu a l'efecte d'imposició de penalitats (les generals previstes a la LCSP) 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P47 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+47 
+  
+ 
+ 
+ 
+ANNEX XV: OBLIGACIONS ESSENCIALS DEL CONTRACTE 
+ 
+ 
+ 
+Es consideren obligacions essencials del contracte: 
+ 
+ 
+(   )  Compromís d'adscripció de mitjans (article 76.2 LCSP) 
+ 
+ 
+( X )  Condicions especials d'execució del contracte (article 202 LCSP) 
+ 
+ 
+( X )  Criteris d'adjudicació de les ofertes (article 122.3 LCSP) 
+ 
+ 
+( X )  Compliment del règim de pagaments als subcontra ctistes o subministradors establert 
+(article 217.1 LCSP) 
+ 
+ 
+( X )  En general, les contemplades al Plec de clàusules administratives particulars, al Plec de 
+prescripcions tècniques i a la memòria justificativa d’aquest contracte. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P48 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+48 
+  
+ 
+ 
+ANNEX XVI: MODIFICACIONS CONTRACTUALS PREVISTES 
+ 
+ 
+ 
+El contracte es podrà modificar per l’aparició de noves necessitats de la Diputació de Tarragona que es 
+puguin detectar durant l’execució del contracte, sempre que aquestes impliquin un augment del nombre 
+de llicències o de plugins necessaris. 
+ 
+Les eventuals modificacions, no podran excedir el 4% del pressupost base de licitació, i vindran donades 
+exclusivament per una o més de les circumstàncies següents: 
+ 
+a) Aparició de noves necessitats que impliquin incrementar el nombre de llicències a subministrar 
+per sobre dels previstos en aquesta licitació 
+b) Requeriment de nous plugins o funcionalitats 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P49 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+49 
+  
+ANNEX XVII: CAUSES ESPECÍFIQUES DE RESOLUCIÓ CONTRACTUAL 
+ 
+ 
+ 
+ 
+Són causes de resolució del contracte: 
+ 
+- La manca de pagament dels salaris dels treballadors. 
+- L’incompliment de les obligacions laborals, de seguretat social i de seguretat i salut en el treball. 
+- L'incompliment de les obligacions en matèria de protecció de dades personals recollides a la 
+normativa aplicable i en aquest plec. 
+- L’incompliment de qualsevol obligació essencial del contracte 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P50 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+50 
+  
+ 
+ 
+ANNEX XVIII: DECISIÓ DE NO ADJUDICAR O NO FORMALITZAR EL CONTRACTE I 
+DESISTIMENT DEL PROCEDIMENT D’ADJUDICACIÓ 
+ 
+ 
+ 
+En el cas que de conformitat amb el disposat en l’article 152 LCSP , l’òrgan de contractació decidís, per 
+motius d’interès públic, no adjudicar o celebrar el contracte o desistís del procediment, amb anterioritat 
+a l’adjudicació, la Diputació compensarà als candidats o licitadors per les despeses en què haguessin 
+incorregut, prèvia justificació detallada i acreditada dels mateixos, fins un màxim de 150€. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P51 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+51 
+  
+ 
+ANNEX XIX: COMPOSICIÓ DE LA UNITAT TÈCNICA 
+ 
+- El Sr. Josep Espasa Canadell, tècnic de la secció de Tecnologia Municipal de l’Àrea d’Innovació 
+i Tecnologia i el Sr. Koldo Ayerdi Muñoz, com a suplent. 
+- La Sra. Marisa Isaac Juárez, cap de servei de Contractació i Expropiacions , la Sra. Concepción 
+Fernández-Montes Catalina o la Sra. Elisabeth Cabré Solé, tècniques de Contractació, com a 
+suplents. 
+- Una tècnica de la Unitat de Contractació  i Expropiacions 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P52 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+52 
+  
+ 
+ 
+ANNEX XX: CLÀUSULA INFORMATIVA DE PROTECCIÓ DE DADES DE CARÀCTER PERSONAL 
+En relació al tractament de les dades de caràcter personal portat a terme per la Diputació de Tarragona 
+en l'activitat contractual, s'informa del següent: 
+ 
+ 
+Tractament de dades: Contractació 
+Responsable del tractament : Diputació de Tarragona, Passeig de Sant Antoni, núm. 100, 43003, 
+Tarragona Telèfon 977 296 600/  Seu electrònica: https://seuelectronica.dipta.cat Delegat de protecció 
+de dades: Passeig de Sant Antoni, núm. 100.- 43003, Tarragona Telèfon 977 296603  Adreça electrònica: 
+DPD@dipta.cat 
+Finalitat del tractament:  Gestió administrativa de la contractació públ ica d’obres, serveis i 
+subministraments 
+Legitimació del tractament: Llei 9/2017, de 8 de novembre, de contractes del sector públic 
+Procedència dades: De la persona interessada o del representant legal 
+Destinataris dades: Registres de contractes i de licitadors, Sindicatura de Comptes, jutjats i publicacions 
+en Perfil del contractant i  Portal de Transparència 
+Termini de conservació de les dades : De conformitat amb el Calendari de conservació i eliminació 
+documental de la Diputació de Tarragona 
+Drets de les persones interessades : La persona interessada té dret a sol·licitar al responsable del 
+tractament  l’accés a les seves dades personals, la rectificació o supressió, la limitació i l’oposició al 
+tractament, i en el seu cas, la portabilitat de les dades, dirigint-se a l’adreça abans assenyalada 
+Dret a presentar reclamació: Es pot formular reclamació davant l’autoritat de control corresponent, com 
+l’Autoritat Catalana de Protecció de dades APDCAT 
+Obligatorietat: Per aquest tractament la persona interessada està obligada a facilitar les dades atès que 
+en cas contrari no es podria donar compliment a la finalitat corresponent 
+Decisions automatitzades: No existeixen decisions automatitzades en aquest tractament 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56
+
+--- P53 ---
+Exp. núm.  8004330008-2026-0011604 
+ 
+53 
+  
+ 
+ 
+ 
+ANNEX XXI: DECLARACIÓ RESPONSABLE PEL COMPLIMENT DE LA NORMATIVA DE 
+PROTECCIÓ DE DADES PERSONALS 
+ 
+......................................................................................, amb DNI núm..........................., en nom propi, o 
+com a representant de l’e mpresa o UTE ..............................................................., amb domicili 
+a .........................................................................., i número d’identificació fiscal ...................................... 
+ 
+ 
+DECLARO SOTA LA MEVA RESPONSABILITAT 
+ 
+1. Estar obligat al compliment de la normativa nacional i europea en matèria de protecció de dades 
+personals, amb l'advertiment que aquesta obligació és una condició essencial de l'execució del 
+contracte i causa específica de resolució del contracte. 
+ 
+2. Que d’acord amb l’article 28.1 del RGPD ofereixo garanties suficients per aplicar les  mesures de 
+seguretat, tècniques i organitzaves apropiades, mitjançant el compliment d'almenys un dels 
+requeriments següents : 
+ 
+(  )   Compliment les mateixes mesures de seguretat que la Diputació de Tarragona aplica a les dades 
+tractades en el desenvolupament del contracte 
+(   ) Adhesió als codis de conducta previstos a l’article 40 del RGPD. 
+(   )   Possessió de la certificació prevista a l’article 42 del RGPD 
+ 
+ 
+3. La ubicació dels servidors que tractaran aquestes dades es troben ubicats a _________________  
+ 
+4. Els serveis associats a aquests es troben ubicats a ____________________ 
+ 
+5. Així mateix, em comprometo a comunicar qualsevol canvi en relació a la present declaració. 
+ 
+ 
+I, perquè consti, a efectes de poder contractar amb la Diputació de Tarragona, signo aquesta declaració, 
+sota la meva responsabilitat, 
+ 
+ 
+ 
+Signatura electrònica 
+ 
+Aquest document és una còpia autèntica del document electrònic original custodiat per Diputació de Tarragona. Podeu verificar la seva autenticitat a
+través del servei de validació de la Seu Electrònica de l'Ens amb el CVE B8C8470E0DD8477390C33FE57A7A62B9 i data d'emissió 24/11/2026 a les 12:15:17
+SIGNAT ELECTRÒNICAMENT PER:
+Maria Eugenia Lopez Astigarraga - DNI ** (SIG) el dia 11/11/2026 a les 12:53:04 i Maria Luisa Isaac Juarez ** (TCAT) el dia 11/11/2026 a les 15:41:56

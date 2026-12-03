@@ -1,0 +1,1240 @@
+--- P1 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+1
+Sección de Contratación
+Referencia del contrato 2026000129/SERV/HAC
+Número de expediente 136/2026/TRAM
+Tipo de contrato Servicios
+Procedimiento de contratación Abierto Simplificado Abreviado
+Objeto del contrato Servicio de mantenimiento del sistema de firma electrónica biométrica 
+y de control de presencia
+PLIEGO DE CLÁUSULAS ADMINISTRATIVAS PARTICULARES
+QUE RIGE EL PROCEDIMIENTO 
+ABIERTO SIMPLIFICADO ABREVIADO (art. 159.6 LCSP)
+PARA CONTRATAR EL SERVICIO DE MANTENIMIENTO DE LOS 
+SISTEMAS DE FIRMA BIOMÉTRICA Y CONTROL DE PRESENCIA
+ÍNDICE
+A) ASPECTOS GENERALES DEL CONTRATO ..................................................3
+1. OBJETO........................................................................................................................................3
+2. ÓRGANO DE CONTRATACIÓN..................................................................................................4
+3. PRESUPUESTO BASE DE LICITACIÓN, VALOR ESTIMADO Y PRECIO DEL CONTRATO......4
+4. APLICACIÓN PRESUPUESTARIA...............................................................................................5
+5. DURACIÓN...................................................................................................................................5
+6. RÉGIMEN JURÍDICO DEL CONTRATO.......................................................................................5
+7. RECURSOS Y ÓRGANOS COMPETENTES EN CASO DE IMPUGNACIÓN...............................6
+B) ADJUDICACIÓN Y FORMALIZACIÓN DEL CONTRATO..............................6
+8. PROCEDIMIENTO........................................................................................................................6
+9. LICITACIÓN ELECTRÓNICA........................................................................................................7
+10. CAPACIDAD Y SOLVENCIA DE LOS CONTRATISTAS..........................................................7
+11. CRITERIOS DE ADJUDICACIÓN.............................................................................................8
+
+--- P2 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+2
+Sección de Contratación
+12. PRESENTACIÓN DE PROPOSICIONES..................................................................................9
+13. CONTENIDO DE LAS PROPOSICIONES...............................................................................10
+14. UNIDAD TÉCNICA.................................................................................................................10
+15. DOCUMENTACIÓN A PRESENTAR POR EL LICITADOR DE LA MEJOR OFERTA.............11
+16. FORMALIZACIÓN DEL CONTRATO.....................................................................................13
+17. CONFIDENCIALIDAD............................................................................................................13
+C) EJECUCIÓN Y EXTINCIÓN DEL CONTRATO .............................................14
+18. PRERROGATIVAS..................................................................................................................14
+19. RESPONSABLE DEL CONTRATO.........................................................................................14
+20. ABONOS AL CONTRATISTA. RÉGIMEN DE PAGOS...........................................................15
+21. REVISIÓN DE PRECIOS.........................................................................................................15
+22. MODIFICACIÓN DEL CONTRATO........................................................................................15
+23. CESIÓN DEL CONTRATO Y SUBCONTRATACIÓN.............................................................15
+24. OBLIGACIONES DEL CONTRATISTA. FACULTADES DEL AYUNTAMIENTO...................15
+25. CONSECUENCIAS DEL INCUMPLIMIENTO. PENALIDADES.............................................19
+26. CUMPLIMIENTO DEL CONTRATO. RECEPCIÓN.................................................................20
+27. RESOLUCIÓN DEL CONTRATO............................................................................................20
+28. PLAZO DE GARANTÍA..........................................................................................................20
+29. LIQUIDACIÓN........................................................................................................................20
+30. RÉGIMEN DE PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL.................................20
+31. RÉGIMEN DE SEGURIDAD DE LA INFORMACIÓN.............................................................22
+MODELO DE PROPOSICIÓN............................................................................................................23
+Anexo I – DECLARACIÓN RESPONSABLE......................................................................................24
+Anexo II - ACUERDO DE ENCARGADO DE TRATAMIENTO DE DATOS PERSONALES..............26
+
+--- P3 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+3
+Sección de Contratación
+ 
+Referencia del contrato 2026000129/SERV/HAC
+Número de expediente 136/2026/TRAM
+Tipo de contrato Servicios
+Procedimiento de contratación Abierto Simplificado Abreviado
+Objeto del contrato Servicio de mantenimiento del sistema de firma electrónica biométrica 
+y de control de presencia
+PLIEGO DE CLÁUSULAS ADMINISTRATIVAS PARTICULARES
+QUE RIGE EL PROCEDIMIENTO 
+ABIERTO SIMPLIFICADO ABREVIADO (art. 159.6 LCSP)
+PARA CONTRATAR EL SERVICIO DE MANTENIMIENTO DE LOS 
+SISTEMAS DE FIRMA BIOMÉTRICA Y CONTROL DE PRESENCIA
+A) ASPECTOS GENERALES DEL CONTRATO
+1. OBJETO
+El objeto del presente contrato es la prestación del servicio de mantenimiento, soporte 
+técnico y actualización de los sistemas de firma electrónica biométrica y de control de 
+presencia del Ayuntamiento de Burgos, y de acuerdo a los requisitos, términos y alcance 
+que se detallan en el Pliego de Prescripciones Técnicas (PPT) y en este Pliego.
+ 
+•División por lotes: El contrato se estructura en dos lotes: 
+Lote 1 Mantenimiento del sistema de firma electrónica 
+biométrica VIDsigner (Validated ID)
+Lote 2 Mantenimiento de la aplicación de control de presencia 
+Evalos 8 (Primion-Digitek)
+•CPV: 
+Lote 1 72500000 Servicios informáticos
+72200000 Servicios de programación de software y 
+consultoríaLote 2
+72267000 Servicios de mantenimiento y reparación 
+de software
+•No se admiten variantes. 
+
+--- P4 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+4
+Sección de Contratación
+•La necesidad de este contrato se justifica en el informe de 28 de septiembre de 
+2026 del Jefe de la Sección de Tecnologías de la Información y Comunicaciones.
+2. ÓRGANO DE CONTRATACIÓN 
+El órgano competente para la adopción de este acuerdo es el Concejal Delegado de 
+Modernización Administrativa y Digitalización, de conformidad con lo dispuesto en la 
+Disposición Adicional Segunda de la Ley 9/2017, de 8 de noviembre, de Contratos del 
+Sector Público (LCSP), y a los acuerdos de delegación de competencias de la Junta de 
+Gobierno Local de 26 de junio y 13 de julio de 2023, modificados por los acuerdos de 28 de 
+noviembre y 19 de diciembre de 2024, y de 20 de marzo de 2025, y publicado su refundido 
+en el Boletín Oficial de la Provincia de Burgos nº 94, el día 20 de mayo de 2025.
+3. PRESUPUESTO BASE DE LICITACIÓN, VALOR ESTIMADO Y PRECIO DEL 
+CONTRATO
+A)El presupuesto base de licitación como límite máximo del gasto que se 
+compromete el Ayuntamiento para los tres años inicialmente previstos de contrato se 
+asciende a 30.942,00 Euros (IVA incluido). 
+Importe IVA excluido 21 % IVA Importe IVA incluido
+25.200,00 €             5.292,00 €                                    30.492,00 €                                    
+El presupuesto se ha calculado a partir de los precios oficiales accediendo mediante 
+consultas a los canales oficiales de distribución, y que corresponden en todos sus 
+componentes a costes directos conforme al siguiente desglose por lotes:
+Lote Importe
+(sin IVA) IVA Importe
+(con IVA)
+Importe 3 años
+(con IVA)
+1 3.975,00 €/año 834,75 €/año 4.809,75 €/año 14.429,25 €
+2 4.425,00 €/año 929,25 €/año 5.354,25 €/año 16.062,75 €
+---- 8.400,00 €/año 1.764,00 €/año 10.164,00 €/año 30.492,00 €
+B)El valor estimado del contrato asciende a 42.000,00 euros (IVA no incluido). Para 
+el cálculo del mismo se han tenido en cuenta los importes anuales reseñados en el 
+apartado anterior. 
+Importe de la licitación – 3 años (IVA excluido) 25.200,00 €
+Prórrogas – máx. 2 años (IVA excluido) – 8.400,00 €/año 16.800,00 €
+Total Valor Estimado 42.000,00 €
+
+--- P5 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+5
+Sección de Contratación
+C)El precio del contrato, que será siempre cierto y se expresará en euros, es el que 
+resulte de la adjudicación del mismo, e incluirá como partida independiente el Impuesto 
+sobre el Valor Añadido.
+4. APLICACIÓN PRESUPUESTARIA 
+Las obligaciones derivadas del presente contrato se reconocerán con cargo a la aplicación 
+presupuestaria 01/926/2279910 (2026) del Presupuesto General del Ayuntamiento de 
+Burgos, conforme a la propuesta de contracción de gastos de 8 de octubre de 2026, de 
+Intervención General. 
+5. DURACIÓN
+El contrato tendrá una duración de tres (3) años, a contar en ambos lotes en la fecha que 
+se disponga en la adjudicación del contrato. En ambos lotes se contempla la posibilidad de 
+prórroga anual hasta un máximo dos (2) años, en los términos que dispone el artículo 29.2 
+de la LCSP.
+6. RÉGIMEN JURÍDICO DEL CONTRATO
+El contrato que se adjudique al amparo del presente pliego tendrá naturaleza 
+administrativa, y se regirá por las siguientes normas: 
+- Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se 
+transponen al ordenamiento jurídico español las Directivas del Parlamento 
+Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014 
+(LCSP).
+- Reglamento General de la Ley de Contratos de las Administraciones Públicas, 
+aprobado por Real Decreto 1098/2001, de 12 de octubre, en lo que no se 
+oponga a la Ley de Contratos del Sector Público.
+- Real Decreto 817/2009, de 8 de mayo, por el que se desarrolla parcialmente la 
+Ley 30/2007, de 30 de octubre del Sector Público.
+- Ley Orgánica 3/2018, de 5 de diciembre, de Protección de datos personales y 
+garantía de Derechos digitales, así como el Reglamento (UE) 2016/679 del 
+Parlamento Europeo y del Consejo.
+Además del presente pliego tendrán carácter contractual los siguientes documentos: 
+-El Pliego de Prescripciones Técnicas (PPT).
+-La proposición de la adjudicataria.
+
+--- P6 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+6
+Sección de Contratación
+Este Pliego de Cláusulas Administrativas Particulares prevalecerá respecto al resto de los 
+documentos contractuales en caso de discrepancia entre ellos en las cuestiones que no 
+sean estrictamente técnicas. El desconocimiento de cualquiera de los documentos 
+contractuales o de las instrucciones o normas de toda Índole aprobadas por la 
+Administración que puedan ser de aplicación en la ejecución de lo pactado, no eximirá al 
+contratista de su obligación de cumplimiento.
+7. RECURSOS Y ÓRGANOS COMPETENTES EN CASO DE IMPUGNACIÓN
+De conformidad con el artículo 44 de la LCSP los actos y decisiones de este contrato no son 
+susceptibles de recurso especial en materia de contratación.
+Las cuestiones que puedan plantearse durante la licitación y ejecución del contrato serán 
+resueltas por el órgano de contratación. Los acuerdos adoptados pondrán fin a la vía 
+administrativa, pudiendo los interesados interponer en el plazo de dos meses, contado 
+desde el día siguiente a su notificación, recurso contencioso-administrativo ante el 
+Juzgado de lo Contencioso Administrativo de Burgos, de conformidad con lo dispuesto en 
+el artículo 46 de la Ley 29/1998, de 13 de julio, Reguladora de la Jurisdicción Contencioso 
+Administrativa. 
+Con carácter potestativo y previo, podrán formular recurso de reposición ante el mismo 
+órgano que ha dictado la resolución en el plazo de un mes contado a partir del día 
+siguiente a aquél en que tenga lugar su notificación, de conformidad con los artículos 123 
+y 124 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las 
+Administraciones Públicas, todo ello sin perjuicio de otras acciones que estimen 
+procedentes.
+B) ADJUDICACIÓN Y FORMALIZACIÓN DEL CONTRATO
+8. PROCEDIMIENTO
+La adjudicación de este contrato se realizará mediante procedimiento abierto 
+simplificado abreviado, regulado en el artículo 159.6 de la Ley 9/2017, de 8 de 
+noviembre, de Contratos del Sector Público (LCSP). 
+De conformidad con lo estipulado en el artículo 22 de la LCSP, el presente expediente de 
+contratación NO está sujeto a regulación armonizada.
+
+--- P7 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+7
+Sección de Contratación
+9. LICITACIÓN ELECTRÓNICA
+A) La presente licitación se tramitará con carácter exclusivamente electrónico de 
+conformidad con la disposición adicional decimoquinta de la LCSP, por lo que la 
+presentación de las ofertas y la práctica de las notificaciones y comunicaciones del 
+procedimiento de adjudicación se realizarán por medios electrónicos, así como las que 
+deriven de la posterior ejecución del contrato.
+En cumplimiento de esta obligación, los licitadores deberán designar en la Plataforma de 
+Contratación del Sector Público (PLACSP) una dirección de correo electrónico registrada 
+en la misma, que deberán mantener actualizada durante toda la vigencia del contrato. Por 
+ello, cualquier modificación de esta dirección de correo electrónico deberá ponerse en 
+conocimiento del órgano de contratación mediante escrito firmado por el apoderado de la 
+entidad y presentado a través del Registro electrónico del Ayuntamiento, e indicando el 
+número de expediente de contratación al que corresponde. Cualquier modificación de 
+esta dirección que no se notifique por este medio no habilitará para dejar constancia del 
+cambio en el expediente de contratación.
+Las notificaciones y comunicaciones se practicarán por comparecencia electrónica a través 
+de la Plataforma de Contratación del Sector Público ( https://contrataciondelestado.es) o, 
+en su caso, a través del buzón de notificaciones electrónicas de la sede electrónica del 
+Ayuntamiento de Burgos (https://sede.aytoburgos.es/).
+B) La información relativa a la licitación y al presente contrato que vaya a ser publicada a 
+través del perfil de contratante podrá ser consultada en la siguiente dirección electrónica 
+https://www.aytoburgos.es/perfil-de-contratante en el apartado del órgano de 
+contratación competente en esta licitación.
+El plazo para proporcionar información adicional y complementaria a los pliegos y 
+demás documentación de la licitación que se solicite por los interesados en el 
+procedimiento será el previsto en el artículo 138.2 de la LCSP, siempre que se presente al 
+menos tres días naturales antes de la finalización de plazo de presentación de 
+proposiciones. El mismo plazo se establece para solicitar aclaraciones durante la licitación, 
+las cuales únicamente serán respondidas a través de la Plataforma de Contratación del 
+Sector Público. Estas respuestas tendrán carácter vinculante.
+10.CAPACIDAD Y SOLVENCIA DE LOS CONTRATISTAS
+Para tomar parte en el procedimiento, las personas naturales o jurídicas, españolas o 
+extranjeras, deberán cumplir los siguientes requisitos:
+
+--- P8 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+8
+Sección de Contratación
+1. Tener personalidad jurídica y plena capacidad jurídica y de obrar.
+2. Las personas jurídicas deben tener en su objeto social, fines o ámbito de actividad 
+que englobe las prestaciones objeto de este contrato.
+3. No estar incurso en ninguna de las prohibiciones de contratar enumeradas en el 
+artículo 71 de la LCSP.
+4. Estar en posesión de las siguientes condiciones mínimas de solvencia: 
+a)La solvencia financiera y económica que se exige al licitador es el 
+volumen anual de negocios referido al mejor ejercicio dentro de los tres 
+últimos años disponibles alcance un importe igual o superior al menos 
+una vez el valor anual medio del contrato (Lote nº 1: 3.975 €; Lote nº 2: 
+4.425 €). 
+b)La solvencia técnica o profesional que se exige al licitador consiste en 
+que dentro de los principales servicios efectuados en los tres últimos años 
+de igual o similar naturaleza a los que constituyen a cada uno de los lotes 
+objeto del contrato, el importe anual acumulado en el año de mayor 
+ejecución será igual o superior al 70 por ciento de la anualidad media del 
+contrato (Lote nº 1: 2.782,50 €; Lote nº 2: 3.097,50 €).
+De acuerdo con el artículo 159.6 b) LCSP se exime a los licitadores de la acreditación de su 
+solvencia, sin perjuicio de la facultad del órgano de contratación de requerir antes de la 
+adjudicación del contrato los documentos justificativos cuando existan dudas razonables 
+sobre la fiabilidad de la declaración o sea necesario para el desarrollo del procedimiento.
+11.CRITERIOS DE ADJUDICACIÓN
+En este contrato las prestaciones están perfectamente definidas técnicamente y no resulta 
+posible variar los plazos de entrega, ni introducir modificaciones de ninguna clase en el 
+contrato, siendo el precio el único factor determinante en la adjudicación, por lo que 
+únicamente se utilizará este criterio con la utilización de la siguiente fórmula:
+-Criterio de cuantificación automática: Hasta 100 puntos.
+      *  Proposición económica: Hasta 100 puntos. Se valorará en ambos lotes por la 
+siguiente fórmula en función del precio por anualidad:
+ 
+Pi = Pmax (Ofx/Ofi)
+Siendo:   Pi: puntuación de la oferta a valorar
+           Pmax: puntuación máxima del criterio (100 puntos)
+            Ofx: mayor porcentaje de baja que no incurra en temeridad
+            Ofi: porcentaje de baja de la oferta a valorar
+
+--- P9 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+9
+Sección de Contratación
+Para la consideración de que una oferta incurre en presunta anormalidad o 
+desproporción se aplicarán los criterios objetivos del artículo 85 del Reglamento 
+General de la Ley de Contratos de las Administraciones Públicas, aprobado por Real 
+Decreto 1098/2001, de 12 de octubre. En este caso, se tramitará el procedimiento 
+previsto en el artículo 149.4 de la LCSP.
+ 
+12.PRESENTACIÓN DE PROPOSICIONES
+El plazo de presentación de proposiciones finalizará a las 23;59 horas del décimo (10) día 
+hábil a contar desde el siguiente al que aparezca publicado el anuncio en la Plataforma de 
+Contratación del Sector Público.
+Sólo se admitirán las proposiciones de los licitadores que estén inscritos en el Registro 
+Oficial de Licitadores y Empresas Clasificadas del Sector Público (ROLECE), en la fecha 
+final de presentación de ofertas, de conformidad con el artículo 159.4 a) de la LCSP, o, en 
+su defecto, acreditación de haber presentado antes de dicha fecha la solicitud de 
+inscripción en el ROLECE con la documentación preceptiva.
+El acceso a la plataforma PLACSP se realizará a través de la siguiente dirección electrónica: 
+https://contrataciondelestado.es mediante certificado electrónico. Los requisitos 
+funcionales y técnicos para su utilización, así como la descripción del proceso de 
+presentación electrónica de ofertas, se detallan en las Guías de Ayuda para Empresas 
+puestas a disposición de los licitadores en la citada Plataforma: 
+https://contrataciondelestado.es/wps/portal/guiasInfo. En la citada guía se documenta 
+cómo el licitador debe preparar y enviar la documentación que compone las ofertas 
+mediante la “Herramienta de Preparación y Presentación de Ofertas” que se pone a su 
+disposición y que se arrancará automáticamente en su equipo local siguiendo las 
+instrucciones que figuran en la guía de referencia.
+A estos efectos, es requisito ser usuario registrado de la Plataforma de Contratación del 
+Sector Público y rellenar tanto los datos básicos como los datos adicionales (Ver Guía de 
+Utilización de la Plataforma de Contratación del Sector Público para Empresas- Guía del 
+Operador Económico), disponible en el anterior enlace, sin perjuicio de lo señalado en la 
+disposición transitoria tercera de la LCSP.
+En el presente procedimiento de licitación no se admitirán aquellas ofertas que no sean 
+presentadas a través de los medios descritos, sin que puedan presentarse a través del 
+Registro electrónico del Ayuntamiento.
+En el caso de que cualquiera de los documentos de una oferta no pueda visualizarse 
+correctamente, se permitirá que, en un plazo máximo de 24 horas desde que se le 
+notifique dicha circunstancia, el licitador presente en formato digital, el documento 
+
+--- P10 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+10
+Sección de Contratación
+incluido en el fichero erróneo. El documento presentado posteriormente no podrá sufrir 
+ninguna modificación respecto al original incluido en la oferta. Si el órgano de 
+contratación comprueba que el documento ha sufrido modificaciones, la oferta del 
+licitador no será tenida en cuenta.
+Los pliegos y demás documentación complementaria se pondrán a disposición de los 
+licitadores en el perfil del contratante del órgano de contratación 
+(https://contrataciondelestado.es) garantizando así, el acceso a los mismos por medios 
+electrónicos.
+Las proposiciones deberán ajustarse a lo previsto en este pliego de cláusulas 
+administrativas particulares, y su presentación supone la aceptación incondicionada por el 
+empresario del contenido de la totalidad de dichas cláusulas o condiciones, sin salvedad ni 
+reserva alguna, así como de declaración responsable de que reúne todas y cada una de las 
+condiciones para contratar.
+13.CONTENIDO DE LAS PROPOSICIONES
+Las proposiciones constarán de un (1) archivo electrónico único (A) firmado 
+electrónicamente por el licitador o persona que legalmente lo represente. 
+Toda la documentación deberá estar redactada en castellano, sin enmiendas, tachaduras, 
+ni contradicciones internas, y se presentará en formato electrónico.
+•ARCHIVO ELECTRÓNICO ÚNICO (A): El licitador en este archivo incluirá:
+a) Declaración responsable en la que hará constar que cumple TODAS las 
+condiciones establecidas legalmente para contratar con el Ayuntamiento de Burgos, 
+de conformidad con el Anexo I del presente pliego, todo ello, en virtud de lo 
+dispuesto en el artículo 159.4 c) de la LCSP.
+b) Oferta económica siguiendo el Modelo de Proposición que consta al final del 
+presente pliego. 
+14.UNIDAD TÉCNICA
+La valoración de las ofertas se realizará por el órgano de contratación asistido por una 
+Unidad Técnica integrada por personal de la Sección de Contratación, asesorados por 
+técnicos de la Sección de Tecnologías de la Información y Comunicaciones.
+
+--- P11 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+11
+Sección de Contratación
+15.DOCUMENTACIÓN A PRESENTAR POR EL LICITADOR DE LA MEJOR OFERTA
+Una vez que se conozca la mejor oferta, la unidad administrativa tramitadora del órgano 
+de contratación requerirá a este licitador para que presente, en el plazo de siete días 
+hábiles, a contar desde el siguiente a aquel en que hubiera recibido la comunicación, la 
+siguiente documentación:
+1) Certificado de estar inscrito en el Registro Oficial de Licitadores y Empresas 
+Clasificadas del Estado (ROLECE), o en el Registro Oficial de la correspondiente 
+Comunidad Autónoma, o haber presentado la solicitud de inscripción en alguno de 
+estos registros con fecha anterior a la fecha final de presentación de ofertas.
+2) Documento Nacional de Identidad del firmante de la proposición, y, en su caso, 
+poder notarial que acredite la representación de la persona jurídica.
+3)Certificados de estar al corriente de sus obligaciones tributarias y con la 
+Seguridad Social.
+4)En su caso, último recibo del Impuesto de Actividades Económicas cuando se 
+ejerzan actividades sujetas al impuesto.
+ 
+Si se autoriza expresamente por el licitador en las autorizaciones de consulta de la 
+Plataforma de Contratación del Sector Público, la unidad tramitadora del 
+Ayuntamiento podrá verificar directamente las siguientes circunstancias si los medios 
+técnicos están habilitados: inscripción en el ROLECE; la identificación de los datos de 
+identidad del representante (DNI); si la adjudicataria está al corriente de sus 
+obligaciones tributarias tanto con la Agencia Estatal de Administración Tributaria como 
+con esta Administración Local; así como si se encuentra al día en el pago con la 
+Tesorería General de la Seguridad Social. En caso de que no se autorice, deberá 
+presentar los correspondientes certificados.
+5)Si varias empresas acuden a la licitación constituyendo una unión temporal, cada 
+uno de los empresarios que la componen, deberán aportar los documentos 
+acreditativos de su personalidad, capacidad de obrar y demás exigidos en el 
+presente Pliego. En el escrito de proposición indicarán los nombres y circunstancias 
+de los empresarios que la suscriban, la participación de cada uno de ellos en la 
+unión, y la persona o entidad que durante la vigencia del contrato ha de ostentar la 
+representación de todos ellos frente a la Administración; si la unión se compone de 
+empresas españolas y extranjeras ésta ha de ser española.
+Si el contrato se adjudicara a la unión temporal deberá acreditar la constitución de 
+la misma, en Escritura pública, en el plazo máximo de un mes a contar desde la 
+
+--- P12 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+12
+Sección de Contratación
+notificación del acuerdo de adjudicación. Dichos empresarios quedarán 
+solidariamente obligados ante la Administración. La falta de documentación 
+completa de cualquiera de las empresas agrupadas o de algunos de los restantes 
+requisitos dará lugar a la desestimación de la agrupación y de los miembros que la 
+integran como licitadores.
+6)Los licitadores no deberán estar incursos en ninguna de las causas de prohibición 
+de contratar establecidas en el artículo 71 de la LCSP en la fecha de conclusión de 
+presentación de las proposiciones cuando se aplique el procedimiento abierto. Para 
+acreditar tal circunstancia deberán aportar una declaración responsable de no estar 
+incursos en ninguna de las causas de prohibición de contratar establecidas en 
+dicho artículo 71 de la LCSP.
+Si la empresa cuenta con 50 o más trabajadores, deberá acreditar que al menos el 2 
+por ciento de sus empleados son trabajadores con discapacidad, de conformidad 
+con el artículo 42 del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el 
+que se aprueba el texto refundido de la Ley General de derechos de las personas 
+con discapacidad y de su inclusión social; y también se acreditará que se cuenta con 
+un plan de igualdad conforme a lo dispuesto en el artículo 45 de la Ley Orgánica 
+3/2007, de 22 de marzo, para la igualdad de mujeres y hombres. En caso de que no 
+supere ese número de trabajadores se indicará expresamente en la declaración 
+responsable que debe aportar al presentar la oferta.
+7)Documento que acredite que la empresa está certificada en el Esquema Nacional 
+de Seguridad (ENS), a fin de garantizar que la solución propuesta cumple las 
+medidas de seguridad del Real Decreto 311/2022, de 3 de mayo, por el que se 
+regula el Esquema Nacional de Seguridad, como se indica en la cláusula 30 de este 
+pliego. La certificación a aportar debe ser emitida por la entidad certificadora, 
+siendo la siguiente según el lote:
+Lote nº 1: categoría ALTA
+Lote nº 2: categoría MEDIA o superior
+8)Acuerdo de encargado de tratamiento de datos personales, cuyo modelo se 
+incluye en este pliego como Anexo II.
+9)En su caso, relación de subencargados autorizados (10.1) y/o, declaración de 
+ubicación del tratamiento (10.2), de acuerdo a los modelos de la prescripción 10ª 
+del Pliego de Prescripciones Técnicas -Anexo III-.
+
+--- P13 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+13
+Sección de Contratación
+Una vez presentada la documentación, se realizará su comprobación, y el órgano de 
+contratación adjudicará el contrato, se notificándose a los licitadores interesados y 
+publicándose en el perfil de contratante.
+16.FORMALIZACIÓN DEL CONTRATO
+La formalización del contrato se realizará mediante la firma por el contratista de la 
+resolución de adjudicación. En ningún caso podrá iniciarse la ejecución del contrato sin su 
+previa formalización. La formalización deberá efectuarse no más tarde de los quince días 
+hábiles siguientes a aquél en que se realice la notificación de la adjudicación a los 
+licitadores.
+La formalización del contrato se publicará en el perfil de contratante del órgano de 
+contratación.
+17.CONFIDENCIALIDAD 
+A) El órgano de contratación, así como sus unidades administrativas dependientes, no 
+podrán divulgar la información facilitada por los licitadores que éstos hayan designado 
+como confidencial en el momento de presentar su oferta y que tenga carácter de secreto 
+técnico o comercial o pueda ser utilizada para falsear la competencia.
+Para que tenga efecto esta obligación, la condición de confidencialidad deberá 
+reflejarse claramente en el documento que así se califique (sobreimpresa, al margen o 
+de cualquier otra forma claramente identificable), señalando además los motivos que 
+justifican tal condición. 
+La información que los licitadores hayan considerado confidencial deberá presentarse de 
+forma individualizada en un archivo o documento electrónico diferenciado del resto y 
+haciendo constar en su nombre la palabra confidencial, de forma que pueda asegurarse su 
+confidencialidad en el sistema.
+La confidencialidad no podrá extenderse a todo el contenido de la oferta. Únicamente 
+podrá extenderse a documentos, o partes de los mismos, que tengan difusión restringida, 
+y en ningún caso documentos que sean públicamente accesibles, ni a las partes esenciales 
+de la oferta, respetándose en todo caso lo dispuesto en la Ley Orgánica 3/2018, de 5 de 
+diciembre, de protección de datos personales y garantía de los derechos digitales.
+No se considerarán confidenciales documentos que no hayan sido expresamente 
+calificados como tales por los licitadores con arreglo a los requisitos expuestos, no estando 
+el órgano de contratación obligado a recabar el parecer del licitador antes de divulgar tales 
+documentos. 
+
+--- P14 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+14
+Sección de Contratación
+B) El contratista se comprometerá a mantener en secreto todos los datos e informaciones 
+facilitados por el Ayuntamiento de Burgos y que sean concernientes a la prestación objeto 
+de este pliego de contratación. El adjudicatario, así como todas las personas que 
+intervengan en cualquier fase de la prestación del servicio contratado (ejecución del 
+contrato) estarán sujetos al deber de confidencialidad al que se refieren los artículos 5.1 f) 
+del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo de 27 de abril de 
+2016 relativo a la protección de las personas físicas en lo que respecta al tratamiento de 
+datos personales (en adelante, RGPD) y artículo 5 de la Ley Orgánica 3/2018, de 5 de 
+diciembre, de Protección de Datos Personales y garantía de los derechos digitales. Este 
+deber de confidencialidad se mantendrá durante un plazo de cinco años desde el 
+conocimiento de esa información. Esta obligación general será complementaria de los 
+deberes de secreto profesional de conformidad con su normativa aplicable.
+En particular, será considerada como información confidencial todo el conocimiento o 
+saber hacer resultante de la ejecución de los servicios contratados, debiendo el 
+adjudicatario mantener dicha información en reserva y secreto y no revelarla de ninguna 
+forma, en todo o en parte, a ninguna persona física o jurídica que no sea parte del 
+contrato. El Ayuntamiento de Burgos, no podrá divulgar la información facilitada por los 
+licitadores que estos hayan designado como confidencial en el momento de presentar su 
+oferta. El carácter de confidencial afecta, entre otros, a los secretos técnicos o comerciales, 
+a los aspectos confidenciales de las ofertas y a cualesquiera otras informaciones cuyo 
+contenido pueda ser utilizado para falsear la competencia, ya sea en ese procedimiento de 
+licitación o en otros posteriores (artículo 133 LCSP).
+C) EJECUCIÓN Y EXTINCIÓN DEL CONTRATO
+18.PRERROGATIVAS
+Dentro de los límites y con sujeción a los requisitos y efectos señalados en el artículo 190 
+de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, el órgano de 
+contratación competente ostenta la prerrogativa de interpretar los contratos 
+administrativos, resolver las dudas que ofrezca su cumplimiento, modificarlos por razones 
+de interés público, acordar su resolución y determinar los efectos de ésta.
+19.RESPONSABLE DEL CONTRATO
+El responsable del contrato será el Jefe de la Sección de Tecnologías de la Información y 
+Comunicaciones. Al responsable del contrato le corresponde supervisar su ejecución y 
+adoptar las decisiones y dictar las instrucciones necesarias con el fin de asegurar la 
+correcta realización de la prestación pactada. Esta designación podrá modificarse por 
+
+--- P15 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+15
+Sección de Contratación
+resolución del órgano de contratación. 
+La unidad encargada del seguimiento y ejecución ordinaria del contrato será la Sección de 
+Tecnologías de la Información y Comunicaciones.
+20.ABONOS AL CONTRATISTA. RÉGIMEN DE PAGOS
+El pago del servicio se efectuará mediante abonos mensuales según las prestaciones 
+realizadas, previa presentación de factura debidamente conformada.
+Conforme a la Disposición Adicional Trigésima Segunda de la LCSP, el contratista tendrá la 
+obligación de presentar la factura que haya expedido por los servicios prestados en el 
+correspondiente registro administrativo a efectos de su remisión a la unidad encargada de 
+la tramitación de la misma. La factura deberá cumplir los requisitos establecidos 
+legamente y deberá hacer constar en la misma los siguientes códigos DIR3:
+Oficina Contable (OC) Intervención General – Contabilidad GE0003029
+Órgano Gestor (OG) Área Economía-Hacienda-Contratación-Patrimonio GE0003030
+Unidad Tramitadora (UT) Comunicaciones internas  - Informática GE0003042
+21.REVISIÓN DE PRECIOS
+No procede la revisión de precios de conformidad con el art. 103 de la Ley 9/2017, de 8 de 
+noviembre, de Contratos del Sector Público (LCSP).
+22.MODIFICACIÓN DEL CONTRATO
+No hay modificaciones contractuales previstas, por lo que, en su caso, las modificaciones 
+no previstas atenderán a los requisitos dispuestos en el artículo 205 de la LCSP.
+23.CESIÓN DEL CONTRATO Y SUBCONTRATACIÓN
+La cesión a un tercero de las obligaciones y derechos dimanantes del contrato se ajustará 
+al cumplimiento de los requisitos recogidos en el artículo 214 de la LCSP. La 
+subcontratación se concretará en los términos del artículo 215 de la LCSP.
+ 
+24.OBLIGACIONES DEL CONTRATISTA. FACULTADES DEL AYUNTAMIENTO
+Además de las obligaciones generales derivadas del régimen jurídico del presente 
+contrato, son obligaciones específicas del contratista las siguientes:
+
+--- P16 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+16
+Sección de Contratación
+a) El contrato se ejecutará con estricta sujeción a las estipulaciones y obligaciones 
+contenidas en este Pliego y en el Pliego de Prescripciones Técnicas.
+b) Durante el desarrollo del contrato y hasta que se cumpla el plazo de garantía, el 
+contratista es responsable de los defectos que en el mismo puedan advertirse.
+c) Son de cuenta del contratista el pago de tributos, y cualquier otro que se 
+produzca incluso en los casos en que esté reconocido su derecho a la 
+repercusión. 
+d) El contratista contará con el personal y material necesario para satisfacer las 
+exigencias especificadas en los pliegos, así como de aquel que tenga que 
+contratar o adquirir como consecuencia de la dinámica funcional y operativa de 
+la prestación del contrato. En ningún caso el personal tendrá ninguna relación 
+laboral con el Ayuntamiento de Burgos, dependiendo exclusivamente del 
+contratista, quien responderá de cuantas obligaciones se derivan de su carácter 
+de empleador.
+e) El contratista será responsable de la calidad de la prestación realizada, así como 
+de las consecuencias que se deduzca para la Administración o para terceros de 
+las omisiones, errores, métodos inadecuados o conclusiones incorrectas en la 
+ejecución del contrato.
+f) El contratista deberá cumplir con las obligaciones aplicables en materia 
+medioambiental, social o laboral establecidas en el derecho de la Unión 
+Europea, el derecho nacional, los convenios colectivos aplicables o las 
+disposiciones de derecho internacional que vinculen al Estado.
+g) El adjudicatario no podrá introducir o ejecutar modificaciones en las 
+prestaciones incluidas en el contrato sin la debida aprobación por el 
+Ayuntamiento de dicha modificación y del presupuesto que resulte de ella. El 
+contratista tampoco podrá efectuar ninguna prestación que supere por su 
+cuantía el presupuesto fijado, no habiendo lugar a indemnización alguna, ni se 
+abonará el exceso al adjudicatario.
+h) Todos los gastos necesarios para la completa ejecución del contrato, incluidos 
+los de entrega y transporte, son de cargo del contratista desde el momento de 
+la adjudicación, además de cualesquiera otros nacidos del contrato o de la 
+participación en la licitación.
+i) El contratista viene obligado bajo su responsabilidad a cumplir lo dispuesto por 
+la legislación vigente respecto de los salarios mínimos, previsión y Seguridad 
+Social y demás Leyes especiales, así como a cumplir con las condiciones 
+
+--- P17 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+17
+Sección de Contratación
+salariales de los trabajadores conforme al convenio colectivo sectorial de 
+aplicación. El Ayuntamiento estará exento de cualquier litigio que se pudiera 
+suscitar entre la empresa y sus trabajadores o entre éstos y terceros.
+j)    El adjudicatario observará rigurosamente la legislación sanitaria y sobre 
+seguridad e higiene en el trabajo, debiendo adoptar las medidas de seguridad y 
+salud en el trabajo que sean obligatorias para prevenir de manera rigurosa los 
+riesgos que puedan afectar a la vida, integridad y salud de las personas 
+trabajadoras.
+k) El adjudicatario deberá utilizar productos y servicios homologados con 
+disposición de certificados o sellos de calidad reconocidos en los términos que 
+en su caso se detallan en el Pliego de Prescripciones Técnicas.
+l) El contrato se entenderá realizado a riesgo y ventura del contratista y éste no 
+tendrá derecho a indemnización por causa de pérdidas, averías o perjuicios 
+antes de su entrega formal. 
+m) El contratista estará obligado a gestionar y obtener los permisos, licencias y 
+autorizaciones establecidas en las ordenanzas municipales y en las normas de 
+cualquier otro organismo público o privado que sean necesarias para el inicio y 
+ejecución del contrato, solicitando de la Administración competente los 
+documentos que para ello sean necesarios.
+n) Condición especial de ejecución de tipo medio ambiental (1): Todos los 
+documentos elaborados para la ejecución del contrato se realizarán en formato 
+digital y se distribuirán por medios electrónicos. No obstante, aquellos 
+documentos que necesariamente deban estar en soporte papel se generarán 
+sobre papel reciclado o procedente de fuentes sostenibles, salvo, en su caso, los 
+de carácter oficial.
+o) Condición especial de ejecución de tipo medio ambiental (2): Prestación remota 
+preferente. El contratista deberá organizar la prestación de modo que al menos 
+el noventa por ciento (90%) de las actuaciones se resuelvan de forma remota, 
+evitando desplazamientos. Reportará mensualmente el número de 
+desplazamientos realizados y evitados.
+p) Condición especial de ejecución de tipo medio ambiental (3): Gestión del ciclo 
+de vida de los equipos: las tabletas y demás equipos retirados serán gestionados 
+como residuos de aparatos eléctricos y electrónicos conforme al Real Decreto 
+27/2021 y a la Ley 7/2022, entregándose a gestor autorizado y aportando el 
+correspondiente certificado, previa destrucción certificada de la información 
+contenida. Se priorizará la reparación y el reacondicionamiento frente a la 
+
+--- P18 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+18
+Sección de Contratación
+sustitución, con un objetivo mínimo del 30 % de reparaciones sobre el total de 
+intervenciones en equipos.
+q) Condición especial de ejecución de tipo medio ambiental (4): Eficiencia y 
+sostenibilidad de la infraestructura para los servicios prestados en la nube: el 
+contratista informará anualmente de la ubicación de los centros de procesos de 
+datos, de su indicador de eficiencia energética (PUE) y del porcentaje de energía 
+de origen renovable, así como de las certificaciones ambientales que ostenten. 
+r) Obligaciones en materia de protección de datos. La aceptación de las 
+condiciones del presente pliego de cláusulas administrativas particulares y el de 
+prescripciones técnicas implica, tanto para la empresa adjudicataria como al 
+personal a su servicio en la prestación del contrato, la aceptación y 
+cumplimiento de la normativa vigente en materia de protección de datos de 
+carácter personal (Ley Orgánica 3/2018; Reglamento (UE) 2016/679, así como de 
+las disposiciones que en materia de protección de datos y seguridad de la 
+información se encuentren en vigor a la adjudicación del contrato o que 
+puedan estarlo durante su vigencia).
+ 
+En el caso de que la ejecución del contrato implique la cesión de datos personales, 
+éstos se cederán con la única finalidad de llevar a término los servicios contratados, 
+quedando prohibidas cualesquiera finalidades posteriores o no relacionadas con la 
+ejecución del contrato, resultando de aplicación lo dispuesto en el artículo 122.2 de 
+la LCSP:
+• Los datos personales a los que tenga acceso la empresa adjudicataria 
+tendrán como única finalidad la correcta ejecución del contrato en todos sus 
+términos.
+• La empresa adjudicataria presentará una declaración en la que ponga de 
+manifiesto dónde van a estar ubicados los servidores y desde dónde se van a 
+prestar los servicios asociados a los mismos.
+• La empresa adjudicataria tendrá la obligación de comunicar cualquier 
+cambio que se produzca, a lo largo de la duración del contrato, de la 
+información a la que se refiere la declaración anterior.
+• Se reitera que los licitadores que tengan la intención de subcontratar los 
+servidores o los servicios asociados a los mismos, indicarán en su oferta el 
+nombre o el perfil empresarial, definido por referencia a las condiciones de 
+solvencia profesional o técnica, de los subcontratistas a los que se vaya a 
+encomendar su realización.
+Todas las obligaciones relativas al cumplimiento de la normativa europea y española 
+en materia de protección de datos contenidas en este pliego se califican como 
+esenciales a los efectos del artículo 211.1 f) de la LCSP.
+
+--- P19 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+19
+Sección de Contratación
+25.CONSECUENCIAS DEL INCUMPLIMIENTO. PENALIDADES
+Atendiendo a las especiales características del contrato, las consecuencias del 
+incumplimiento de las obligaciones dimanantes del contrato se concretan las siguientes 
+penalidades a imponer cuando el contratista incurra en alguna de las causas previstas a 
+continuación:
+a) La demora en la ejecución, el cumplimiento defectuoso de las prestaciones objeto del 
+contrato, el incumplimiento de los compromisos manifestados en la oferta, el 
+incumplimiento de alguno de los criterios que sirvieron de base para la valoración de las 
+ofertas, el incumplimiento de las cláusulas de carácter medioambiental, todo ello por 
+causas imputables al contratista, dará lugar a la imposición de penalidades de 
+conformidad con los artículos 192 y siguientes de la Ley 9/2017, de 8 de noviembre, de 
+Contratos del Sector Público.
+Con carácter general, su cuantía será el 1 por ciento del precio del contrato (IVA excluido), 
+salvo que, motivadamente, el órgano de contratación estime que el incumplimiento sea 
+grave o muy grave, en cuyo caso podrán alcanzar hasta el máximo legal del 10 por ciento 
+del precio del contrato. La reiteración en el incumplimiento podrá tener en cuenta para 
+valorar la gravedad. 
+Asimismo, se establece el siguiente régimen específico de penalidades, en razón a los 
+incumplimientos o ejecución defectuosa según los establecido en los pliegos o en la oferta 
+presentada por la adjudicataria según la siguiente relación y en todo caso IVA excluido:
+1.Incumplimiento del ANS en criticidad alta, se impondrá por cada 
+incidencia el 1% del precio del contrato del lote.
+2.Disponibilidad mensual entre 98 % y 99,5 %, se impondrá el 3% de la 
+facturación mensual del lote.
+3.Disponibilidad mensual inferior al 98%, se impondrá el 8% de la 
+facturación mensual del lote.
+4.Retraso en la entrega de un entregable obligatorio, se impondrá el 0,5% 
+del precio del contrato del lote.
+5.Incumplimiento de plazo de despliegue de parche de seguridad crítico, se 
+impondrá el 5% de la facturación mensual del lote.
+6.Incumplimiento de una condición especial de ejecución, se impondrá el 
+1% del precio del lote.
+7.Acceso remoto sin autorización, sin MFA o sin trazabilidad, se impondrá el 
+5% de la facturación mensual e informe al responsable de seguridad.
+8.Falta de notificación de brecha de datos en el plazo establecido, el 10% del 
+precio del contrato o su resolución.
+
+--- P20 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+20
+Sección de Contratación
+b) La imposición de penalidades seguirá un expediente contradictorio sumario, en el que 
+se concederá al contratista un plazo de alegaciones de tres (3) días hábiles. Dichas 
+alegaciones y el expediente de penalización serán resuelto, previo informe del responsable 
+municipal del contrato por el órgano de contratación, resolución que pondrá fin a la vía 
+administrativa. Las penalidades impuestas se harán efectivas mediante deducción de las 
+cantidades que en concepto de pago deban abonarse al contratista. 
+La imposición de penalidades no eximirá al contratista de la obligación que legal y 
+contractualmente le incumbe en cuanto a la reparación de los defectos o abono de 
+indemnizaciones.
+26.CUMPLIMIENTO DEL CONTRATO. RECEPCIÓN 
+Finalizado el contrato, se verificará por el responsable municipal que el contrato se ha 
+cumplido correctamente y a satisfacción del Ayuntamiento de Burgos. Conforme al 
+artículo 210 de la LCSP, el responsable municipal del contrato lo dará por recibido, 
+levantándose el oportuno documento de conformidad, efectuándose en su caso la 
+liquidación del contrato y el inicio del plazo de garantía. 
+27.RESOLUCIÓN DEL CONTRATO 
+La resolución del contrato se regirá por lo establecido con carácter general en los artículos 
+211 a 213 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público y 
+específicamente para el de servicios en el artículo 311 de la LCSP.
+28.PLAZO DE GARANTÍA
+El plazo de garantía del contrato será de tres (3) meses a contar desde la recepción del 
+contrato, y comenzará a partir de la fecha de recepción del contrato conforme a la cláusula 
+26ª de este Pliego.
+29.LIQUIDACIÓN 
+Una vez finalizado el contrato se procederá a la liquidación del contrato conforme a lo 
+dispuesto en el artículo 210 de la LCSP. 
+30.RÉGIMEN DE PROTECCIÓN DE DATOS DE CARÁCTER PERSONAL 
+a) El tratamiento de los datos de carácter personal deberá respetar en su integridad la 
+LCSP, el RGPD, la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos 
+
+--- P21 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+21
+Sección de Contratación
+Personales y garantía de los derechos digitales, así como el resto de normativa vigente en 
+la materia.
+Los datos de carácter personal proporcionados por los licitadores serán tratados por el 
+Ayuntamiento de Burgos para ser incorporados a su actividad de tratamiento 
+“Contratación Pública Municipal” con la finalidad de gestionar y tramitar los pliegos y 
+expedientes de contratación, así como la formalización, desarrollo y ejecución de los 
+contratos. La licitud para el tratamiento de los datos es el cumplimiento de una obligación 
+legal. No se comunicarán los datos salvo obligación legal que habilite dicha comunicación. 
+Los datos se conservarán durante el tiempo necesario para cumplir con la finalidad para la 
+que se recabaron y para determinar las posibles responsabilidades que se pudieran derivar 
+de dicha finalidad y del tratamiento de los datos. Los derechos de acceso, rectificación, 
+supresión y portabilidad de sus datos, de limitación y oposición a su tratamiento, así como 
+a no ser objeto de decisiones basadas únicamente en el tratamiento automatizado de los 
+datos, se pueden ejercitar ante el Ayuntamiento de Burgos, en la forma legalmente 
+prevista, en Plaza Mayor nº 1, 09071, Burgos o en la dirección de correo electrónico 
+contratación@aytoburgos.es. Para consultar información adicional y detallada sobre esta 
+actividad de tratamiento, se puede acceder al siguiente enlace 
+https://www.aytoburgos.es/registro-de-actividades-de-tratamiento, seleccionando la 
+actividad “Contratación Pública Municipal”.
+La presente contratación al implicar el acceso del adjudicatario a datos de carácter 
+personal de cuyo tratamiento sea responsable la entidad contratante, aquél actuará en 
+calidad de Encargado del Tratamiento. En este caso, el tratamiento de los datos 
+personales por el Encargado se regirá por la presente cláusula y por las condiciones 
+establecidas en el Acuerdo del Encargado del Tratamiento que se formalizará con la 
+adjudicataria conforme al Anexo II de este Pliego, y de conformidad con la prescripción 8ª 
+del Pliego de Prescripciones Técnicas.
+El subcontratista o el cesionario del presente contrato, en su caso, estará sujeto asimismo a 
+las obligaciones impuestas para el adjudicatario en el Acuerdo de Encargado del 
+Tratamiento.
+b) Los licitadores deberán indicar si tienen previsto subcontratar los servidores o los 
+servicios asociados a los mismos, el nombre o el perfil empresarial, definido por referencia 
+a las condiciones de solvencia profesional o técnica, de los subcontratistas a los que se 
+vaya a encomendar su realización. Los servidores de la plataforma CE se encontrarán 
+dentro del Espacio Económico Europeo o en países con nivel de protección adecuado.
+El Ayuntamiento de Burgos se reserva el derecho, en el momento y con la periodicidad que 
+se estime, a verificar el cumplimiento de las obligaciones impuestas para el adjudicatario 
+en el Acuerdo de Encargado de Tratamiento. Para ello, el órgano de contratación y su 
+
+--- P22 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+22
+Sección de Contratación
+delegado de protección de datos, podrán recabar información y realizar auditorías de 
+tratamiento a través de medios propios o de terceros autorizados. En ningún caso, dichas 
+facultades de inspección podrán implicar un derecho general del órgano de contratación a 
+inspeccionar las instalaciones, oficinas y demás emplazamientos del contratista salvo que 
+sean determinantes para el desarrollo de las prestaciones objeto del contrato, en cuyo 
+caso, el órgano de contratación deberá justificarlo de forma expresa y detallada en el 
+expediente administrativo.
+c) Compromisos de confidencialidad del personal.
+Todo el personal adscrito al contrato tiene que tener un compromiso de confidencialidad 
+individual antes de iniciar los trabajos. Este deber de secreto debe ser indefinido, incluso 
+tras finalizar la relación laboral o el contrato administrativo. El envío de informes en 
+soporte digital deberá realizarse mediante cifrado de archivos y se implantarán sistemas de 
+control de acceso lógico que permitan saber qué técnico consultó la información.
+d) Destino de los datos al finalizar el contrato. 
+Una copia completa de los datos que se puedan generar durante la duración del contrato 
+deberá entregarse al Ayuntamiento en formato interoperable. Asimismo, deberá 
+certificarse la destrucción o devolución de cualquier copia de los datos personales tratados 
+durante la prestación del contrato, salvo que por obligación legal deben de conservarse 
+por el contratista.
+31.RÉGIMEN DE SEGURIDAD DE LA INFORMACIÓN 
+Al requerir el contrato el empleo de sistemas de información, el adjudicatario deberá 
+asegurar su conformidad con el Real Decreto 311/2022, de 3 de mayo, por el que se regula 
+el Esquema Nacional de Seguridad. Esto supone el cumplimiento de las medidas de 
+seguridad establecidas según el marco organizativo, operacional y técnico, y la categoría 
+de seguridad de los sistemas de información, debiendo estar certificada en el Esquema 
+Nacional de Seguridad (ENS), con categoría ALTA en lote nº 1; y en el lote nº 2 con 
+categoría MEDIA o superior, conforme a la prescripción 9ª del PPT.
+En concreto, el contratista tendrá que adherirse y cumplir la política de seguridad y las 
+normas y procedimientos de seguridad municipales, exigiéndole el compromiso formal de 
+confidencialidad en los términos de la cláusula 18ª; el conocimiento y cumplimiento de las 
+políticas, normas y procedimientos municipales y autonómicas de seguridad; y la difusión 
+interna de obligaciones de seguridad a su personal adscrito.
+El adjudicatario será responsable de la seguridad y buen uso de la información y los 
+medios electrónicos requeridos para la ejecución del contrato. A tal efecto, deberá conocer 
+y aplicar la normativa específica de seguridad del Ayuntamiento de Burgos. Esto incluirá 
+las políticas de seguridad de la información vigentes en el ámbito del contrato y su 
+normativa técnica de desarrollo.
+
+--- P23 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+23
+Sección de Contratación
+Referencia del contrato 2026000129/SERV/HAC
+Número de expediente 136/2026/TRAM
+Tipo de contrato Servicios
+Procedimiento de contratación Abierto Simplificado Abreviado
+Objeto del contrato Servicio de mantenimiento del sistema de firma electrónica biométrica 
+y de control de presencia
+MODELO DE PROPOSICIÓN
+D./D.ª________________________________________, con DNI nº _____________________
+en representación de la empresa _______________________________ con CIF___________ 
+según poder otorgado el día ___________ ante la Notaría de D./Dª____________________, 
+nº ______ de su protocolo, el cual constituye poder suficiente para representar a dicha 
+empresa y actuar en esta licitación.
+Declara bajo su responsabilidad:
+oQue se obliga a realizar la prestación objeto del contrato de SERVICIO DE 
+MANTENIMIENTO Y DE LAS TABLETAS DE FIRMA ELECTRÓNICA BIOMÉTRICA Y 
+DEL SISTEMA DE CONTROL DE PRESENCIA (Expte. 136/2026/TRAM) de acuerdo 
+con los Pliegos de Prescripciones Técnicas y Cláusulas Administrativas Particulares 
+aprobados, cuyo contenido conozco y acepto en su integridad, y en las siguientes 
+condiciones:
+Oferta económica: 
+Lote nº 1: Mantenimiento sistema de firma electrónica biométrica 
+(máximo 3.975 €/año – sin IVA):
+IMPORTE ANUAL SIN IVA IVA PRECIO (IVA incluido)
+€ € €
+Lote nº 2: Mantenimiento sistema de control de presencia 
+(máximo 4.425 €/año – sin IVA):
+IMPORTE ANUAL SIN IVA IVA PRECIO (IVA incluido)
+€ € €
+Firma electrónica del licitador o apoderado.
+
+--- P24 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+24
+Sección de Contratación
+Referencia del contrato 2026000129/SERV/HAC
+Número de expediente 136/2026/TRAM
+Tipo de contrato Servicios
+Procedimiento de contratación Abierto Simplificado Abreviado
+Objeto del contrato Servicio de mantenimiento del sistema de firma electrónica biométrica 
+y de control de presencia
+Anexo I – DECLARACIÓN RESPONSABLE
+D./D.ª________________________________________, con DNI nº _____________________
+en representación de la empresa _______________________________ con CIF___________ 
+según poder otorgado el día ___________ ante la Notaría de D./Dª____________________, 
+nº ______ de su protocolo, el cual constituye poder suficiente para representar a dicha 
+empresa y actuar en esta licitación.
+Declara bajo su responsabilidad que la empresa a la que represento:
+1.Tiene capacidad de obrar y cuenta con la habilitación necesaria.
+2.Cuenta con la solvencia económica, financiera y profesional requerida en los pliegos 
+que rigen esta contratación.
+3.No está incursa en prohibición para contratar, no hallándose comprendida en 
+ninguna de las situaciones reseñadas en el artículo 71 de la ley 9/2017, de 8 de 
+noviembre, de Contratos del Sector Público, así como ninguno de sus 
+administradores.
+4.La empresa cuenta con 50 o más trabajadores (indicar SÍ o NO) _____________
+Que en caso de que la empresa cuente con 50 o más trabajadores, cumple con el 
+requisito de que al menos el 2 por ciento de sus empleados son trabajadores 
+con discapacidad, de conformidad con el artículo 42 del Real Decreto legislativo 
+1/2013, de 29 de noviembre, por el que se aprueba el texto refundido de la Ley 
+General de derechos de las personas con discapacidad y de su inclusión social.
+Y, asimismo, al tener 50 o más trabajadores, cumple con la obligación de contar con 
+un plan de igualdad conforme a lo dispuesto en el artículo 45 de la Ley Orgánica 
+3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres inscrito en 
+el Registro laboral correspondiente.
+
+--- P25 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+25
+Sección de Contratación
+5.Consta inscrita en el Registro Oficial de Licitadores y Empresas Clasificadas del 
+Sector Público (indicar SÍ o NO) _____________
+Y en caso afirmativo, los datos de esta empresa que constan en el Registro no han 
+sufrido variación. (Si han sufrido variación han sido con fecha de ____________)
+6.Se encuentra al corriente del cumplimiento de sus obligaciones tributarias con la 
+Hacienda del Estado, con la Seguridad Social y con el Ayuntamiento de Burgos y, en 
+su caso, está dada de alta en el epígrafe del IAE correspondiente al objeto del 
+contrato, y si autoriza al Ayuntamiento a consultar estos datos en los sistemas de 
+terceros que indico en el documento de autorizaciones de consulta cumplimentado 
+en la Plataforma de Contratación del Sector Público.
+7.En su caso, se compromete, de conformidad con lo dispuesto en el artículo 75.2 de 
+la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, en el supuesto 
+de que la empresa desee recurrir a las capacidades de otras entidades, a demostrar 
+al Ayuntamiento que va a disponer de los recursos necesarios mediante la 
+presentación a tal efecto del compromiso por escrito de dichas entidades.
+8.En su caso, en el supuesto de que la oferta se presente por una unión temporal de 
+empresas se acompaña el compromiso de constitución de la unión y se indica si 
+alguna otra empresa concurre a la licitación.
+9.La empresa pertenece a un grupo empresarial conforme al artículo 42.1 Código de 
+Comercio) (indicar SÍ o NO) _____________ 
+Si pertenece a un grupo empresarial no presenta otra empresa del grupo oferta en 
+este procedimiento o, en su caso, lo presentan las siguientes empresas: 
+_____________________________________________________________________
+10.La empresa que presenta la oferta es una PYME (indicar SÍ o NO) __________
+En ______________ a la fecha de la firma electrónica
+FIRMA AUTORIZADA
+
+--- P26 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+26
+Sección de Contratación
+Referencia del contrato 2026000129/SERV/HAC
+Número de expediente 136/2026/TRAM
+Tipo de contrato Servicios
+Procedimiento de contratación Abierto Simplificado Abreviado
+Objeto del contrato Servicio de mantenimiento del sistema de firma electrónica biométrica 
+y de control de presencia
+Anexo II - ACUERDO DE ENCARGADO DE TRATAMIENTO DE DATOS 
+PERSONALES
+1. OBJETO DEL ENCARGO DEL TRATAMIENTO
+Mediante las presentes cláusulas se habilita al contratista (en adelante, encargado del 
+tratamiento), para tratar por cuenta del Ayuntamiento de Burgos, en adelante, 
+responsable del tratamiento, los datos de carácter personal necesarios para ejecutar la 
+prestación del presente contrato.          
+Los tratamientos de datos personales a realizar por el encargado de tratamiento se 
+enmarcan dentro de la actividad del objeto del contrato descrito en el encabezamiento, 
+y serán los de: 
+ Recogida 
+ Registro
+ Estructuración
+ Modificación
+ Conservación
+ Extracción
+ Consulta 
+ Comunicación por transmisión
+ Interconexión
+ Cotejo
+ Supresión
+
+--- P27 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+27
+Sección de Contratación
+ Destrucción
+ Comunicación
+ Otros: …….
+2. IDENTIFICACIÓN DE LA INFORMACIÓN Y CATEGORÍA DE INTERESADOS 
+AFECTADOS
+Tipo de información:
+ Datos identificativos 
+ Categorías especiales de datos
+ Características personales
+ Circunstancias sociales
+ Académicos y profesionales
+ Detalles del empleo
+ Información comercial
+ Económicos, financieros y de seguros
+ Transacciones de bienes y servicios
+ Otros:…………………………………
+Categoría de interesados o afectados 
+ Empleados
+ Clientes
+ Potenciales clientes
+ Proveedores
+ Colaboradores externos
+ Otros:…………………
+
+--- P28 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+28
+Sección de Contratación
+3. DURACIÓN Y DESTINO DE LOS DATOS
+El presente acuerdo tiene la misma duración que la prestación contratada. Una vez 
+finalice el presente contrato, el encargado del tratamiento debe:
+￿Devolver al responsable del tratamiento los datos personales y suprimir cualquier 
+copia que esté en su poder y, si procede, los soportes donde consten, una vez 
+cumplida la prestación.
+￿La devolución debe comportar el borrado total de los datos existentes en los 
+equipos informáticos utilizados por el encargado.
+￿No obstante, el encargado puede conservar una copia, con los datos debidamente 
+bloqueados, mientras puedan derivarse responsabilidades de la ejecución de la 
+prestación.
+4. OBLIGACIONES DEL ENCARGADO DEL TRATAMIENTO
+El encargado del tratamiento y todo su personal se obliga a:
+A) Utilizar los datos personales objeto de tratamiento, o los que recoja para su 
+inclusión, sólo para la finalidad objeto de este encargo. En ningún caso podrá 
+utilizar los datos para fines propios.
+B) Tratar los datos de acuerdo con las instrucciones del responsable del tratamiento. 
+Si el encargado del tratamiento considera que alguna de las instrucciones infringe 
+el RGPD o cualquier otra disposición en materia de protección de datos de la 
+Unión o de los Estados miembros, el encargado informará inmediatamente al 
+responsable.
+C) Llevar, por escrito, un registro de todas las categorías de actividades de 
+tratamiento efectuadas por cuenta del responsable, que contenga:
+1. El nombre y los datos de contacto del encargado o encargados y de cada 
+responsable por cuenta del cual actúe el encargado y, en su caso, del 
+representante del responsable o del encargado y del delegado de protección 
+de datos.
+2. Las categorías de tratamientos efectuados por cuenta de cada responsable.
+3. En su caso, las transferencias de datos personales a un tercer país u 
+organización internacional, incluida la identificación de dicho tercer país u 
+organización internacional y, en el caso de las transferencias indicadas en el 
+artículo 49 apartado 1, párrafo segundo del RGPD, la documentación de 
+garantías adecuadas.
+
+--- P29 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+29
+Sección de Contratación
+4. Una descripción general de las medidas técnicas y organizativas de seguridad 
+relativas a:
+a) La seudonimización, anonimización o y el cifrado de datos personales.
+b) La capacidad de garantizar la confidencialidad, integridad, 
+disponibilidad y resiliencia permanentes de los sistemas y servicios de 
+tratamiento.
+c) La capacidad de restaurar la disponibilidad y el acceso a los datos 
+personales de forma rápida, en caso de incidente físico o técnico.
+d) El proceso de verificación, evaluación y valoración regulares de la 
+eficacia de las medidas técnicas y organizativas para garantizar la 
+seguridad del tratamiento.
+En cualquier caso, las medidas de seguridad deberán adecuarse a las 
+indicadas en el Anexo II del RD 311/2022 para el nivel de categorización 
+indicado en el sistema de información objeto de intervención.
+D) No comunicar los datos a terceras personas, salvo que cuente con la autorización 
+expresa del responsable del tratamiento, en los supuestos legalmente admisibles. 
+El encargado puede comunicar los datos a otros encargados del tratamiento del 
+mismo responsable, de acuerdo con las instrucciones del responsable. En este 
+caso, el responsable identificará, de forma previa y por escrito, la entidad a la que 
+se deben comunicar los datos, los datos a comunicar y las medidas de seguridad a 
+aplicar para proceder a la comunicación. Si el encargado debe transferir datos 
+personales a un tercer país o a una organización internacional, en virtud del 
+Derecho de la Unión o de los Estados miembros que le sea aplicable, informará al 
+responsable de esa exigencia legal de manera previa, salvo que tal Derecho lo 
+prohíba por razones importantes de interés público.
+E) Subcontratación.
+Se permite al encargado del tratamiento subcontratar las prestaciones que 
+formen parte del objeto de este contrato que comporten el tratamiento de datos 
+personales siempre y cuando éste tenga la autorización expresa y por escrito del 
+responsable del tratamiento para poder realizarlo. En este caso, el encargado 
+siempre deberá comunicar previamente y por escrito al responsable la necesidad 
+de realizar dicha subcontratación, indicando los tratamientos que se pretende 
+subcontratar e identificando de forma clara e inequívoca la empresa 
+subcontratista y sus datos de contacto. 
+El subcontratista, que también tendrá la condición de encargado del tratamiento, 
+estará obligado igualmente a cumplir las obligaciones establecidas en este 
+documento para el encargado del tratamiento y las instrucciones que dicte el 
+responsable. Corresponde al encargado inicial regular la nueva relación, de forma 
+que el nuevo encargado quede sujeto a las mismas condiciones (instrucciones, 
+
+--- P30 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+30
+Sección de Contratación
+obligaciones, medidas de seguridad…) y con los mismos requisitos formales que 
+él, en lo referente al adecuado tratamiento de los datos personales y a la garantía 
+de los derechos de las personas afectadas. En el caso de incumplimiento por parte 
+del subencargado, el encargado inicial seguirá siendo plenamente responsable 
+ante el responsable en lo referente al cumplimiento de las obligaciones.
+F) Mantener el deber de secreto respecto a los datos de carácter personal a los que 
+haya tenido acceso en virtud del presente encargo, incluso después de que 
+finalice su objeto.
+G) Garantizar que sus empleados, así como las personas autorizadas para tratar datos 
+personales se comprometan, de forma expresa y por escrito, a respetar la 
+confidencialidad y a cumplir las medidas de seguridad correspondientes, de las 
+que debe informarles convenientemente.
+H) Mantener a disposición del responsable del tratamiento la documentación 
+acreditativa del cumplimiento de la obligación establecida en el apartado anterior.
+I)  Garantizar la formación necesaria en materia de protección de datos personales de 
+sus empleados y de las personas autorizadas para tratar datos personales.
+J) Asistir al responsable del tratamiento en la respuesta al ejercicio de los derechos 
+de acceso, rectificación, supresión, oposición, limitación del tratamiento, 
+portabilidad de datos y a no ser objeto de decisiones individualizadas 
+automatizadas (incluida la elaboración de perfiles).
+Cuando las personas afectadas ejerzan los derechos de acceso, rectificación, 
+supresión y oposición, limitación del tratamiento, portabilidad de datos y a no ser 
+objeto de decisiones individualizadas automatizadas, ante el encargado del 
+tratamiento, éste debe comunicarlo por correo electrónico a la dirección 
+dpd@aytoburgos.es.  La comunicación debe hacerse de forma inmediata y en 
+ningún caso más allá del día laborable siguiente al de la recepción de la solicitud, 
+juntamente, en su caso, con otras informaciones que puedan ser relevantes para 
+resolver la solicitud.
+K) Notificación de violaciones de la seguridad de los datos. 
+El encargado del tratamiento notificará al responsable del tratamiento, sin 
+dilación indebida, y en cualquier caso antes del plazo máximo de 24 horas y a 
+través de correo electrónico dpd@aytoburgos.es las violaciones de la seguridad de 
+los datos personales a su cargo de las que tenga conocimiento, juntamente con 
+toda la información relevante para la documentación y comunicación de la 
+incidencia.
+
+--- P31 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+31
+Sección de Contratación
+No será necesaria la notificación cuando sea improbable que dicha violación de la 
+seguridad constituya un riesgo para los derechos y las libertades de las personas 
+físicas.
+Si se dispone de ella se facilitará, como mínimo, la información siguiente:
+1. Descripción de la naturaleza de la violación de la seguridad de los datos 
+personales, inclusive, cuando sea posible, las categorías y el número 
+aproximado de interesados afectados, y las categorías y el número 
+aproximado de registros de datos personales afectados.
+2. El nombre y los datos de contacto del delegado de protección de datos o de 
+otro punto de contacto en el que pueda obtenerse más información.
+3. Descripción de las posibles consecuencias de la violación de la seguridad de 
+los datos personales.
+4. Descripción de las medidas adoptadas o propuestas para poner remedio a la 
+violación de la seguridad de los datos personales, incluyendo, si procede, las 
+medidas adoptadas para mitigar los posibles efectos negativos. Si no es 
+posible facilitar la información simultáneamente, y en la medida en que no lo 
+sea, la información se facilitará de manera gradual sin dilación indebida.
+L) Dar apoyo al responsable del tratamiento en la realización de las evaluaciones de 
+impacto relativas a la protección de datos, cuando proceda.
+M)Dar apoyo al responsable del tratamiento en la realización de las consultas previas 
+a la autoridad de control, cuando proceda.
+N) Poner disposición del responsable toda la información necesaria para demostrar el 
+cumplimiento de sus obligaciones, así como para la realización de las auditorías o 
+las inspecciones que realicen el responsable u otro auditor autorizado por él.
+O) Implantar las medidas de seguridad siguientes: 
+Las medidas técnicas y organizativas previstas en el Anexo II del R.D. 311/2022 por 
+el que se regula el Esquema Nacional de Seguridad para sistemas de información 
+e instalaciones en el marco de un sistema de información de categoría BÁSICA.
+Se tendrán particularmente en cuenta los riesgos que presente el tratamiento de 
+datos, en particular como consecuencia de la destrucción, pérdida o alteración 
+accidental o ilícita de datos personales transmitidos, conservados o tratados de 
+otra forma, o la comunicación o acceso no autorizados a dichos datos.
+P) Designar un delegado de protección de datos, en el caso de que sea necesario, y 
+comunicar su identidad y datos de contacto al responsable.
+
+--- P32 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+32
+Sección de Contratación
+5. OBLIGACIONES DEL RESPONSABLE DEL TRATAMIENTO
+Corresponde al responsable del tratamiento:
+a) Entregar al encargado los datos a los que se refiere la cláusula 2 de este documento.
+b) Realizar las consultas previas que correspondan.
+c) Velar, de forma previa y durante todo el tratamiento, por el cumplimiento del RGPD 
+por parte del encargado.
+d) Supervisar el tratamiento, incluida la realización de inspecciones y auditorías.
+6. RESPONSABILIDADES
+Responsable y encargado de tratamiento están sujetos al régimen sancionador 
+establecido en el RGPD y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección 
+de Datos Personales y garantía de los derechos digitales.
+Estando las partes conforme con el contenido de este documento y para que así conste, 
+se procede a su firma en la fecha y lugar indicados en el mismo.
+En ______________ a la fecha de la firma electrónica
+FIRMA AUTORIZADA
+
+--- P33 ---
+ 
+Documento firmado electrónicamente. La autenticidad de este documento puede ser comprobada mediante C.S.V: 
+16344467114651154641 en https://sede.aytoburgos.es/ Tel: 947 288 800 •  Plaza Mayor, 1. 09071 Burgos
+33
+Sección de Contratación

@@ -1,0 +1,306 @@
+
+### T001
+FILE 01.bin 40 pages
+p1: 1.2. CPV 3 1.3. PLAZO DE DURACION DEL CONTRATO. 3 1.4. LUGAR DE EJECUCION DEL CONTRATO. 3
+p1: 5.4. LUGAR Y PLAZO DE ENTREGA 12 6. CRITERIOS DE ADJUDICACION 13 7. MESA DE CONTRATACION 13
+p2: EMPRESA CONTRATISTA 28 13. DERECHOS DEL CONTRATISTA: ABONO DE LOS TRABAJOS Y FACTURACION 29 13.1. ABONO 29
+p2: 13.1. ABONO 29 13.2. FACTURACION 30 14. CESION Y SUBCONTRATACION 30
+p3: adjunto al presente pliego. 1.3. PLAZO DE DURACION DEL CONTRATO. La duracion del presente contrato sera la senalada en el apartado D.1) del Cuadro de
+p3: Caracteristicas. El plazo de duracion del contrato, asi como los plazos parciales que, en su caso, pudieran establecerse, seran los fijados en el apartado D.2) del Cuadro de Caracteristicas (o el que
+p6: IVA. Para este calculo se tendra en cuenta el importe total estimado, incluida cualquier forma de opcion eventual y las eventuales prorrogas del contrato, el importe de las modificaciones del contrato calculado sobre el importe del presupuesto de licitacion y,
+p9: y demas documentacion complementaria que estimen pertinente, que seran contestadas a mas tardar seis dias naturales antes de la fecha limite de presentacion de ofertas, siempre que se hayan solicitado con doce dias naturales antes del ultimo dia de presentacio
+p13: designada al efecto en el apartado H.3) del Cuadro de Caracteristicas. 6. CRITERIOS DE ADJUDICACION Los criterios de adjudicacion de las ofertas presentadas por los licitadores se detallan en
+p13: 6. CRITERIOS DE ADJUDICACION Los criterios de adjudicacion de las ofertas presentadas por los licitadores se detallan en el apartado J del Cuadro de Caracteristicas.
+p14: En los casos en que alguna/s ofertas fueran presumiblemente ofertas inviables por haber sido formuladas en terminos que las hacen anormalmente bajas , conforme a lo establecido en el apartado J.3) del Cuadro de Caracteristicas, se requerira al licitador/es
+p14: establecido en el apartado J.3) del Cuadro de Caracteristicas, se requerira al licitador/es incursos en temeridad dando un plazo suficiente para que justifiquen y desglosen razonada y detalladamente el bajo nivel de los precios, o de costes, o cualquier otro
+p14: La Mesa de Contratacion una vez elaborado el informe correspondiente y hecha la valoracion de los criterios de adjudicacion, hace la propuesta de adjudicacion al Organo de Contratacion (en el caso de que la clasificacion se realice por la Mesa de Contratacion)
+p18: Los plazos indicados previamente se ampliaran en quince dias habiles cuando se hubiere identificado una o varias ofertas incursas en presuncion de anormalidad tal y como se indica en el articulo 149.4 LCSP.
+p18: dentro del plazo indicado en el apartado siguiente, se le exigira el importe del 3 por ciento del presupuesto base de licitacion, IVA excluido, en concepto de penalidad, que se hara efectivo en primer lugar contra la garantia definitiva, si se hubiera constitu
+FILE 02.bin 4 pages
+p1: CONTENIDO DE LA OFERTA..................................................................4 FACTURACION.................. ..................................................................4 INTRODUCCION Y OBJETIVO.
+p3: ininterrumpida durante toda la vigencia del contrato, incluidas, en su caso, las prorrogas previstas. De acuerdo con las caracteristicas de esta modalidad, el servicio comprendera, como
+p4: La Oferta Tecnica no debe incluir ningun tipo de precio. FACTURACION La facturacion del presente contrato se efectuara con periodicidad anual, mediante la
+p4: FACTURACION La facturacion del presente contrato se efectuara con periodicidad anual, mediante la emision de la correspondiente factura al inicio de cada ano.
+
+### T002
+FILE 01.bin 63 pages
+p10: al valor estimat del contracte, aixi com el compromis vinculant de renovacio o prorroga que garanteixi el manteniment de la seva cobertura durant tota lexecucio del contracte.
+p18: publicacio de lanunci de licitacio al perfil del contractant. Si lultim dia del termini de presentacio fos inhabil, aquest sentendra prorrogat el primer dia habil seguent.
+p21: per part del contractista de la resolucio de l'adjudicacio. El contracte es podra prorrogar dacord amb lestablert a lapartat D del quadre de caracteristiques.
+FILE 02.bin 47 pages
+
+### T005
+FILE 01.bin 44 pages
+p1: 1.2 CPV .......................................................................................................... 3 1.3 PLAZO DE DURACION DEL CONTRATO ................................................... 3 1.4 LUGAR DE EJECUCION DEL CONTRATO ..................
+p1: 5.4 LUGAR Y PLAZO DE ENTREGA ................................................................ 11 6. CRITERIOS DE ADJUDICACION ................................................................................. 12 7. LA MESA DE CONTRATACION ......................
+p2: 12.3 SECRETO PROFESIONAL .................................................................. 26 13. DERECHOS DEL CONTRATISTA: ABONO DE LOS TRABAJOS Y FACTURACION ...................................................................................................
+p2: 13.1 ABONO .................................................................................................. 27 13.2 FACTURACION ...................................................................................... 27 14. PENALIDADES ........................
+p3: presente pliego. 1.3 PLAZO DE DURACION DEL CONTRATO La duracion del presente contrato sera la senalada en el apartado D.1) del Cuadro de Caracteristicas.
+p3: La duracion del presente contrato sera la senalada en el apartado D.1) del Cuadro de Caracteristicas. El plazo de duracion del contrato, asi como los plazos parciales que, en su caso, pudieran establecerse, seran los fijados en el apartado D.2) del Cuadro de C
+p5: este calculo se tendra en cuenta el importe total estimado, incluida cualquier forma de opcion eventual y las eventuales prorrogas del contrato, el importe de las modificaciones del contrato calculado sobre el importe del presupuesto de licitacion y, en su cas
+p8: AREA DE CONTRATACION / KONTRATAZIO ARLOA 94 400 80 25/26/66 Fax: 94 464 9058 e-mail: erosketak@leioa.eus naturales antes de la fecha limite de presentacion de ofertas, siempre que se hayan solicitado con doce dias naturales antes del ultimo dia de presentacion
+p12: complementaria que estimen pertinente, que seran contestadas a mas tardar seis dias naturales antes de la fecha limite de presentacion de ofertas, siempre que se hayan solicitado con doce dias naturales antes del ultimo dia de presentacion de ofertas. Las resp
+p12: en el apartado H.3) del Cuadro de Caracteristicas. 6. CRITERIOS DE ADJUDICACION Los criterios de adjudicacion de las ofertas presentadas por los licitadores se detallan en el apartado J
+p12: 6. CRITERIOS DE ADJUDICACION Los criterios de adjudicacion de las ofertas presentadas por los licitadores se detallan en el apartado J del Cuadro de Caracteristicas.
+p13: En los casos en que alguna/s ofertas fueran presumiblemente ofertas inviables por haber sido formuladas en terminos que las hacen anormalmente bajas, conforme a lo establecido en el apartado J.3) del Cuadro de Caracteristicas, se requerira al licitador/es incu
+p13: formuladas en terminos que las hacen anormalmente bajas, conforme a lo establecido en el apartado J.3) del Cuadro de Caracteristicas, se requerira al licitador/es incursos en temeridad dando un plazo suficiente para que justifiquen y desglosen razonada y detal
+p13: La Mesa de Contratacion, una vez elaborado el informe correspondiente y hecha la valoracion de los criterios de adjudicacion, hace la propuesta de adjudicacion al Organo de Contratacion (en el caso de que la clasificacion se realice por la Mesa de Contratacion
+p17: Los plazos indicados previamente se ampliaran en quince dias habiles cuando se hubiere identificado una o varias ofertas incursas en presuncion de anormalidad tal y como se indica en apartado 4 del articulo 149.4 LCSP.
+FILE 02.bin 2 pages
+
+### T006
+FILE 01.bin 65 pages
+p2: Punto 2o: Requisitos de solvencia economica y financiera, y solvencia tecnica Punto 3o: Criterios de adjudicacion Punto 4o: Elementos considerados susceptibles de variantes
+p2: Punto 4o: Elementos considerados susceptibles de variantes Punto 5o: Parametros objetivos para considerar una oferta anormal o desproporcionada II. ELEMENTOS DEL CONTRATO
+p2: 9.2.Forma de presentacion a) Procedimientos con criterios de adjudicacion cuantificables mediante la mera aplicacion de formulas:
+p2: formulas: b) Procedimientos que incluyan criterios de adjudicacion cuya cuantificacion dependa de un juicio de valor:
+p6: pendientes que retirar en la sede electronica. Presupuesto base de licitacion (IVA incluido) Tipo de licitacion: 44.628,09
+p6: Tipo de licitacion: 44.628,09 Importe de eventuales prorrogas: 0,00 Importe de las modificaciones: 0,00
+p6: Plazos de ejecucion y plazos parciales: 36 meses desde el 1 de enero de 2027 al 31 de diciembre de 2029. Prorrogas: No.
+p10: CARATULA PUNTO 3o SOBRE 1-2. DOCUMENTACION RELATIVA A CRITERIOS DE ADJUDICACION VALORADOS MEDIANTE UN JUICIO DE VALOR
+p11: CARATULA PUNTO 3o SOBRE UNICO/SOBRE 3. DOCUMENTACION RELATIVA A CRITERIOS DE ADJUDICACION VALORADOS MEDIANTE LA APLICACION DE FORMULA MATEMATICA
+p13: CARATULA PUNTO 5o PARAMETROS OBJETIVOS PARA CONSIDERAR UNA OFERTA ANORMAL O DESPROPORCIONADA El Departamento gestor, de acuerdo con lo dispuesto con el articulo 149 de la LCSP 2017, podra apreciar que la
+p13: El Departamento gestor, de acuerdo con lo dispuesto con el articulo 149 de la LCSP 2017, podra apreciar que la proposicion de una empresa no podra ser cumplida, cuando su oferta economica sea considerada anormal o desproporcionada, en aplicacion de los criteri
+p13: En todo caso de acuerdo con el articulo 149 4o de la LCSP 2017, se rechazaran las ofertas si se comprueba que son anormalmente bajas porque vulneran la normativa sobre subcontratacion o no cumplen las obligaciones aplicables en materia medioambiental, social o
+p14: la Caratula de este pliego. 3. Presupuesto base de licitacion y precio del contrato El presupuesto base de licitacion es el que figura en el Punto 1o de la Caratula , en el que se recoge tambien
+p14: 3. Presupuesto base de licitacion y precio del contrato El presupuesto base de licitacion es el que figura en el Punto 1o de la Caratula , en el que se recoge tambien como partida independiente el importe del Impuesto sobre el Valor Anadido que debe soportar e
+p15: admitidas. En el supuesto de que en la caratula asi se prevea, el contrato podra ser prorrogado con la finalidad de reiterar las prestaciones. La prorroga se acordara por el organo de contratacion y sera obligatoria para el empresario ,
+p15: En el supuesto de que en la caratula asi se prevea, el contrato podra ser prorrogado con la finalidad de reiterar las prestaciones. La prorroga se acordara por el organo de contratacion y sera obligatoria para el empresario , siempre que su preaviso se produzc
+p15: siempre que su preaviso se produzca al menos con dos meses de antelacion a la finalizacion del plazo de duracion del contrato. En el supuesto de que se incumpla el plazo de preaviso, la prorroga se tramitara de mutuo acuerdo.
+p15: duracion del contrato. En el supuesto de que se incumpla el plazo de preaviso, la prorroga se tramitara de mutuo acuerdo. Quedan exceptuados de la obligacion de preaviso los contratos cuya duracion fuera inferior a dos meses.
+p18: En el punto 3o de la caratula se determinan los aspectos economicos y cualitativos que hayan de constituir los criterios de adjudicacion, entre los que no habra ninguno evaluable mediante juicio de valor, o de haberlos su ponderacion no superara el 25 % del to
+p19: 9.2. Forma de presentacion. a). Procedimientos con criterios de adjudicacion cuantificables mediante la mera aplicacion de formulas:
+p20: 9.2.1.1. b). Procedimientos que incluyan criterios de adjudicacion cuya cuantificacion dependa de un juicio de valor:
+p20: El sobre 1-2 contendra la declaracion responsable mediante el modelo del anexo I a este pliego debidamente cumplimentada, junto a la documentacion tecnica para la valoracion de los criterios de adjudicacion que dependan de un juicio de valor no cuantificable p
+p24: licitadora. 9.2.2. Sobre1-2 Documentacion tecnica para la valoracion de los criterios de adjudicacion que dependan de un juicio de valor no cuantificable por formula.
+p24: juicio de valor no cuantificable por formula. En este sobre se incluira la documentacion en orden a la aplicacion de los criterios de adjudicacion especificados en Punto 3o de la caratula.
+p25: inclusion de tales datos y documentos dara lugar a la exclusion de las proposiciones. 9.2.3. Sobre Unico/Sobre 3 : Documentacion relativa a los criterios de adjudicacion valorados mediante la aplicacion de formulas.
+p25: que deban evaluarse mediante la aplicacion de una formula. En este sobre se incluira la documentacion en orden a la aplicacion de los criterios de adjudicacion especificados en el Punto 3o de la Caratula del presente pliego.
+p25: Cada persona licitadora solamente podra presentar una proposicion economica, no siendo admitidas aquellas cuyo importe sea superior al presupuesto base de licitacion aprobado para la contratacion y cuyo importe se indica en Punto 1o de la Caratula.
+FILE 02.bin 2 pages
+
+### T008
+FILE 01.bin 33 pages
+p1: 2. ORGANO DE CONTRATACION..................................................................................................4 3. PRESUPUESTO BASE DE LICITACION, VALOR ESTIMADO Y PRECIO DEL CONTRATO......4 4. APLICACION PRESUPUESTARIA............................
+p1: 10. CAPACIDAD Y SOLVENCIA DE LOS CONTRATISTAS..........................................................7 11. CRITERIOS DE ADJUDICACION.............................................................................................8
+p4: en el Boletin Oficial de la Provincia de Burgos no 94, el dia 20 de mayo de 2025. 3. PRESUPUESTO BASE DE LICITACION, VALOR ESTIMADO Y PRECIO DEL CONTRATO
+p4: CONTRATO A)El presupuesto base de licitacion como limite maximo del gasto que se compromete el Ayuntamiento para los tres anos inicialmente previstos de contrato se
+p4: Importe de la licitacion 3 anos (IVA excluido) 25.200,00 Prorrogas max. 2 anos (IVA excluido) 8.400,00 /ano 16.800,00 Total Valor Estimado 42.000,00
+p5: se disponga en la adjudicacion del contrato. En ambos lotes se contempla la posibilidad de prorroga anual hasta un maximo dos (2) anos, en los terminos que dispone el articulo 29.2 de la LCSP.
+p8: sobre la fiabilidad de la declaracion o sea necesario para el desarrollo del procedimiento. 11.CRITERIOS DE ADJUDICACION En este contrato las prestaciones estan perfectamente definidas tecnicamente y no resulta
+p8: Pmax: puntuacion maxima del criterio (100 puntos) Ofx: mayor porcentaje de baja que no incurra en temeridad Ofi: porcentaje de baja de la oferta a valorar
+p9: Seccion de Contratacion Para la consideracion de que una oferta incurre en presunta anormalidad o desproporcion se aplicaran los criterios objetivos del articulo 85 del Reglamento
+p9: 12.PRESENTACION DE PROPOSICIONES El plazo de presentacion de proposiciones finalizara a las 23;59 horas del decimo (10) dia habil a contar desde el siguiente al que aparezca publicado el anuncio en la Plataforma de
+p18: La empresa adjudicataria tendra la obligacion de comunicar cualquier cambio que se produzca, a lo largo de la duracion del contrato, de la informacion a la que se refiere la declaracion anterior.
+p19: 2.Disponibilidad mensual entre 98 % y 99,5 %, se impondra el 3% de la facturacion mensual del lote. 3.Disponibilidad mensual inferior al 98%, se impondra el 8% de la
+p19: 3.Disponibilidad mensual inferior al 98%, se impondra el 8% de la facturacion mensual del lote. 4.Retraso en la entrega de un entregable obligatorio, se impondra el 0,5%
+p19: 5.Incumplimiento de plazo de despliegue de parche de seguridad critico, se impondra el 5% de la facturacion mensual del lote. 6.Incumplimiento de una condicion especial de ejecucion, se impondra el
+p19: 7.Acceso remoto sin autorizacion, sin MFA o sin trazabilidad, se impondra el 5% de la facturacion mensual e informe al responsable de seguridad. 8.Falta de notificacion de brecha de datos en el plazo establecido, el 10% del
+p22: d) Destino de los datos al finalizar el contrato. Una copia completa de los datos que se puedan generar durante la duracion del contrato debera entregarse al Ayuntamiento en formato interoperable. Asimismo, debera
+FILE 02.bin 44 pages
+p6: inicial Prorrogas 1 1 de noviembre de 2026 3 anos 2 anuales
+p9: de control de presencia y gestion de permisos y vacaciones Evalos 8, de la empresa Primion- Digitek, durante el plazo de duracion del contrato, incluyendo el mantenimiento de las licencias, el soporte tecnico, el suministro de nuevas versiones y una bolsa de h
+p14: 1. Objeto, duracion, naturaleza y finalidad: prestacion de los servicios de mantenimiento y soporte descritos en este pliego, durante su vigencia y prorrogas, exclusivamente para dicha finalidad.
+p16: Ley 9/2017, de 8 de noviembre, de Contratos del Sector Publico, con especial referencia a los articulos 29 (plazo y prorroga), 62 (responsable del contrato), 99 (division en lotes), 124 y siguientes (prescripciones tecnicas), 126.6 (referencia a marcas), 145 (
+
+### T009
+FILE 01.bin 35 pages
+p5: Els subministraments de cadascun dels lots (excepte el LOT 4) objecte del contracte es realitzaran a les oficines de SILME, S.A. (Carrer Borja Moll, 51, 07702, Mao, Menorca. Illes Balears) en el termini maxim de CATORZE (14) dies naturals des de la data de la 
+p7: que no permetin coneixer clarament allo que es considera fonamental per valorar-la. Les propostes que es presentin pels licitadors no poden superar els preus anuals unitaris maxims establerts. La superacio daquest llindar suposa lexclusio del licitador de la p
+p14: automaticament prorrogat fins
+p16: procediment. LOrgan de contractacio rebutjara loferta si comprova que es anormalment baixa, perque es vulnera la normativa
+FILE 02.bin 20 pages
+
+### T010
+FILE 01.bin 25 pages
+p2: la formalitzacio del contracte. El contracte es podra prorrogar si aixi sha previst en lapartat C del quadre de caracteristiques.
+p7: 11.3. Ofertes amb valors anormals o desproporcionats: Es considerara que una oferta te un valor anormal o desproporcionat d'acord amb el criteri que sestableix en lapartat H del quadre de caracteristiques.
+p21: ser complida com a consequencia de la inclusio de valors anormals o desproporcionats. Per valorar si una oferta es anormal o desproporcionada es prendra com a referencia el preu de l'oferta economica, si el preu de l oferta es un 20% inferior al de la mitjana,
+FILE 02.bin 1 pages
+
+### T011
+FILE 01.bin 49 pages
+p2: si es posterior, i finalitzara com a maxim el 31 de desembre de 2027. D1. Possibilitat de prorroga: Si Durada: El contracte es pot prorrogar. La durada de la prorroga o prorrogues sera, com a maxim,
+p2: D1. Possibilitat de prorroga: Si Durada: El contracte es pot prorrogar. La durada de la prorroga o prorrogues sera, com a maxim, anual, i el periode total amb la prorroga o prorrogues incloses sera fins el 31 de desembre de 2029, i
+p2: Durada: El contracte es pot prorrogar. La durada de la prorroga o prorrogues sera, com a maxim, anual, i el periode total amb la prorroga o prorrogues incloses sera fins el 31 de desembre de 2029, i amb subjeccio a les disponibilitats pressupostaries.
+p5: 149 de la LCSP i els parametres establerts a larticle 85 del RGLCAP. En tot cas, previament a considerar una oferta com a desproporcionada o anormal, cal donar audiencia en el termini minim de 5 dies naturals al licitador que lhagi presentat per tal que la jus
+p5: 5 dies naturals al licitador que lhagi presentat per tal que la justifiqui i precisi les condicions daquesta. Per al calcul de loferta anormalment baixa, cal tenir en compte la puntuacio dels criteris que no son preu aixi com tambe loferta economica. Per aques
+p5: de calcular com a minim sobre les tres ofertes de menor quantia. En el cas que concorrin a la licitacio dues empreses, es considera que loferta es anormalment baixa si es compleixen aquests dos suposits:
+p5: mes dun 20% al sumatori de les puntuacions diferents del preu de laltra empresa. Quan concorri un unic licitador, es considera loferta incursa en valors anormalment baixos quan aquesta oferta sigui inferior en un 35% al preu unitari maxim establert.
+p11: Plec de prescripcions tecniques. De conformitat amb el que estableix larticle 29.2 de la LCSP, lexpedient pot ser prorrogat. En el seu cas, la possibilitat de prorroga i la seva durada es fa constar en lapartat D1 del Quadre de
+p11: De conformitat amb el que estableix larticle 29.2 de la LCSP, lexpedient pot ser prorrogat. En el seu cas, la possibilitat de prorroga i la seva durada es fa constar en lapartat D1 del Quadre de caracteristiques.
+p11: caracteristiques. La prorroga s'acorda per l'organ de contractacio i es obligatoria per a l'empresari, sempre que el seu preavis es produeixi almenys amb dos mesos d'antelacio a la finalitzacio del termini de durada del
+p11: contracte, llevat que en el QC s'estableixi un de mes gran. Queden exceptuats de l'obligacio de preavis, els contractes de durada inferior a dos mesos. En cap cas pot produir-se la prorroga pel consentiment tacit de les parts.
+p19: amb la millor oferta es lempresa que, en conjunt, obte la puntuacio mes elevada i queda la primera en la classificacio dofertes, sempre que no es declari com oferta amb anormalment baixa (art. 149 i 150 LCSP).
+p19: larticle 149 LCSP. Els limits i els parametres objectius per determinar lexistencia duna oferta presumptament anormal es fixen en lapartat H2 del Quadre de caracteristiques del PCAP. Si sestableixen diversos criteris
+p19: dadjudicacio, es pren com a referencia loferta considerada en el seu conjunt. Es requereix a lempresa licitadora que hagi presentat una oferta amb anormalment baixa perque justifiqui i desglossi raonadament i detalladament el baix ni vell dels preus, o de cost
+FILE 02.bin 5 pages
+p3: ladjudicacio si aquesta es posterior, fins al 31 de desembre de 2027. Aquest contracte es podra prorrogar, per periodes com a maxim anuals, fins al 31 de desembre de 2029. 4.- Altres requisits del contracte
+
+### T012
+FILE 01.bin 53 pages
+p4: 4 anys Prorroga ( ) SI
+p12: plec, el que figura en loferta de ladjudicatari. El contracte podra ser prorrogat per l 'organ de contractacio, sent la prorroga obligatoria per al contractista, sempre que el seu preavis es produeixi almenys amb l'antelacio prevista en l'apartat L del
+FILE 02.bin 8 pages
+
+### T013
+FILE 01.bin 11 pages
+p1: P a g i n a 1 | 11 Inscrita en el Registro Mercantil de Valencia, Tomo 3521, General 834 de la Seccion General Libro de Sociedades, Folio 129, Hoja V-11548. Inscripcion 1.a. CIUDAD DE LAS ARTES Y DE LAS CIENCIAS, S. A. CIF: A-46483095 Expediente num. 0098-26 S
+p2: P a g i n a 2 | 11 Todo ello, en las condiciones establecidas en el Pliego de Prescripciones tecnicas (PPT). 3.2. El codigo de CPV es el 48000000-8 paquetes de software y sistemas de informacion. El objeto de la contratacion se incluye en el LOTE No 4. PAQUETE
+p3: P a g i n a 3 | 11 7.3. Dado que los costes de los productos de software de esta licitacion no estan disponibles en los catalogos de la pagina web del fabricante, la determinacion del precio se ha establecido solicitando un estudio economico a varios proveedor
+p4: P a g i n a 4 | 11 El unico criterio establecido en la presente contratacion sera el precio, al estar todas las condiciones establecidas en el pliego de prescripciones tecnicas y no ser objeto de mejora. Se otorgara la mejor puntuacion a la empresa licitadora 
+p8: P a g i n a 8 | 11 Tambien se renovara la siguiente suscripcion: Producto: Veeam Data Platform Foundation. Production Support. 21/1/2027 22/1/2027 21/1/2028 D3D14400-B057-48A9-A83B-444CF83611D9 2.1.2 Adquisicion de la suscripcion anual de 5 licencias de Micros
+FILE 02.bin 11 pages
+p1: P a g i n a 1 | 11 Inscrita en el Registro Mercantil de Valencia, Tomo 3521, General 834 de la Seccion General Libro de Sociedades, Folio 129, Hoja V-11548. Inscripcion 1.a. CIUDAD DE LAS ARTES Y DE LAS CIENCIAS, S. A. CIF: A-46483095 Expediente num. 0098-26 S
+p2: P a g i n a 2 | 11 Todo ello, en las condiciones establecidas en el Pliego de Prescripciones tecnicas (PPT). 3.2. El codigo de CPV es el 48000000-8 paquetes de software y sistemas de informacion. El objeto de la contratacion se incluye en el LOTE No 4. PAQUETE
+p3: P a g i n a 3 | 11 7.3. Dado que los costes de los productos de software de esta licitacion no estan disponibles en los catalogos de la pagina web del fabricante, la determinacion del precio se ha establecido solicitando un estudio economico a varios proveedor
+p4: P a g i n a 4 | 11 El unico criterio establecido en la presente contratacion sera el precio, al estar todas las condiciones establecidas en el pliego de prescripciones tecnicas y no ser objeto de mejora. Se otorgara la mejor puntuacion a la empresa licitadora 
+p8: P a g i n a 8 | 11 Tambien se renovara la siguiente suscripcion: Producto: Veeam Data Platform Foundation. Production Support. 21/1/2027 22/1/2027 21/1/2028 D3D14400-B057-48A9-A83B-444CF83611D9 2.1.2 Adquisicion de la suscripcion anual de 5 licencias de Micros
+
+### T014
+FILE 01.bin 90 pages
+p3: de programas informaticos 4.- LIZITAZIOAREN OINARRIZKO AURREKONTUA 4.- PRESUPUESTO BASE DE LICITACION 4.1. PREZIOA ZEHAZTEKO SISTEMA 4.1. SISTEMA DE DETERMINACION DEL PRECIO
+p3: 4.2. LIZITAZIOAREN GEHIENEKO OINARRIZKO AURREKONTUA 4.2.PRESUPUESTO BASE DE LICITACION MAXIMO. SPKLren 33. Xedapen Gehigarriari jarraiki,
+p4: a- Importe de licitacion: ..............................66.115,70 b- Importe de las prorrogas ..........................66.115,70 c- Importe de las modificaciones previstas ..................
+p5: - Harrera partzialak: EZ - Recepciones parciales: NO 9.- LUZAPENAK 9.- PRORROGAS BAI SI
+p5: lehenago egiten badu aurreabisua. Duracion de la prorroga: un ano. La prorroga es obligatoria para el empresario, siempre
+p5: Duracion de la prorroga: un ano. La prorroga es obligatoria para el empresario, siempre que su preaviso se produzca al menos con dos meses de
+p5: DATUAK. 10.- FORMA DE PAGO. DATOS DE FACTURACION. - Ordainketak banaka egingo dira, banku-transferentzia
+p7: prezioetan bada 5% del presupuesto base de licitacion en caso de adjudicacion por precios unitarios donde el numero de
+p7: 18.2. Osagarria: EZ 18.2. Complementaria: NO 19.- ESLEIPEN IRIZPIDEAK 19.- CRITERIOS DE ADJUDICACION Balio-iritzien bidez baloratzeko
+p8: 19.3. PARAMETROS PARA CONSIDERAR UNA OFERTA CON VALORES ANORMALES O DESPROPORCIONADOS
+p8: 1.- Si concurre un solo licitador, su oferta se presumira anormalmente baja cuando cumpla acumuladamente los dos siguientes requisitos:
+p8: b) Que la puntuacion que le corresponda por el resto de los criterios de adjudicacion diferentes del precio sea superior al 90% de la puntuacion total establecida para
+p8: 2.- Si concurren dos licitadores, su oferta se presumira anormalmente baja cuando cumpla acumuladamente los dos siguientes requisitos:
+p9: 3.- Si concurren tres licitadores, su oferta se presumira anormalmente baja cuando cumpla acumuladamente los dos siguientes requisitos:
+p9: b) Que la puntuacion que le corresponda por el resto de los criterios de adjudicacion diferentes del precio sea superior en mas de un 50% a la media aritmetica de la
+p9: 4.- Si concurre cuatro o mas licitadores , su oferta se presumira anormalmente baja cuando cumpla acumuladamente los dos siguientes requisitos:
+p9: b) Que la puntuacion que le corresponda por el resto de los criterios de adjudicacion diferentes del precio sea superior sea superior 50% a la media aritmetica de la
+p11: refiere a los aspectos que han sido objeto de valoracion en funcion de los criterios de adjudicacion de las ofertas previstas en el apartado 19: SI
+p22: contrato. 3.- Lizitazioaren oinarrizko aurrekontua 3.- Presupuesto base de licitacion 4.- Kontratuaren balio zenbatetsia 4.- Valor estimado del contrato
+p23: contratacion y notificacion a las licitadoras afectadas 25.- Esleipen irizpideak 25.- Criterios de adjudicacion 26.- Eskaintzak baloratzea 26.- Valoracion de las ofertas
+p23: 27.- Eskaintzak argitzea 27.- Aclaracion de ofertas 28.- Balio baxuegiak dituzten eskaintzak 28.- Ofertas con valores anormalmente bajos 29.- Prozedurako ondorengotza 29.- Sucesion en el procedimiento
+p24: cesidades son las exclusivamente descritas en este pliego. 3.- Lizitazioaren oinarrizko aurrekontua 3.- Presupuesto base de licitacion 1.- Ezaugarrien taulako 4. atalean balio erantsiaren gaineko
+p24: kontratuko lizitazioaren oinarrizko aurrekontuaren zenbatekoa. 1.- El importe del presupuesto base de licitacion del contrato es el senalado como maximo en el apartado 4 del cuadro de
+p25: se prevean, cualquier forma de opcion eventual, las eventuales prorrogas y posibles modificaciones contractuales senaladas en los apartados 9 y 21 respectivamente del cuadro de
+p25: ofertado por la empresa adjudicataria que en ningun caso podra superar el presupuesto base de licitacion. 4.- Prezioaren zehaztapena prestazioko osagai edo unitateen
+FILE 02.bin 3 pages
+
+### T015
+FILE 01.bin 20 pages
+p2: CUADRO DE CARACTERISTICAS DEL CONTRATO A. PRESUPUESTO BASE DE LICITACION (Art. 102 LCSP) Precio total:
+p2: Importe de la totalidad de los lotes: Metodo de calculo aplicado presupuesto base de licitacion: El presupuesto base de licitacion se ha calculado de acuerdo:
+p2: Metodo de calculo aplicado presupuesto base de licitacion: El presupuesto base de licitacion se ha calculado de acuerdo: Con los consumos reales de licitaciones anteriores
+p2: Otros: A.4. Desglose de costes utilizados para la determinacion del presupuesto base de licitacion: Coste directos: 100 %
+p3: NO D. DURACION DEL CONTRATO. PLAZO DE EJECUCION. PRORROGA Duracion del contrato: Sera de 3 anos desde la formalizacion del contrato.
+p3: D. DURACION DEL CONTRATO. PLAZO DE EJECUCION. PRORROGA Duracion del contrato: Sera de 3 anos desde la formalizacion del contrato.
+p4: Fecha de inicio del suministro: Segun lo especificado en PPT Admision de prorroga del contrato SI
+p4: NO DURACION DE LA PRORROGA: Semestral Anual Bienal Otros:_________
+p4: Semestral Anual Bienal Otros:_________ CON UN MAXIMO DE ______ PRORROGAS PRORROGA OBLIGATORIA PARA EL CONTRATISTA:
+p4: CON UN MAXIMO DE ______ PRORROGAS PRORROGA OBLIGATORIA PARA EL CONTRATISTA: SI
+p5: los mismos. Las personas que intervengan en la demostracion practica de los criterios de adjudicacion deberan formar parte del equipo previsto para la ejecucion del contrato.
+p6: Licitacion no electronica Fecha limite de presentacion Procedimiento abierto / abierto simplificado:
+p7: Requisitos minimos, modalidades y caracteristicas de las variantes que se aceptan: K. PARAMETROS OBJETIVOS PARA IDENTIFICAR OFERTAS ANORMALMENTE BAJAS (art. 149 LCSP)
+p9: se prolongue de forma injustificada mas alla del doble del plaz o maximo establecido, en cuyo caso podra devengarse una nueva penalidad. Las penalidades se deduciran de la facturacion o de la garantia definitiva.
+p10: Incumplimiento o cumplimiento defectuoso de la prestacion que afecte caracteristicas que se hayan tenido en cuenta para definir los criterios de adjudicacion (art. 122.3 LCSP) Incumplimientos previstos en el articulo 215.3 de la LCSP en relacion con la subcont
+p12: Inscripcion R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 CUADRO DE CRITERIOS DE ADJUDICACION DEL CONTRATO A. CRITERIOS DE ADJUDICACION
+p12: CUADRO DE CRITERIOS DE ADJUDICACION DEL CONTRATO A. CRITERIOS DE ADJUDICACION Los criterios que sirven de base para la adjudicacion del contrato, por orden decreciente de importancia
+p12: Las formulas para la valoracion de las proposiciones o la maner a en que se valoran respecto a los criterios de adjudicacion es la siguiente: 1. Valoracion economica (Hasta 80 puntos)
+p15: Inscripcion R.M. Tomo 689, Folio 203, Hoja 15.795. N.I.F: A07251895 C. DOCUMENTACION RELATIVA A LOS CRITERIOS DE ADJUDICACION La documentacion relativa a los criterios de adjudicacion que s e tiene que presentar es la siguiente (se
+p15: C. DOCUMENTACION RELATIVA A LOS CRITERIOS DE ADJUDICACION La documentacion relativa a los criterios de adjudicacion que s e tiene que presentar es la siguiente (se indica tambien el sobre en el cual se tiene que incluir):
+p15: Las personas que intervengan en la demostracion practica de los criterios de adjudicacion deberan formar parte del equipo previsto para la ejecucion del contrato.
+FILE 02.bin 7 pages
+p3: establecido en el presente pliego. Las personas que intervengan en la demostracion practica de los criterios de adjudicacion deberan formar parte del equipo previsto para la ejecucion del contrato.
+FILE 03.bin 3 pages
+
+### T016
+FILE 01.bin 65 pages
+p7: dia indicat a lacta dinici, si es posterior. Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals. 3.2. La durada del contracte es podra prorrogar per acord de lorgan de contractacio. La o les
+p7: Es preveu la possibilitat de prorrogar el contracte fins a 3 anys addicionals. 3.2. La durada del contracte es podra prorrogar per acord de lorgan de contractacio. La o les prorrogues podran ser de fins a 3 anys. Atenent la previsio de larticle 29.2 LCSP, la
+p7: prorrogues podran ser de fins a 3 anys. Atenent la previsio de larticle 29.2 LCSP, la prorroga sera obligatoria per a lempresa si lavis de prorroga es comunica com a minim amb dos mesos danticipacio a la data de finalitzacio del contracte o de la prorroga
+p7: prorroga sera obligatoria per a lempresa si lavis de prorroga es comunica com a minim amb dos mesos danticipacio a la data de finalitzacio del contracte o de la prorroga corresponent.
+FILE 02.bin 23 pages
+
+### T017
+FILE 01.bin 38 pages
+p3: se indica en la Cuadro de caracteristicas del Pliego. 7. Duracion del contrato. El plazo de duracion o ejecucion maximo del contrato sera al fijado en la Cuadro de
+p4: En el supuesto de que la Cuadro de caracteristicas asi lo prevea, el contrato podra ser prorrogado con la finalidad de reiterar las prestaciones. La prorroga se acordara por el organo de contratacion y sera obligatoria para el contratista, salvo que la Cuadro 
+p4: formalizado el nuevo contrato que ga rantice la continuidad de la prestacion y cuando existan razones de interes publico para no interrumpir la prestacion, se podra prorrogar el contrato originario hasta que comience la ejecucion del nuevo contrato y en todo c
+p5: su ponderacion no supere el 25% del total salvo en el caso de prestaciones de caracter intelectual, en cuyo caso no podra superar el 45%. Los criterios de adjudicacion, deberan estar directamente vinculados con e l objeto del contrato y su ponderacion relativa
+p6: 6 Hasta 140.000 . (mas I.V.A.) y que los criterios de adjudicacion evaluables por juicios de valor o superen el 25% o el 45% si son de caracter intelectual, ingenieria o a rquitectura.
+p13: del contratante difundido en la web municipal. 18. Ofertas con valores anormales o desproporcionados. En caso de que el organo de contratacion presuma que una oferta resulta inviable por
+p13: En caso de que el organo de contratacion presuma que una oferta resulta inviable por haber sido formulada en terminos q ue la hacen anormalmente baja (el cuadro de caracteristicas especificara en que circunstancias) se procedera segun el procedimiento
+p14: Cuadro de caracteristica s de este Pliego. P ara realizar dicha clasificacion atendera a los criterios de adjudicacion senalados en los Pliegos pudiendo solicitar para ello cuantos informes tecnicos estime pertinentes.
+p17: entendera que el licitador ha retirado su oferta, procediendose a exigirle el importe del 3% del presupuesto base de licitacion (IVA excluido) en concepto de penalidad en los terminos del articulo 150.2. LCSP.
+p21: responsable del Servicio y el proveedor debera adjuntar como Anexo a la factura el acuerdo o resolucion que justifique la facturacion. Se indican los datos para la facturacion electronica:
+p21: acuerdo o resolucion que justifique la facturacion. Se indican los datos para la facturacion electronica: Oficina contable: Servicio de contabilidad L01390759
+p21: Unidad tramitadora: Servicio de compras L01390759 La perioricidad de la facturacion y otras consideraciones se especificaran en la Cuadro de caracteristicas.
+FILE 02.bin 6 pages
+p6: anualidades, pudiendo concentrarse su consumo en un unico ano o distribuirse a lo largo de toda la duracion del contrato, hasta agotar las horas contratadas. Las horas se consumiran unicamente cuando sean requeridas por el Ayuntamiento, previa
+FILE 03.bin 19 pages
+p5: Verificacion en http://sede.ayto-santander.es/validacionDoc/?entidad=SANTANDER 7. DURACION DEL CONTRATO El plazo de duracion sera de 36 meses, a contar desde la fecha de aceptacion de la resolucion de adjudicacion por el adjudicatario
+p6: Publicacion en DOUE. NO PLAZO DE PRESENTACION DE PROPOSICIONES PROCEDIMIENTO ABIERTO SUPER-SIMPLIFICADO (Articulo 159.6 LCSP). 10 dias habiles desde publicacion.
+p11: Conforme a lo dispuesto en la clausula de igual numeracion del PCAP. 18. OFERTAS CON VALORES ANORMALES O DESPROPORCIONADOS. Se considerara que una oferta puede ser anormalmente baja o desproporcionada cuando su cuantia sea inferior en mas de diez un idades por
+p11: 18. OFERTAS CON VALORES ANORMALES O DESPROPORCIONADOS. Se considerara que una oferta puede ser anormalmente baja o desproporcionada cuando su cuantia sea inferior en mas de diez un idades porcentuales a la media aritmetica de las ofertas admitidas.
+p14: por el Ministerio de Hacienda y Administraciones Publicas del Gobierno de Espana o a traves de Sede Electronica del Ayuntamiento. En ambos casos debera ser conformada por el responsable del Servicio y el proveedor debera adjuntar como Anexo a la factura el acu
+p14: ser conformada por el responsable del Servicio y el proveedor debera adjuntar como Anexo a la factura el acuerdo o resolucion que justifique la facturacion. Se indican los datos para la facturacion electronica: Oficina contable: Servicio de contabilidad L01390
+FILE 04.bin 2 pages
+
+### T019
+FILE 01.bin 21 pages
+p3: Anexo. 3.2. Presupuesto base de licitacion. Por presupuesto base de licitacion se entendera el limite maximo de gasto que en virtud del
+p3: 3.2. Presupuesto base de licitacion. Por presupuesto base de licitacion se entendera el limite maximo de gasto que en virtud del contrato puede comprometer el organo de contratacion, incluido el Impuesto sobre el Valor
+p3: Anadido, salvo disposicion en contrario. El presupuesto base de licitacion del contrato sera el que figure en el Anexo I PCAP, en el que se indicara como partida independiente, el importe del Impuesto sobre el Valor Anadido que
+p4: Los contratos tendran un plazo maximo de duracion de cinco anos, incluyendo las posibles prorrogas. 5. Modificacion del contrato.
+p5: El documento de aprobacion del expediente. El objeto detallado del contrato, su duracion, el presupuesto base de licitacion y el importe de adjudicacion, incluido el Impuesto sobre el Valor Anadido.
+p5: todas las actas de la mesa de contratacion relativas al procedimiento de adjudicacion El informe de valoracion de los criterios de adjudicacion cuantificables mediante un juicio de valor de cada una de las ofertas.
+p5: de valor de cada una de las ofertas. Los informes sobre las ofertas incursas en presuncion de anormalidad, en su caso. La resolucion de adjudicacion del contrato.
+p6: se especifique en el Anexo II al PCAP. b) Cuando se indique en el Anexo I que se utilizaran como criterios de adjudicacion unicamente criterios evaluables de forma automatica, se presentaran solo dos sobres/archivos.
+p7: En este sobre/archivo se incluira la documentacion que se indica en el Anexo II. SOBRE/ARCHIVO 2: Documentacion relativa a los criterios de adjudicacion valorados mediante un juicio de valor
+p7: se recogeran expresamente en el mismo. SOBRE/ARCHIVO 3: Documentacion relativa a los criterios de adjudicacion valorados mediante la aplicacion de formulas
+p8: se llevara a cabo por el propio Organo de Contratacion. 10.4. Valoracion de los criterios de adjudicacion cuya ponderacion dependa de un juicio de valor Una vez adoptado el acuerdo sobre admision definitiva de los licitadores se reunira la Mesa de
+p8: hubiese sido designada, la documentacion del citado sobre, a fin de que por esta se realice la valoracion de los criterios de adjudicacion cuya ponderacion dependa de un juicio de valor,
+p9: apertura del Sobre no 1. El orden de prioridad de los criterios de adjudicacion y su ponderacion se fijaran en el Anexo III. Una vez realizado el estudio de las distintas ofertas segun los criterios indicados, por la Comision
+p10: decreciente, las proposiciones presentadas y que no hayan sido declaradas desproporcionadas o anormales. Para realizar dicha clasificacion, atendera a los criterios de adjudicacion senalados en el Anexo III pudiendo solicitar para ello cuantos informes tecnico
+p10: ventajosa es la que incorpora el precio mas bajo. El empate entre varias ofertas tras la aplicacion de los criterios de adjudicacion del contrato se resolvera mediante la aplicacion de los criterios que se mencionan en el articulo 147 LCSP,
+p10: el licitador ha retirado su oferta, procediendose a exigirle el importe del 3 por ciento del presupuesto base de licitacion, IVA excluido, en concepto de penalidad, que se hara efectivo en primer lugar contra la garantia provisional, si se hubiera constituido,
+p20: la admision o inadmision de candidatos o licitadores, o la admision o exclusion de ofertas, incluidas las ofertas que sean excluidas por resultar anormalmente bajas como consecuencia de la aplicacion del articulo 149 LCSP.
+FILE 02.bin 1 pages
+FILE 04.bin 1 pages
+FILE 05.bin 7 pages
+p1: - Duracion: Hasta el 10/11/2027 13.- POSIBILIDAD DE PRORROGA - No procede
+p1: 16.- PAGO DEL PRECIO - Facturacion anual anticipada a partir del 1 de enero de 2027 17.- FINANCIACION DEL CONTRATO
+p3: En la factura debera reflejarse adecuadamente la descripcion del suministro, de manera que no seran admisibles, conforme al Reglamento general de facturacion (RD 1619/2012) facturas cuya descripcion consiste en menciones tales como su pedido NoXX o Albaran YY)
+p3: conocer lo que se esta facturando. En todo caso la empresa adjudicataria en el proceso de facturacion seguira las directrices marcadas por la Universidad en su normativa de gestion del gasto.
+p4: ARCHIVO UNICO RELATIVA A LOS CRITERIOS DE ADJUDICACION VALORADOS MEDIANTE LA APLICACION DE FORMULAS
+p5: ANEXO III CRITERIOS DE ADJUDICACION A. NO PROCEDEN CRITERIOS VALORADOS MEDIANTE UN JUICIO DE VALOR
+
+### T021
+FILE 01.bin 36 pages
+p4: efectuarse desde la fecha de la publicacion del anuncio de licitacion. CLAUSULA CUARTA. Presupuesto Base de Licitacion y valor estimado del contrato
+p4: del contrato Presupuesto base de licitacion . El presupuesto base de licitacion es de CUARENTA MIL SEISCIENTOS CINCUENTA Y SEIS EUROS (40.656,00 ), de los
+p4: tres anos de las licencias AEC Collection de Autodesk y 3.600,00 , corresponden al servicio de instalacion y soporte tecnico durante el periodo de duracion del contrato. Tambien sera objeto del contrato el mantenimiento de dichas licencias bajo el
+p4: tratamiento unificado, es por lo que se ha optado por su tratamiento unificado. No obstante, el presupuesto base de licitacion se ha calculado en la forma prevista por el articulo 100 de la Ley 9/2007. Se han tenido en cuenta los precios del
+p5: No cabe la revision de precios. CLAUSULA SEPTIMA. Duracion del contrato. La duracion sera de 36 meses a contar desde la formalizacion del contrato, sin
+p5: La duracion sera de 36 meses a contar desde la formalizacion del contrato, sin posibilidad de prorroga. CLAUSULA OCTAVA. Acreditacion de la Aptitud para Contratar
+p10: presente Pliego. CLAUSULA DECIMA. Criterios de Adjudicacion Dado que los productos a adquirir estan perfectamente definidos y no es
+p11: prestaciones adicionales que, atendiendo a la naturaleza y finalidad del suministro, justifiquen la incorporacion de criterios de adjudicacion distintos del precio. Asimismo, las condiciones tecnicas, el periodo de suscripcion, las
+p12: 9/2017 de Contratos del Sector Publico. CLAUSULA DUODECIMA. Ofertas anormalmente bajas Cuando en aplicacion de los parametros establecidos en los criterios de
+p12: Cuando en aplicacion de los parametros establecidos en los criterios de valoracion de las ofertas, alguna de ellas este incursa en presuncion de anormalidad, se concedera a los licitadores afectados un plazo de cinco dias habiles para que puedan
+p12: En todo caso, se rechazaran las ofertas si se comprueba que son anormalmente bajas porque vulneran la normativa sobre subcontratacion o no cumplen las obligaciones aplicables en materia medioambiental, social o laboral, nacional o
+p20: contrato dentro del plazo indicado se le exigira el importe del 3 por ciento del presupuesto base de licitacion, IVA excluido, en concepto de penalidad, que se hara efectivo en primer lugar contra la garantia definitiva, si se hubiera constituido.
+p20: Real Decreto 1619/2012, de 30 de noviembre, por el que se aprueba el Reglamento por el que se regulan las obligaciones de facturacion, los siguientes extremos previstos en el apartado segundo de la Disposicion adicional trigesimo segunda de la Ley 9/2017, de
+p20: 8 de noviembre, de Contratos del Sector Publico, asi como en la normativa sobre facturacion electronica: a) Que el organo de contratacion es el Sr. Teniente de Alcalde Delegado de
+p22: A) El cumplimiento de la propuesta del adjudicatario en todo aquello que haya sido objeto de valoracion de acuerdo con los criterios de adjudicacion establecidos para el contrato.
+p24: 29 de diciembre, por la que se establecen medidas de lucha contra la morosidad en las operaciones comerciales. Para garantizar tal cumplimiento, con cada facturacion al Ayuntamiento debera el contratista aportar el justificante del pago de los trabajos
+FILE 02.bin 4 pages
+p3: tres meses de las licencias AEC Collection de Autodesk y 3.600,00 , corresponden al servicio de instalacion y soporte tecnico durante el periodo de duracion del contrato. En dicho importe se encuentran incluidos todos los gastos que de acuerdo con
+p3: presentar su oferta y cumplir con todas las obligaciones contractuales. La facturacion del suministro se podra realizar en cuatro fases: - Suministro e instalacion de las 3 licencias AEC Collection de Autodesk:
+p4: se designaran a dichos efectos. 8.-DURACION DEL CONTRATO La duracion estimada del contrato es de TRES (3) ANOS, y comprendera el
+
+### T022
+FILE 01.bin 27 pages
+p7: LCSP. El contracte no preveu cap prorroga. Capitol II
+p18: 24.5. Si es produeix un retard en el compliment dels terminis per causes no imputables al contractista, lAdministracio pot, a peticio daquest o be dofici, concedir la prorroga per un temps igual al temps perdut, llevat que el contractista en solliciti un altre
+FILE 02.bin 2 pages
+p2: La durada del contracte sera de 36 mesos, de conformitat amb el que estableix lart 29 de la LCSP. El contracte no preveu cap prorroga. BALLARIN, ELIDA (1 de 2)

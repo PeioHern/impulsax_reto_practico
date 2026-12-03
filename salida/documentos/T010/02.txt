@@ -1,0 +1,45 @@
+--- P1 ---
+ 
+ - 1 - 
+ 
+PLEC DE PRESCRIPCIONS TÈCNIQUES PER LA CONTRACTACIÓ DEL 
+SUBMINISTRAMENT DE LA SUBSCRIPCIÓ DE LLICÈNCIES DE REDHAT. 
+ 
+ 
+EXPEDIENT NÚM. 2611MS04 
+ 
+ 
+1. DESCRIPCIONS TÈCNIQUES 
+ 
+L’objecte d’aquesta concurrència és la contractació per part de la Corporació Catalana 
+de Mitjans Audiovisuals, SA (en endavant CCMA, SA) del Subministrament de La 
+subscripció de llicències de Redhat per a la Corporació Catalana de Mitjans 
+Audiovisuals, SA. 
+ 
+La CCMA, SA disposa de les següents subscripcions a llicències de RedHat en 
+manteniment: 
+ 
+ 
+Producte  En manteniment fins  
+17 Red Hat Enterprise Linux Server, Standard (Physical or 
+Virtual Nodes) 
+Número contractes RedHat: 10873746, 11254033, 11554391, 
+12107402, 11545969, 14503223 i 12936324 
+14/01/2027 
+1 Red Hat JBoss Enterprise Application Platform, 16 -Core 
+Standard 
+Número contracte RedHat: 11532231 
+14/01/2027 
+ 
+ 
+2. REQUERIMENTS: 
+ 
+• Renovar per una any més les subscripcions de les llicències de RedHat. 
+ 
+ 
+Sant Joan Despí, novembre de 2026. 
+ 
+ 
+ 
+ 
+ 

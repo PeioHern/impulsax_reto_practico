@@ -1,0 +1,96 @@
+--- P1 ---
+  Corporación Radio Televisión Española, S.A., S.M.E. 
+SERVICIO DE INTERNET (FIBRA OPTICA) Y FIREWALL PARA LA CORRESPONSALÍA DE LONDRES 
+ 
+PLIEGO DE CONDICIONES TÉCNICAS 
+ 
+ 
+ 
+1. OBJETO DEL SERVICIO 
+ 
+El presente pliego tiene como objeto la descripción de las prescripciones técnicas para el “ SERVICIO DE 
+INTERNET, (FIBRA OPTICA) JUNTO SERVICIO DE FIREWALL” en la Corresponsalía de RTVE en Londres. 
+ 
+La conexión a Internet es imprescindible para el desarrollo de la actividad profesional, especial mente para la 
+descarga de imágenes destinadas al montaje de piezas informativas y el envío de crónicas y contenidos a 
+Madrid. 
+El servicio deberá garantizar la conectividad necesaria para estas tareas y la protección de la red informática.  
+ 
+ 
+1. DESCRIPCIÓN DEL SERVICIO 
+ 
+La empresa adjudicataria de los trabajos será la encargada de realizar las siguientes actividades:  
+ 
+Necesitamos un servicio de firewall, protección de la red informática con un ancho de banda de 150 Mbps, 
+para un máximo de 10 dispositivos que se puedan conectar al internet al mismo tiempo a través del firewall, y 
+el requisito de rendimiento real de segur idad de 150 sincronizados. Debido al carácter del trabajo es 
+imprescindible una línea de internet para poder tener acceso al internet, y con eso poder hacer nuestro trabajo. 
+No solo para el uso de internet, pero para poder bajar imágenes para montar piezas  y subir nuestras crónicas 
+para poder enviar a Madrid.  
+El servicio de fibra óptica para la línea que necesitamos para nuestro trabajo es con la velocidad simétrica 
+mínima de 150 Mbps y de subida de 150 Mbps.  
+ 
+ 
+1. Servicio de firewall 
+• Protección de la red informática frente a accesos no autorizados. 
+• Ancho de banda mínimo: 150 Mbps. 
+• Rendimiento de seguridad mínimo: 150 Mbps con las funciones de seguridad activadas.  
+• Capacidad para conectar hasta 10 dispositivos simultáneamente.  
+ 
+2. Servicio de conexión a Internet 
+• Tecnología: fibra óptica. 
+• Velocidad mínima simétrica: 150 Mbps de descarga y 150 Mbps de subida.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- P2 ---
+  Corporación Radio Televisión Española, S.A., S.M.E. 
+ 
+ 
+ 
+ 
+ 
+INTERNET (OPTIC FIBRE) AND FIREWALL SERVICE FOR THE RTVE LONODN OFFICE 
+ 
+TECHNICAL SPECIFICATIONS  
+ 
+ 
+ 
+ 
+1. PURPOSE: 
+The purpose of these specifications is to outline the technical specifications from the Internet Service and 
+Firewall Service for the RTVE London office  
+ 
+Internet connection is essential for the development of professional activities, especially for downloading images 
+intended for assembling news pieces, and transmitting chronicles and content to Madrid. The service must 
+guarantee the necessary connectivity for these tasks as well as the protection of the computer network.  
+ 
+ 
+2. DESCRIPTION OF THE SERVICE AND THE TECHNICAL CONDITIONS FOR ITS EXECUTION: 
+ 
+The awarded company shall be responsible for carrying out the following activities:  
+ 
+ 
+Providing a Firewall Service with a bandwidth of 150mbps, for a maximum of 10 devices that can connect to 
+the internet simultaneous through the firewall, and a real security performance requirement of 150 Mbps 
+synchronised.  Some companies require us to install their own installation but we already have that in place.  
+Due to the nature of our work, an internet connection is essential to acce ss the internet and perform our day 
+to day jobs. Not only for internet use, but also to download images for assembling articles and uploading our 
+reports to Madrid. The fibre optic service for the line we need for our work, requires a minimum symmetrical 
+speed of 150 Mbps download and 150 Mbps upload.  
+We also require a fast service level agreement (SLA) that establishes a support response time of up to 4 
+hours, anything longer than 4 would be unacceptable, as we can’t function without fibre optic connectio n.  
+ 
+1. Firewall Service 
+• Network protection. Protection of the computer network against unauthorised Access.  
+• Mínimum bandwith: 150 Mbps. 
+• Minimum security throughput: 150 Mbps with security functions enabled.  
+• Ability to connect to up to 10 devices simultaneously. 
+2. Internet Connection Service 
+• Minimum symmetric speed:  150 Mbps download and 150 Mbps upload.  
+• Technology: Fibre Optic 
+ 
